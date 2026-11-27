@@ -131,11 +131,15 @@ yt-dlp 2026.10.26 (winget `yt-dlp.yt-dlp`, installato 2026-11-21) + Deno 2.9.8 (
 
 Wii homebrew in `Desktop\WII` (chiavetta SanDisk 64GB): USB Loader GX v4.0-r1283, d2x cIOS v11-beta3, Nintendont, wit 3.05a, fat32format 1.07.
 
+PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, dati in `/data/EdenPS4`) e Orbis Eden v1.01 (MrKitsune9/Orbis-EDEN, pkg in `Desktop\orbis-eden-dl`, dati in `/data/edenps4`). Invio pkg: `Desktop\PS4-Installa-PKG` (Remote Package Installer sulla porta 12800).
+
 ---
 
 ## Registro cronologico
 
 Una riga per ogni cosa scaricata. Più recente in alto.
+
+- 2026-11-27 — **Orbis Eden v1.01** PS4 PKG (github.com/MrKitsune9/Orbis-EDEN, release 25/11 pre-release, GPL-3.0): emulatore Switch per PS4 con GoldHEN, `Desktop\orbis-eden-dl\IV0000-EDPS00001_00-EDENPS4000000000.pkg` (56,3 MB, SHA256 3fa98535…373052), da provare con Mario Party Jamboree al posto di Eden4; non ancora installato su PS4
 
 - 2026-11-21 — **Watch (claude-video) installato**: skill `watch` in `~\.claude\skills` + yt-dlp 2026.10.26 via winget (Deno 2.9.8 già presente); motore local, fallback none; testato su YouTube
 - 2026-11-19 — **claude-video / Watch 0.3.2** (github.com/bradautomates/claude-video, MIT): skill /watch per guardare video (fotogrammi + trascrizione), clonato in `PROGETTI AI\claude-video` (0,9 MB), non installato
@@ -195,3 +199,13 @@ Una riga per ogni cosa scaricata. Più recente in alto.
 - 2026-08-17 — taste-skill (12), cline/skills (37), GSAP (8), agent-reach, design-dna, motion-design
 - 2026-08-16 — skill UI/UX (7)
 - 2026-08-14 — backup iniziale skill (marketing, SEO, Three.js)
+
+- 2026-11-21 Apollo Save Tool v2.4.0 PS4 PKG (bucanero/apollo-ps4, GitHub) -> C:\Users\Federico\Desktop\apollo-dl\IV0000-APOL00004_00-APOLLO0000000PS4.pkg, caricato su PS4 /data/pkg
+
+- 2026-11-22 Remote Package Installer OOSDK 1.0 (Backporter/ps4_remote_pkg_installer-OOSDK, GitHub) -> C:\Users\Federico\Desktop\rpi-dl\IV0000-KPBR01111_00-AAAAAAAAAAAAAAAA.pkg, caricato su PS4 /data/pkg/RemotePackageInstaller.pkg
+
+- 2026-11-22 ezremote client 2.11 PS4 (cy33hc/ps4-ezremote-client, GitHub) -> C:\Users\Federico\Desktop\ezremote-dl\ezremote_client.pkg, caricato su PS4 /data/pkg
+
+- 2026-11-22 optimizerDuck v2.29.0 x64 (itsfatduck/optimizerDuck, GitHub release, SHA256 d343440168e93c73c8be2315755c9ab8fa4f20f9209ce2b8338f8c8fc97fab8f) -> C:\Users\Federico\Desktop\optimizerDuck-download\optimizerDuck-Windows-x64-2.29.0.exe, non avviato
+
+- 2026-11-22 console-skill v1.0.0 (Jakeschincariol/console-skill, GitHub, commit a508929, MIT) -> 11 skill console-* in C:\Users\Federico\.claude\skills\ (nessuna dipendenza, solo Python stdlib)
