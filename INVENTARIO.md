@@ -131,13 +131,15 @@ yt-dlp 2026.10.26 (winget `yt-dlp.yt-dlp`, installato 2026-11-21) + Deno 2.9.8 (
 
 Wii homebrew in `Desktop\WII` (chiavetta SanDisk 64GB): USB Loader GX v4.0-r1283, d2x cIOS v11-beta3, Nintendont, wit 3.05a, fat32format 1.07.
 
-PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, dati in `/data/EdenPS4`) e Orbis Eden v1.01 (MrKitsune9/Orbis-EDEN, pkg in `Desktop\orbis-eden-dl`, dati in `/data/edenps4`). Invio pkg: `Desktop\PS4-Installa-PKG` (Remote Package Installer sulla porta 12800).
+PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, dati in `/data/EdenPS4`) e Orbis Eden v1.01 (MrKitsune9/Orbis-EDEN, pkg in `Desktop\orbis-eden-dl`, dati in `/data/edenps4`). Invio pkg: `Desktop\PS4-Installa-PKG` (Remote Package Installer sulla porta 12800) oppure FTP GoldHEN porta 2121 in `/data/pkg`. Orbis Eden 7° core: `Desktop\orbis-eden-7core` (rifatto con PkgTool di `Desktop\pkgtool-dl`).
 
 ---
 
 ## Registro cronologico
 
 Una riga per ogni cosa scaricata. Più recente in alto.
+
+- 2026-11-28 — **PkgTool 0.2.231** (github.com/maxton/LibOrbisPkg release v0.2, LGPL-3.0): tool a riga di comando per estrarre/ricostruire pkg PS4 e modificare param.sfo, `Desktop\pkgtool-dl\PkgTool-0.2.231\PkgTool.exe` (zip 84 KB, SHA256 c639e591…530097). Usato per creare `Desktop\orbis-eden-7core\out\OrbisEden-v1.01-7core.pkg` (Orbis Eden con ATTRIBUTE 0x00010000 = 7° core CPU, SHA256 b10a38b5…2809d), caricato su PS4 `/data/pkg`
 
 - 2026-11-27 — **Orbis Eden v1.01** PS4 PKG (github.com/MrKitsune9/Orbis-EDEN, release 25/11 pre-release, GPL-3.0): emulatore Switch per PS4 con GoldHEN, `Desktop\orbis-eden-dl\IV0000-EDPS00001_00-EDENPS4000000000.pkg` (56,3 MB, SHA256 3fa98535…373052), da provare con Mario Party Jamboree al posto di Eden4; non ancora installato su PS4
 
