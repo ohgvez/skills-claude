@@ -1,11 +1,13 @@
 # INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-11-21
+Ultimo aggiornamento: 2026-12-06
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
 **Due PC, un solo inventario.** Dove non è scritto altro, percorsi e installazioni sono del **PC Federico** (`C:\Users\Federico`). Le righe con **(PC MSI)** riguardano il portatile MSI GE65 (`C:\Users\Trevor Ohhvez`). Su entrambi il repo sta in `Desktop\PROGETTI AI\skills-claude`; prima di aggiornare fare sempre `git pull`.
+
+**Terzo PC (PC Ricky, `C:\Users\ricky`, Windows 10, SSD C: piccolo):** la roba pesante sta sull'HDD interno **D:** in `D:\PROGETTI AI` (non sul Desktop, che è sincronizzato da OneDrive). Il repo sta in `D:\PROGETTI AI\skills-claude`. Comando `claude` nel PATH tramite `C:\Users\ricky\.local\bin\claude.cmd` (trova da solo l'ultima versione dell'app). Le righe con **(PC Ricky)** riguardano questo PC.
 
 ---
 
@@ -29,6 +31,7 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 | earshot | Fa ascoltare/analizzare/generare suoni a Claude (16 tool) | `PROGETTI AI\earshot` | github.com/Leonxlnx/earshot | ✅ registrato (user scope), EARSHOT_THREADS=2 |
 | misterdownloadmanager | Gestisce i download di Mister Download Manager: list_downloads, add_download, pause/resume/remove_downloads, start_queue | `%LOCALAPPDATA%\Programs\Mister Download Manager\misterdownloadmanager-mcp.exe` (nessun argomento) | github.com/anefzaoui/misterdownloadmanager | ✅ registrato 2026-11-19 (user scope, senza gate, backup `.claude.json.bak-mdm`); API di automazione accesa con `misterdownloadmanager-cli api on` (solo locale); per elencare/mettere in pausa serve MDM aperto. Testato: 6 tool, list_downloads ok |
 | scrapling | Scraping web: make_request (HTTP con impronta browser), browser_fetch_once / browser_open + browser_fetch (browser stealth, JavaScript, Cloudflare), browser_actions/extract/screenshot/evaluate, cronologia rete, salvataggio login. 17 tool | `Desktop\PROGETTI AI\Scrapling\.venv\Scripts\scrapling-mcp.exe` (env PYTHONUTF8=1, PLAYWRIGHT_BROWSERS_PATH=`...\Scrapling\.browsers`) | github.com/D4Vinci/Scrapling | ✅ registrato 2026-11-19 (user scope, senza gate, backup `.claude.json.bak-scrapling`). Testato via stdio: 17 tool, make_request ok; 17 tool, make_request ok, browser_fetch_once ok (pagina JavaScript letta) |
+| scrapling **(PC Ricky)** | Come sopra, 17 tool | `D:\PROGETTI AI\Scrapling\.venv\Scripts\scrapling-mcp.exe` (env PYTHONUTF8=1, PLAYWRIGHT_BROWSERS_PATH=`D:\PROGETTI AI\Scrapling\.browsers`) | PyPI scrapling 0.5.2 | ✅ registrato 2026-12-06 (user scope); testato: HTTP e browser stealth danno 200, MCP connesso. Venv Python 3.12 + Chromium 718 MB su D: |
 
 **REA — come è stato installato** (PowerShell blocca `npm`, usare `npm.cmd`):
 ```
@@ -46,6 +49,7 @@ Backup config: `.claude.json.rea.backup`. Ghidra in `C:\Users\Federico\ghidra\gh
 | pixelbin | Generazione/editing immagini | ✅ |
 | watermarks-remover 0.5.0 (guillaumemeyer/watermarks-remover) | remove-ai-marks, clean-user-facing-text come plugin | ✅ (PC MSI), installato 2026-08-30 |
 | agent-skills 0.6.15 (addyosmani/agent-skills, MIT) | 25 skill di ingegneria (spec → plan → build → test → review → ship: TDD, debugging, sicurezza, performance, API, ADR, git, CI/CD…) + 9 comandi `/spec` `/plan` `/build` `/test` `/review` `/ship` `/code-simplify` `/constraints` `/webperf` (se il nome è già preso: `/agent-skills:review`) + 4 agenti (code-reviewer, security-auditor, test-engineer, web-performance-auditor). Nessun hook attivo (quelli in `hooks/` sono opzionali, da collegare a mano) | ✅ (PC MSI). Installazione: `claude plugin marketplace add https://github.com/addyosmani/agent-skills.git` poi `claude plugin install agent-skills@addy-agent-skills`; senza chiavi SSH serve forzare HTTPS (`url.https://github.com/.insteadOf git@github.com:`). Skill non copiate nel repo: è un plugin, si aggiorna da sé |
+| agent-skills 0.6.19 + watermarks-remover 0.7.0 **(PC Ricky)** | Gli stessi plugin, installati sul PC Ricky il 2026-12-06 con `claude plugin marketplace add` + `claude plugin install` (marketplace addy-agent-skills e watermarks-remover, scope user) | ✅ attivi; watermarks-remover ha una opzione ancora da impostare (`/plugin configure`) |
 
 ## 3. Skill (`C:\Users\Federico\.claude\skills`, (PC MSI) `C:\Users\Trevor Ohhvez\.claude\skills`, backup in questo repo)
 
@@ -139,6 +143,11 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-06 — (PC Ricky) **Scrapling 0.5.2** installato su D: (`D:\PROGETTI AI\Scrapling`, venv + Chromium 718 MB) + MCP `scrapling` registrato (user scope)
+- 2026-12-06 — (PC Ricky) plugin **agent-skills 0.6.19** e **watermarks-remover 0.7.0** installati con `claude plugin install`
+- 2026-12-06 — (PC Ricky) `claude` aggiunto al PATH (`C:\Users\ricky\.local\bin\claude.cmd`)
+- 2026-12-06 — (PC Ricky) installate dal repo le 60 skill mancanti (animazioni, remotion, replica, ponytail, cli-anything, agent-desktop, scrapling-official, watch, suno-metatags…) → 259 skill in `C:\Users\ricky\.claude\skills`
+- 2026-12-06 — (PC Ricky) trovato l'inventario con `gh auth login` (account ohgvez); repo clonato in `D:\PROGETTI AI\skills-claude`
 - 2026-11-28 — **PkgTool 0.2.231** (github.com/maxton/LibOrbisPkg release v0.2, LGPL-3.0): tool a riga di comando per estrarre/ricostruire pkg PS4 e modificare param.sfo, `Desktop\pkgtool-dl\PkgTool-0.2.231\PkgTool.exe` (zip 84 KB, SHA256 c639e591…530097). Usato per creare `Desktop\orbis-eden-7core\out\OrbisEden-v1.01-7core.pkg` (Orbis Eden con ATTRIBUTE 0x00010000 = 7° core CPU, SHA256 b10a38b5…2809d), caricato su PS4 `/data/pkg`
 
 - 2026-11-27 — **Orbis Eden v1.01** PS4 PKG (github.com/MrKitsune9/Orbis-EDEN, release 25/11 pre-release, GPL-3.0): emulatore Switch per PS4 con GoldHEN, `Desktop\orbis-eden-dl\IV0000-EDPS00001_00-EDENPS4000000000.pkg` (56,3 MB, SHA256 3fa98535…373052), da provare con Mario Party Jamboree al posto di Eden4; non ancora installato su PS4
