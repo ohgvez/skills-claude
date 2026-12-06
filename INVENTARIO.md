@@ -7,7 +7,8 @@ Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/n
 
 **Due PC, un solo inventario.** Dove non è scritto altro, percorsi e installazioni sono del **PC Federico** (`C:\Users\Federico`). Le righe con **(PC MSI)** riguardano il portatile MSI GE65 (`C:\Users\Trevor Ohhvez`). Su entrambi il repo sta in `Desktop\PROGETTI AI\skills-claude`; prima di aggiornare fare sempre `git pull`.
 
-**Terzo PC (PC Ricky, `C:\Users\ricky`, Windows 10, SSD C: piccolo):** la roba pesante sta sull'HDD interno **D:** in `D:\PROGETTI AI` (non sul Desktop, che è sincronizzato da OneDrive). Il repo sta in `D:\PROGETTI AI\skills-claude`. Comando `claude` nel PATH tramite `C:\Users\ricky\.local\bin\claude.cmd` (trova da solo l'ultima versione dell'app). Le righe con **(PC Ricky)** riguardano questo PC.
+**Terzo PC (PC Ricky, `C:\Users\ricky`, Windows 10, SSD C: piccolo):** la roba pesante sta sull'HDD interno **D:** in `D:\PROGETTI AI` (non sul Desktop, che è sincronizzato da OneDrive). Il repo sta in `D:\PROGETTI AI\skills-claude`. Comando `claude` nel PATH tramite `C:\Users\ricky\.local\bin\claude.cmd` (trova da solo l'ultima versione dell'app). Le righe con **(PC Ricky)** riguardano questo PC. **Attenzione MSIX:** l'app Claude è un pacchetto MSIX, quindi quello che scrive da dentro in %APPDATA%/%LOCALAPPDATA% finisce nello spazio privato del pacchetto e gli altri programmi non lo vedono. Per questo i pacchetti npm globali vanno installati con 
+pm i -g --prefix "D:\PROGETTI AI\rea-tools\npm" <pacchetto>, non con il prefisso predefinito. In ~\.claude\settings.json è impostato MCP_TIMEOUT=300000 perché gli MCP su HDD si avviano lenti (prima partenza fino a ~70 s).
 
 ---
 
@@ -32,6 +33,8 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 | misterdownloadmanager | Gestisce i download di Mister Download Manager: list_downloads, add_download, pause/resume/remove_downloads, start_queue | `%LOCALAPPDATA%\Programs\Mister Download Manager\misterdownloadmanager-mcp.exe` (nessun argomento) | github.com/anefzaoui/misterdownloadmanager | ✅ registrato 2026-11-19 (user scope, senza gate, backup `.claude.json.bak-mdm`); API di automazione accesa con `misterdownloadmanager-cli api on` (solo locale); per elencare/mettere in pausa serve MDM aperto. Testato: 6 tool, list_downloads ok |
 | scrapling | Scraping web: make_request (HTTP con impronta browser), browser_fetch_once / browser_open + browser_fetch (browser stealth, JavaScript, Cloudflare), browser_actions/extract/screenshot/evaluate, cronologia rete, salvataggio login. 17 tool | `Desktop\PROGETTI AI\Scrapling\.venv\Scripts\scrapling-mcp.exe` (env PYTHONUTF8=1, PLAYWRIGHT_BROWSERS_PATH=`...\Scrapling\.browsers`) | github.com/D4Vinci/Scrapling | ✅ registrato 2026-11-19 (user scope, senza gate, backup `.claude.json.bak-scrapling`). Testato via stdio: 17 tool, make_request ok; 17 tool, make_request ok, browser_fetch_once ok (pagina JavaScript letta) |
 | scrapling **(PC Ricky)** | Come sopra, 17 tool | `D:\PROGETTI AI\Scrapling\.venv\Scripts\scrapling-mcp.exe` (env PYTHONUTF8=1, PLAYWRIGHT_BROWSERS_PATH=`D:\PROGETTI AI\Scrapling\.browsers`) | PyPI scrapling 0.5.2 | ✅ registrato 2026-12-06 (user scope); testato: HTTP e browser stealth danno 200, MCP connesso. Venv Python 3.12 + Chromium 718 MB su D: |
+| earshot **(PC Ricky)** | Come sopra, 20 tool | `D:\PROGETTI AI\earshot\.venv\Scripts\earshot.exe mcp` (env PYTHONUTF8=1, EARSHOT_THREADS=2, EARSHOT_HOME=`D:\PROGETTI AI\earshot\.cache`) | Leonxlnx/earshot 1.0.0 | ✅ registrato 2026-12-06 (user scope). Venv Python 3.12 + torch 2.15 CPU + modelli CLAP/AST 1,07 GB tutti su D:. Testato via stdio: 20 tool. ffmpeg NON installato su questo PC (serve solo per i video) |
+| REA (rea-agents 6.7.0) **(PC Ricky)** | Come sopra | `D:\PROGETTI AI\rea-tools\npm\node_modules\rea-agents\scripts\rea.mjs mcp`; Ghidra 12.1.4 in `D:\PROGETTI AI\rea-tools\ghidra`, JDK 21.0.13 in `D:\PROGETTI AI\rea-tools\jdk` | npm `rea-agents` | ✅ registrato 2026-12-06 con `rea setup --client claude_code --yes` (+ skill reverse-engineer-anything). Versione 6.7.0 perché la 6.8+ richiede Node 24.22 (qui 24.19). Script di installazione di `frida` bloccato da npm (non serve per l'analisi statica) |
 
 **REA — come è stato installato** (PowerShell blocca `npm`, usare `npm.cmd`):
 ```
@@ -143,6 +146,8 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-06 — (PC Ricky) **REA 6.7.0** + **Ghidra 12.1.4** (SHA-256 verificato) + **JDK 21.0.13** (Adoptium) installati su `D:\PROGETTI AI\rea-tools`; MCP `rea` e skill reverse-engineer-anything registrati con `rea setup`; `MCP_TIMEOUT=300000` in settings.json
+- 2026-12-06 — (PC Ricky) **earshot 1.0.0** installato su `D:\PROGETTI AI\earshot` (venv, torch CPU, modelli 1,07 GB) + MCP `earshot` registrato (20 tool)
 - 2026-12-06 — (PC Ricky) **Scrapling 0.5.2** installato su D: (`D:\PROGETTI AI\Scrapling`, venv + Chromium 718 MB) + MCP `scrapling` registrato (user scope)
 - 2026-12-06 — (PC Ricky) plugin **agent-skills 0.6.19** e **watermarks-remover 0.7.0** installati con `claude plugin install`
 - 2026-12-06 — (PC Ricky) `claude` aggiunto al PATH (`C:\Users\ricky\.local\bin\claude.cmd`)
