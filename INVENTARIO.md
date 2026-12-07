@@ -149,6 +149,8 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-07 — (PC Ricky) skill **cli-anything-bryce** (scritta qui): CLI `bryce-cli` per Bryce 6.3 (`E:\BRYCE 3D`): genera terreni PGM 16 bit / PNG / OBJ e apre il programma. Bryce non ha scripting: non lo comanda. Importazione in Bryce non ancora verificata
+
 - 2026-12-07 — (PC Ricky) controllo settimanale: skill **reverse-engineer-anything** (REA v42, 73 KB) copiata per la prima volta nel repo come backup
 - 2026-12-07 — (PC Ricky) MCP **studio-one** (NeanderthalMan/studio-one-mcp 0.1.0) e connettori claude.ai (Claude Docs, Gmail, Microsoft 365) aggiunti all'inventario
 - 2026-12-06 — (PC Ricky) **RobustVideoMatting** su `D:\PROGETTI AI\RobustVideoMatting`: repo + venv + modello mobilenetv3, patch PyAV 19, `GREENSCREEN.bat`; testato su video sintetico
