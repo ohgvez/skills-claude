@@ -1,7 +1,7 @@
 # INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-12-06
+Ultimo aggiornamento: 2026-12-07
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
@@ -35,6 +35,8 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 | scrapling **(PC Ricky)** | Come sopra, 17 tool | `D:\PROGETTI AI\Scrapling\.venv\Scripts\scrapling-mcp.exe` (env PYTHONUTF8=1, PLAYWRIGHT_BROWSERS_PATH=`D:\PROGETTI AI\Scrapling\.browsers`) | PyPI scrapling 0.5.2 | ✅ registrato 2026-12-06 (user scope); testato: HTTP e browser stealth danno 200, MCP connesso. Venv Python 3.12 + Chromium 718 MB su D: |
 | earshot **(PC Ricky)** | Come sopra, 20 tool | `D:\PROGETTI AI\earshot\.venv\Scripts\earshot.exe mcp` (env PYTHONUTF8=1, EARSHOT_THREADS=2, EARSHOT_HOME=`D:\PROGETTI AI\earshot\.cache`) | Leonxlnx/earshot 1.0.0 | ✅ registrato 2026-12-06 (user scope). Venv Python 3.12 + torch 2.15 CPU + modelli CLAP/AST 1,07 GB tutti su D:. Testato via stdio: 20 tool. ffmpeg NON installato su questo PC (serve solo per i video) |
 | REA (rea-agents 6.7.0) **(PC Ricky)** | Come sopra | `D:\PROGETTI AI\rea-tools\npm\node_modules\rea-agents\scripts\rea.mjs mcp`; Ghidra 12.1.4 in `D:\PROGETTI AI\rea-tools\ghidra`, JDK 21.0.13 in `D:\PROGETTI AI\rea-tools\jdk` | npm `rea-agents` | ✅ registrato 2026-12-06 con `rea setup --client claude_code --yes` (+ skill reverse-engineer-anything). Versione 6.7.0 perché la 6.8+ richiede Node 24.22 (qui 24.19). Script di installazione di `frida` bloccato da npm (non serve per l'analisi statica) |
+| studio-one **(PC Ricky)** | Comanda PreSonus Studio One: legge i file .song e parla con Studio One aperto tramite un dispositivo-ponte dentro l'app (trasporto, tracce, marker, insert, mandate, registrazione) | `C:\Users\ricky\OneDrive\Desktop\studio-one-mcp\src\server.js` (node; repo 22 MB sul Desktop sincronizzato da OneDrive) | github.com/NeanderthalMan/studio-one-mcp 0.1.0 | ✅ connesso (trovato al controllo del 2026-12-07, cartella creata 2026-09-28) |
+| Connettori claude.ai **(PC Ricky)** | Claude Docs, Gmail, Microsoft 365 (collegati all'account claude.ai, non installati in locale) | — | claude.ai | ✅ Claude Docs e Gmail connessi; ❌ Microsoft 365 da autenticare (`/mcp`) |
 
 **REA — come è stato installato** (PowerShell blocca `npm`, usare `npm.cmd`):
 ```
@@ -147,6 +149,8 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-07 — (PC Ricky) controllo settimanale: skill **reverse-engineer-anything** (REA v42, 73 KB) copiata per la prima volta nel repo come backup
+- 2026-12-07 — (PC Ricky) MCP **studio-one** (NeanderthalMan/studio-one-mcp 0.1.0) e connettori claude.ai (Claude Docs, Gmail, Microsoft 365) aggiunti all'inventario
 - 2026-12-06 — (PC Ricky) **RobustVideoMatting** su `D:\PROGETTI AI\RobustVideoMatting`: repo + venv + modello mobilenetv3, patch PyAV 19, `GREENSCREEN.bat`; testato su video sintetico
 
 - 2026-12-06 — (PC Ricky) **REA 6.7.0** + **Ghidra 12.1.4** (SHA-256 verificato) + **JDK 21.0.13** (Adoptium) installati su `D:\PROGETTI AI\rea-tools`; MCP `rea` e skill reverse-engineer-anything registrati con `rea setup`; `MCP_TIMEOUT=300000` in settings.json
