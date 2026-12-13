@@ -1,7 +1,7 @@
 # INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-12-07
+Ultimo aggiornamento: 2026-12-13
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
@@ -36,6 +36,7 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 | earshot **(PC Ricky)** | Come sopra, 20 tool | `D:\PROGETTI AI\earshot\.venv\Scripts\earshot.exe mcp` (env PYTHONUTF8=1, EARSHOT_THREADS=2, EARSHOT_HOME=`D:\PROGETTI AI\earshot\.cache`) | Leonxlnx/earshot 1.0.0 | ✅ registrato 2026-12-06 (user scope). Venv Python 3.12 + torch 2.15 CPU + modelli CLAP/AST 1,07 GB tutti su D:. Testato via stdio: 20 tool. ffmpeg NON installato su questo PC (serve solo per i video) |
 | REA (rea-agents 6.7.0) **(PC Ricky)** | Come sopra | `D:\PROGETTI AI\rea-tools\npm\node_modules\rea-agents\scripts\rea.mjs mcp`; Ghidra 12.1.4 in `D:\PROGETTI AI\rea-tools\ghidra`, JDK 21.0.13 in `D:\PROGETTI AI\rea-tools\jdk` | npm `rea-agents` | ✅ registrato 2026-12-06 con `rea setup --client claude_code --yes` (+ skill reverse-engineer-anything). Versione 6.7.0 perché la 6.8+ richiede Node 24.22 (qui 24.19). Script di installazione di `frida` bloccato da npm (non serve per l'analisi statica) |
 | studio-one **(PC Ricky)** | Comanda PreSonus Studio One: legge i file .song e parla con Studio One aperto tramite un dispositivo-ponte dentro l'app (trasporto, tracce, marker, insert, mandate, registrazione) | `C:\Users\ricky\OneDrive\Desktop\studio-one-mcp\src\server.js` (node; repo 22 MB sul Desktop sincronizzato da OneDrive) | github.com/NeanderthalMan/studio-one-mcp 0.1.0 | ✅ connesso (trovato al controllo del 2026-12-07, cartella creata 2026-09-28) |
+| serum-mcp **(PC Ricky)** | Crea e modifica preset di Xfer Serum 2 a parole: Claude sceglie i parametri, il server scrive il file `.SerumPreset` (header XferJson + CBOR compresso zstd) nella cartella User di Serum. Non comanda Serum dal vivo e non produce audio: i preset vanno ascoltati. 7 tool: generate_preset, edit_preset, describe_preset, find_reference_presets, list_parameters, list_sample_files, analyze_sample_file | `D:\PROGETTI AI\serum-mcp\.venv\Scripts\serum-mcp.exe` (env SERUM_PRESETS_PATH=`C:\Users\ricky\OneDrive\Documenti\Xfer\Serum 2 Presets\Presets\User`, PYTHONUTF8=1) | github.com/Celian-mrc/serum-mcp 0.1.0 (commit eada85a, MIT) | ✅ registrato 2026-12-13 (user scope, backup `.claude.json.bak-serum-mcp`). Venv Python 3.12 (133 MB su D:); uv non c'è, installato con pip e dipendenze fissate alle versioni di `uv.lock` (pip prendeva mcp 2.3.0, il progetto usa 1.28.1). Codice letto: niente rete né processi esterni, scrive solo in Presets/Tables/Samples di Serum. 277 test ok; prova via stdio: preset generato e riletto. Skill `serum-sound-design` del repo (3,6 MB) non installata. La cartella dei preset è su OneDrive |
 | Connettori claude.ai **(PC Ricky)** | Claude Docs, Gmail, Microsoft 365 (collegati all'account claude.ai, non installati in locale) | — | claude.ai | ✅ Claude Docs e Gmail connessi; ❌ Microsoft 365 da autenticare (`/mcp`) |
 
 **REA — come è stato installato** (PowerShell blocca `npm`, usare `npm.cmd`):
@@ -149,6 +150,7 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-13 — (PC Ricky) MCP **serum-mcp** (github.com/Celian-mrc/serum-mcp 0.1.0, MIT) clonato in `D:\PROGETTI AI\serum-mcp` + venv Python 3.12 + registrato in Claude (user scope): preset di Serum 2 a parole, scritti in `Documenti\Xfer\Serum 2 Presets\Presets\User`; 277 test ok, prova via stdio ok
 - 2026-12-07 — (PC Ricky) skill **cli-anything-bryce** (scritta qui): CLI `bryce-cli` per Bryce 6.3 (`E:\BRYCE 3D`): genera terreni PGM 16 bit / PNG / OBJ e apre il programma. Bryce non ha scripting: non lo comanda. Importazione in Bryce non ancora verificata
 
 - 2026-12-07 — (PC Ricky) controllo settimanale: skill **reverse-engineer-anything** (REA v42, 73 KB) copiata per la prima volta nel repo come backup
