@@ -165,6 +165,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) Font **Segoe Fluent Icons** da Microsoft (aka.ms/SegoeFluentIcons), installato per l'utente: serve a PixelPerch su Windows 10. Zip in `D:\Programmi\PixelPerch\_font`
+- 2026-12-14 — (PC Ricky) Eden: impostazioni e chiavi copiate nella vera `%APPDATA%\eden` (prima esistevano solo nella copia privata dell'app Claude); 29 file verificati
 - 2026-12-14 — (PC Ricky) Segnalibro Edge di PixelPerch aggiunto in "progetti github" (Profilo 2)
 - 2026-12-14 — (PC Ricky) **MarkItDown 0.1.10** (microsoft/markitdown, `pip install "markitdown[all]"`) in `D:\PROGETTI AI\markitdown`, venv Python 3.12; uso: `.venv\Scripts\markitdown.exe file -o file.md`; testato su un HTML
 - 2026-12-14 — (PC Ricky) **PixelPerch 1.2.9** estratto in `D:\Programmi\PixelPerch\PixelPerch` e avviato; **Muelle disinstallato** (si tiene una sola dock)
