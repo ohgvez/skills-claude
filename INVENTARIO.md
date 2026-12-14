@@ -156,7 +156,7 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 - Eden / Eglantine aperti → Prestazioni elevate, CPU max 99% (turbo spento, contro il surriscaldamento);
 - in tutti gli altri casi → Bilanciato, CPU max 99%.
 
-Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo script stava in `%LOCALAPPDATA%\GestioneEnergia`, ma esisteva solo dentro il pacchetto MSIX dell'app Claude, quindi non è mai stato in esecuzione. Non è ancora nell'Esecuzione automatica: a ogni riavvio va riavviato.
+Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo script stava in `%LOCALAPPDATA%\GestioneEnergia`, ma esisteva solo dentro il pacchetto MSIX dell'app Claude, quindi non è mai stato in esecuzione. Dal 2026-12-14 parte con Windows: collegamento `Gestione Energia.lnk` nella cartella Esecuzione automatica dell'utente (powershell nascosto).
 
 ---
 
@@ -164,6 +164,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **Gestore energia** messo in Esecuzione automatica (`Startup\Gestione Energia.lnk`)
 - 2026-12-13 — (PC Ricky) **Gestore energia** spostato in `D:\Programmi\GestioneEnergia` (prima era solo nello spazio MSIX dell'app Claude) e avviato. Aggiunto Eglantine al profilo "gioco", lo stesso di Eden
 - 2026-12-13 — (PC Ricky) **Eglantine v1.0.1** (Switch 2, prima serie stabile) in `D:\EMULAZIONE SW2\eglantine v1.0.1 pgo`; **Soundly** gratuito in `C:\Program Files\Soundly` per le librerie SFX Krotos; file `Desktop\Arturia V Collection 11 - lista strumenti.txt` (45 strumenti dal sito Arturia)
 - 2026-12-13 — (PC Ricky) **FileZilla 3.72.1** portatile in `D:\Programmi\FileZilla-3.72.1` con il sito "PS4 (GoldHEN)"; cartella **EmuFive** mandata alla PS4 (192.168.1.192:2121) in `/data/linux/boot`, `/data/payloads`, `/user/home`
