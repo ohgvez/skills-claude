@@ -164,6 +164,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **Advisor di Claude Code** (`/advisor`, sperimentale) impostato su Opus: `"advisorModel": "opus"` in `~\.claude\settings.json` (backup `settings.json.bak-advisor`). Il modello principale consulta Opus nei passaggi difficili; per spegnerlo `/advisor off`. Non è una skill, nessun download
 - 2026-12-14 — (PC Ricky) **CrystalDiskInfo 9.9.5 Shizuku Edition** (setup ufficiale SourceForge, SHA-256 uguale al manifest winget, firma CrystalMark valida) in `D:\Programmi\CrystalDiskInfo-Shizuku`, collegamento sul Desktop
 - 2026-12-14 — (PC Ricky) **Gestore energia** messo in Esecuzione automatica (`Startup\Gestione Energia.lnk`)
 - 2026-12-13 — (PC Ricky) **Gestore energia** spostato in `D:\Programmi\GestioneEnergia` (prima era solo nello spazio MSIX dell'app Claude) e avviato. Aggiunto Eglantine al profilo "gioco", lo stesso di Eden
