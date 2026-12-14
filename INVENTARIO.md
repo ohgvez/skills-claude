@@ -164,6 +164,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **CrystalDiskInfo 9.9.5 Shizuku Edition** (setup ufficiale SourceForge, SHA-256 uguale al manifest winget, firma CrystalMark valida) in `D:\Programmi\CrystalDiskInfo-Shizuku`, collegamento sul Desktop
 - 2026-12-14 — (PC Ricky) **Gestore energia** messo in Esecuzione automatica (`Startup\Gestione Energia.lnk`)
 - 2026-12-13 — (PC Ricky) **Gestore energia** spostato in `D:\Programmi\GestioneEnergia` (prima era solo nello spazio MSIX dell'app Claude) e avviato. Aggiunto Eglantine al profilo "gioco", lo stesso di Eden
 - 2026-12-13 — (PC Ricky) **Eglantine v1.0.1** (Switch 2, prima serie stabile) in `D:\EMULAZIONE SW2\eglantine v1.0.1 pgo`; **Soundly** gratuito in `C:\Program Files\Soundly` per le librerie SFX Krotos; file `Desktop\Arturia V Collection 11 - lista strumenti.txt` (45 strumenti dal sito Arturia)
