@@ -165,6 +165,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **REAPER 7.79 disinstallato** (la DAW usata è Studio One)
 - 2026-12-14 — (PC Ricky) **claude-blender-skills** (mromidev, MIT, commit 567116b): skill `blender-film`, `blender-forest`, `blender-car-film` copiate in `~\.claude\skills`, sorgente in `D:\PROGETTI AI\claude-blender-skills`; segnalibro Edge aggiunto
 - 2026-12-14 — (PC Ricky) Librerie di effetti gratuite da 99Sounds (royalty-free anche commerciale): **Cinematic Transitions** (50 wav) e **Vinyl Noise SFX** (37 wav) in `D:\Rap Sounds`, zip in `D:\Rap Sounds - zip originali`
 - 2026-12-14 — (PC Ricky) Regola in `~\.claude\CLAUDE.md`: i PDF ricevuti vanno convertiti con MarkItDown prima di leggerli
