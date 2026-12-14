@@ -151,12 +151,20 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 **(PC Ricky)** FileZilla 3.72.1 (filezilla-project.org, zip ufficiale senza offerte, SHA-512 verificato, exe firmato Tim Kosse) in `D:\Programmi\FileZilla-3.72.1`, portatile: `fzdefaults.xml` sposta le impostazioni in `config\` accanto al programma; sito salvato "PS4 (GoldHEN)" = 192.168.1.192 porta 2121, FTP normale, anonimo, 1 connessione. Collegamento `FileZilla.lnk` sul Desktop. **EmuFive** (Linux per PS4, `Desktop\EmuFive`) mandato alla PS4 via FTP seguendo i nomi delle sottocartelle: `bootargs.txt`, `bzImage`, `initramfs.cpio.gz` → `/data/linux/boot/`; `linux-2048mb.bin` → `/data/payloads/`; `ps5-ps4-rootfs.tar.xz` → `/user/home/` (inviati con curl, dimensioni verificate; il Wi-Fi verso la PS4 fa solo 100-160 KB/s, il rootfs da 381 MB ha richiesto ~35 min e una ripresa con `curl -C -`).
 
+**(PC Ricky)** Gestore energia automatico (script scritto qui, nessun download) in `D:\Programmi\GestioneEnergia`. `gestione-energia.ps1` gira nascosto e ogni 5 s sceglie il piano energetico:
+- Studio One / Kontakt aperti → Prestazioni elevate, turbo CPU al 100%;
+- Eden / Eglantine aperti → Prestazioni elevate, CPU max 99% (turbo spento, contro il surriscaldamento);
+- in tutti gli altri casi → Bilanciato, CPU max 99%.
+
+Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo script stava in `%LOCALAPPDATA%\GestioneEnergia`, ma esisteva solo dentro il pacchetto MSIX dell'app Claude, quindi non è mai stato in esecuzione. Non è ancora nell'Esecuzione automatica: a ogni riavvio va riavviato.
+
 ---
 
 ## Registro cronologico
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-13 — (PC Ricky) **Gestore energia** spostato in `D:\Programmi\GestioneEnergia` (prima era solo nello spazio MSIX dell'app Claude) e avviato. Aggiunto Eglantine al profilo "gioco", lo stesso di Eden
 - 2026-12-13 — (PC Ricky) **Eglantine v1.0.1** (Switch 2, prima serie stabile) in `D:\EMULAZIONE SW2\eglantine v1.0.1 pgo`; **Soundly** gratuito in `C:\Program Files\Soundly` per le librerie SFX Krotos; file `Desktop\Arturia V Collection 11 - lista strumenti.txt` (45 strumenti dal sito Arturia)
 - 2026-12-13 — (PC Ricky) **FileZilla 3.72.1** portatile in `D:\Programmi\FileZilla-3.72.1` con il sito "PS4 (GoldHEN)"; cartella **EmuFive** mandata alla PS4 (192.168.1.192:2121) in `/data/linux/boot`, `/data/payloads`, `/user/home`
 - 2026-12-13 — (PC Ricky) **Roba per iOS** in `D:\Roba per iOS`: WSM 0.2.7 e vphone-windows 0.5.35 installati lì (setup dalle Releases, SHA-256 verificati), xtool 1.24.0 spostato dal Desktop, sorgenti dei 3 repo clonati; attivati WSL, Virtual Machine Platform e Windows Hypervisor Platform (riavvio da fare)
