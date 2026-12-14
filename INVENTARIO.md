@@ -165,6 +165,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **PixelPerch 1.2.9** (Dynamic Island + dock per Windows, Rover1218/PixelPerch, MIT): solo scaricato lo zip portatile in `D:\Programmi\PixelPerch\_download` (SHA-256 uguale, Defender ok, exe caricato a mano dall'autore), non estratto
 - 2026-12-14 — (PC Ricky) **rust-blender-mcp 0.5.7** in `D:\PROGETTI AI\rust-blender-mcp`, registrato in Claude come `blender`
 - 2026-12-14 — (PC Ricky) **Serein** nightly 1.0.0-20261213.129 (client Discord non ufficiale, ViceVerse-cz/Serein): solo scaricato lo zip portatile in `D:\Programmi\Serein\_download` (SHA-256 uguale, Defender ok), non estratto
 - 2026-12-14 — (PC Ricky) Segnalibri Edge (Profilo 2, "progetti github"): Muelle, Serein, rust-blender-mcp, markitdown
