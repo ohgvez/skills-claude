@@ -165,6 +165,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-14 — (PC Ricky) **Sniffnet 1.6.0** (`C:\Program Files\Sniffnet`) e driver **Npcap 1.90**; installer in `D:\Programmi\Sniffnet\_download`, firme valide. Segnalibri Edge: sniffnet, headroom
 - 2026-12-14 — (PC Ricky) **Headroom 0.46.0** (`headroom-ai`, headroomlabs-ai, Apache-2.0) in `D:\PROGETTI AI\headroom` (venv), solo libreria, **non collegato a Claude**. Prova `prova.py` offline: log 16260→181 token, tabella JSON 17569→5068, testo normale invariato. Telemetria attiva di default: usare `HEADROOM_OFFLINE=1`
 - 2026-12-14 — (PC Ricky) **REAPER 7.79 disinstallato** (la DAW usata è Studio One)
 - 2026-12-14 — (PC Ricky) **claude-blender-skills** (mromidev, MIT, commit 567116b): skill `blender-film`, `blender-forest`, `blender-car-film` copiate in `~\.claude\skills`, sorgente in `D:\PROGETTI AI\claude-blender-skills`; segnalibro Edge aggiunto
