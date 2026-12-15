@@ -152,7 +152,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\jolteon` **(PC Ricky)** | Renderer 3D per agenti, commit 211fdc4. **Scaricato, non attivo**: c'è solo il codice, l'autore non pubblica un programma per Windows e qui Rust non è installato per compilarlo | wrong-nebula/jolteon (MIT) |
 | `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
 | `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
-| `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, menu verificati a 60 fps; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
+| `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, schermata iniziale vista a 60 fps, gara non ancora misurata; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
 
 ## 5. App / software installati rilevanti
 
