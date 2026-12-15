@@ -57,6 +57,7 @@ Backup config: `.claude.json.rea.backup`. Ghidra in `C:\Users\Federico\ghidra\gh
 | watermarks-remover 0.5.0 (guillaumemeyer/watermarks-remover) | remove-ai-marks, clean-user-facing-text come plugin | ✅ (PC MSI), installato 2026-08-30 |
 | agent-skills 0.6.15 (addyosmani/agent-skills, MIT) | 25 skill di ingegneria (spec → plan → build → test → review → ship: TDD, debugging, sicurezza, performance, API, ADR, git, CI/CD…) + 9 comandi `/spec` `/plan` `/build` `/test` `/review` `/ship` `/code-simplify` `/constraints` `/webperf` (se il nome è già preso: `/agent-skills:review`) + 4 agenti (code-reviewer, security-auditor, test-engineer, web-performance-auditor). Nessun hook attivo (quelli in `hooks/` sono opzionali, da collegare a mano) | ✅ (PC MSI). Installazione: `claude plugin marketplace add https://github.com/addyosmani/agent-skills.git` poi `claude plugin install agent-skills@addy-agent-skills`; senza chiavi SSH serve forzare HTTPS (`url.https://github.com/.insteadOf git@github.com:`). Skill non copiate nel repo: è un plugin, si aggiorna da sé |
 | agent-skills 0.6.19 + watermarks-remover 0.7.0 **(PC Ricky)** | Gli stessi plugin, installati sul PC Ricky il 2026-12-06 con `claude plugin marketplace add` + `claude plugin install` (marketplace addy-agent-skills e watermarks-remover, scope user) | ✅ attivi; watermarks-remover ha una opzione ancora da impostare (`/plugin configure`) |
+| egm 0.2.0, Elephant-Goldfish Model **(PC Ricky)** (google/elephant-goldfish-model, Apache-2.0) | Progettare software con due ruoli: l'elefante conosce il progetto e scrive la specifica, i pesci rossi (agenti senza memoria della chat) la controllano a occhi freschi. 9 skill, si parte da `/egm:egm` | ✅ installato 2026-12-15 (scope user), nessun hook; le revisioni usano più agenti, quindi più token |
 
 ## 3. Skill (`C:\Users\Federico\.claude\skills`, (PC MSI) `C:\Users\Trevor Ohhvez\.claude\skills`, backup in questo repo)
 
@@ -96,6 +97,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-12-15 (PC Ricky) | Scelte da ECC (12) | github.com/affaan-m/ECC, ex Everything Claude Code (MIT, commit 98f77d1), copiate da `D:\PROGETTI AI\ECC\skills` | config-gc (pulizia di `.claude`, chiede conferma per ogni voce), data-scraper-agent (raccolta automatica di annunci, prezzi, notizie; vuole una chiave Gemini), blender-motion-state-inspection, taste (direzione artistica per video musicali), taste-distillation (look e ritmo da video di riferimento; dipendenze Python non installate, la parte fal.ai è a pagamento), manim-video (Manim non installato), generating-python-installer, windows-desktop-e2e, short-video-distribution (pubblicare su TikTok, Shorts e Reels, sempre con conferma), video-editing (gli effetti Fusion inclusi si installano solo su Mac), council (quattro pareri su una decisione), mcp-server-patterns |
 | 2026-12-15 (PC Ricky) | Video di lancio (1) | github.com/latent-spaces/brag (MIT, commit 0637943, 0.6.0), copiata da `D:\PROGETTI AI\brag\skills\brag` | brag ✅ (`/brag` in un progetto, o con l'indirizzo di un sito: video di circa 20 secondi con musica e testo da pubblicare; con Opus 5.5, Sonnet 5.5 e Fable 5.2 usa da sola la versione leggera `slim.md`) |
 | 2026-12-15 (PC Ricky) | Videogiochi (8 su 83) | github.com/gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, commit 5e8c07b), copiate da `D:\PROGETTI AI\awesome-gamedev-agent-skills` | router (sceglie la skill giusta; nota locale: le 75 non installate le legge dal disco D), game-loop (un gioco intero da un'idea), prototype-fast, web-game-playtest, create-game-assets, game-visuals, game-feel, level-design ✅ |
+| 2026-12-15 (PC Ricky) | Grafica dei siti (1) | github.com/heydamir/unslop (CC BY 4.0, autore Damir Sokolovsky, commit 896748a), copiata da `D:\PROGETTI AI\unslop\skills\unslop` | unslop ✅ (`/unslop`: toglie l'aspetto da sito fatto con l'AI; mostra prima i difetti e la direzione, poi corregge. Video e copia di siti dal vivo vogliono Playwright e ffmpeg) |
 
 ## 4. Repo clonati / progetti
 
@@ -138,6 +140,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\unity-mcp` **(PC Ricky)** | MCP for Unity 10.3.0: fa comandare l'editor di Unity a Claude (scene, oggetti, script C#, test). Server Python pronto nel suo venv (Python 3.12). **Scaricato, non attivo**: Unity non è installato su questo PC. Per attivarlo: installare Unity (2021.3 o più nuovo), aggiungere il pacchetto `MCPForUnity` al progetto, poi registrare `.venv\Scripts\mcp-for-unity.exe --transport stdio` come MCP con `DISABLE_TELEMETRY=true` (di base manda dati d'uso) | CoplayDev/unity-mcp (MIT, commit aa5fc63) |
 | `D:\PROGETTI AI\brag` **(PC Ricky)** | Sorgente della skill brag (sezione 3), con musiche ed esempi (109 MB) | latent-spaces/brag (MIT) |
 | `D:\PROGETTI AI\awesome-gamedev-agent-skills` **(PC Ricky)** | 82 skill per 12 motori di gioco (Godot, Unity, Unreal, three.js, Roblox…) più il router. Magazzino: 8 installate (sezione 3), le altre lette da qui quando servono | gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0) |
+| `D:\PROGETTI AI\unslop` **(PC Ricky)** | Sorgente della skill unslop (sezione 3), con esempi | heydamir/unslop (CC BY 4.0) |
+| `D:\PROGETTI AI\elephant-goldfish-model` **(PC Ricky)** | Sorgente e documentazione del plugin egm di Google (sezione 2), commit 9e9b717 | google/elephant-goldfish-model (Apache-2.0) |
 
 ## 5. App / software installati rilevanti
 
@@ -178,6 +182,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **Elephant-Goldfish Model** (google/elephant-goldfish-model) clonato in `D:\PROGETTI AI\elephant-goldfish-model` e plugin `egm` 0.2.0 installato
+- 2026-12-15 — (PC Ricky) **unslop** (heydamir/unslop) clonato in `D:\PROGETTI AI\unslop` e skill installata
 - 2026-12-15 — (PC Ricky) **awesome-gamedev-agent-skills** clonato in `D:\PROGETTI AI\awesome-gamedev-agent-skills`; installate 8 skill (router compreso), le altre si leggono dal disco
 - 2026-12-15 — (PC Ricky) **brag** (latent-spaces/brag 0.6.0) clonato in `D:\PROGETTI AI\brag` e skill installata
 - 2026-12-15 — (PC Ricky) **MCP for Unity 10.3.0** (CoplayDev/unity-mcp) scaricato in `D:\PROGETTI AI\unity-mcp` con il suo venv; non attivo perché Unity non è installato
