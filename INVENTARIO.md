@@ -131,6 +131,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\graphify` **(PC Ricky)** | graphify 0.9.130 (pip `graphifyy`, Graphify-Labs): trasforma cartelle di codice/documenti/immagini/video in un knowledge graph interrogabile; skill `/graphify .` | pypi.org/project/graphifyy |
 | `D:\PROGETTI AI\craft-anything` **(PC Ricky)** | Craft Anything (ArtCraft): studia siti, app e giochi e fa costruire una versione propria a un agente (usa il tuo Claude Code). Motore in Rust, 320 strumenti anche da CLI e MCP, alpha. Codice clonato il 2026-12-15 (commit d7eb8884, 61 MB, non compilato: Rust non installato). L'**app 0.7.0** (ultima stabile) era già installata in `C:\Program Files\Craft Anything`, firma valida, con `craft-anything-cli.exe`; MCP non collegato a Claude | storytold/craft-anything (MIT/Apache-2.0) |
 | `D:\PROGETTI AI\ECC` **(PC Ricky)** | ECC, ex Everything Claude Code: 328 skill, 72 agenti, 99 comandi, hook. Clonato il 2026-12-15 (commit 98f77d1, 92 MB) solo come magazzino: **non installato**, nessun hook, agente o comando attivo; in uso solo 12 skill (sezione 3) | affaan-m/ECC (MIT) |
+| `D:\PROGETTI AI\second-brain` **(PC Ricky)** | Second brain: mappa navigabile di questo inventario (skill, plugin, MCP, progetti, app, repo GitHub, registro) fatta con graphify da uno script scritto qui (`aggiorna.py`, niente AI né token). `apri.cmd` apre la mappa, `aggiorna.cmd` la rifà, `schede\` si apre anche con Obsidian. Solo in locale. Da rifare dopo ogni modifica dell'inventario | — |
+| `D:\PROGETTI AI\blender-biliardo` **(PC Ricky)** | Scena Blender animata: tavolo da biliardo e giocatore che spacca (`build_biliardo.py`, `biliardo.blend`, anteprima mp4), fatta qui il 2026-12-15 | — |
 
 ## 5. App / software installati rilevanti
 
@@ -171,6 +173,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **second-brain** creato in `D:\PROGETTI AI\second-brain` con graphify: mappa di tutto l'inventario
 - 2026-12-15 — (PC Ricky) **ECC** (affaan-m/ECC, ex Everything Claude Code) clonato in `D:\PROGETTI AI\ECC`; installate 12 skill su 328 dopo averle controllate, niente hook
 - 2026-12-15 — (PC Ricky) **6 skill per cercare lavoro** (paramchoudhary/resumeskills, MIT) installate con `npx skills add -g -y` in `~\.claude\skills`: testo letto prima, nessun comando o script dentro
 - 2026-12-15 — (PC Ricky) **craft-anything** (storytold/craft-anything) clonato in `D:\PROGETTI AI\craft-anything`; l'app 0.7.0 era già installata, ora segnata nell'inventario
