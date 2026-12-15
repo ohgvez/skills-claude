@@ -98,6 +98,9 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-12-15 (PC Ricky) | Video di lancio (1) | github.com/latent-spaces/brag (MIT, commit 0637943, 0.6.0), copiata da `D:\PROGETTI AI\brag\skills\brag` | brag ✅ (`/brag` in un progetto, o con l'indirizzo di un sito: video di circa 20 secondi con musica e testo da pubblicare; con Opus 5.5, Sonnet 5.5 e Fable 5.2 usa da sola la versione leggera `slim.md`) |
 | 2026-12-15 (PC Ricky) | Videogiochi (8 su 83) | github.com/gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, commit 5e8c07b), copiate da `D:\PROGETTI AI\awesome-gamedev-agent-skills` | router (sceglie la skill giusta; nota locale: le 75 non installate le legge dal disco D), game-loop (un gioco intero da un'idea), prototype-fast, web-game-playtest, create-game-assets, game-visuals, game-feel, level-design ✅ |
 | 2026-12-15 (PC Ricky) | Grafica dei siti (1) | github.com/heydamir/unslop (CC BY 4.0, autore Damir Sokolovsky, commit 896748a), copiata da `D:\PROGETTI AI\unslop\skills\unslop` | unslop ✅ (`/unslop`: toglie l'aspetto da sito fatto con l'AI; mostra prima i difetti e la direzione, poi corregge. Video e copia di siti dal vivo vogliono Playwright e ffmpeg) |
+| 2026-12-15 (PC Ricky) | 3D da riga di comando (3) | github.com/wrong-nebula: sculta, hullyeah, bonedry (SKILL.md del progetto + nota locale con il percorso del programma) | sculta ✅ (crea modelli 3D precisi: pezzi, ingranaggi, scatole; esporta glb, step, stl), hullyeah ✅ (ripara e alleggerisce modelli 3D scansionati o fatti con l'AI), bonedry ✅ (ossa, movimento e animazione di modelli 3D e 2D) |
+| 2026-12-15 (PC Ricky) | Cortometraggi (1) | github.com/JamesDimachkie/make-the-film (Apache-2.0, commit 04f6df4) | make-the-film ✅ (metodo per fare un corto con immagini e suono partendo da una frase) |
+| 2026-12-15 (PC Ricky) | Scrittura (1) | github.com/blader/humanizer (MIT, commit a7d8ee0) | humanizer ✅ (riscrive i testi che suonano fatti dall'AI senza cambiarne il senso; regole pensate per l'inglese) |
 
 ## 4. Repo clonati / progetti
 
@@ -143,6 +146,12 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\awesome-gamedev-agent-skills` **(PC Ricky)** | 82 skill per 12 motori di gioco (Godot, Unity, Unreal, three.js, Roblox…) più il router. Magazzino: 8 installate (sezione 3), le altre lette da qui quando servono | gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0) |
 | `D:\PROGETTI AI\unslop` **(PC Ricky)** | Sorgente della skill unslop (sezione 3), con esempi | heydamir/unslop (CC BY 4.0) |
 | `D:\PROGETTI AI\elephant-goldfish-model` **(PC Ricky)** | Sorgente e documentazione del plugin egm di Google (sezione 2), commit 9e9b717 | google/elephant-goldfish-model (Apache-2.0) |
+| `D:\PROGETTI AI\sculta` **(PC Ricky)** | Motore di modellazione 3D per agenti. Programma Windows 0.4.7 in `app\` (SHA-256 e Defender ok); server MCP `sculta-mcp.exe` presente ma non registrato | wrong-nebula/sculta (GPL-3.0) |
+| `D:\PROGETTI AI\hullyeah` **(PC Ricky)** | Pulizia e conversione di modelli 3D per i giochi. Programma Windows 0.4.0 in `app\` (SHA-256 e Defender ok); MCP presente ma non registrato | wrong-nebula/hullyeah (MIT o Apache-2.0) |
+| `D:\PROGETTI AI\bonedry` **(PC Ricky)** | Scheletri e animazione 3D/2D. Programma Windows 0.2.0 in `app\` (SHA-256 e Defender ok); MCP presente ma non registrato | wrong-nebula/bonedry (MIT) |
+| `D:\PROGETTI AI\jolteon` **(PC Ricky)** | Renderer 3D per agenti, commit 211fdc4. **Scaricato, non attivo**: c'è solo il codice, l'autore non pubblica un programma per Windows e qui Rust non è installato per compilarlo | wrong-nebula/jolteon (MIT) |
+| `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
+| `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
 
 ## 5. App / software installati rilevanti
 
@@ -184,6 +193,9 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 - 2026-12-15 — (PC Ricky) **Bot Vinted** creato in `D:\PROGETTI AI\vinted-bot` (venv Py3.12, curl_cffi + requests): `search` per prezzo/parole, `watch` per nuovi annunci con sconto minimo vs mediana; l'endpoint `/api/v2/catalog/items` risponde 404, quindi legge l'HTML di `/catalog`. Telegram non configurato (token vuoto)
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **humanizer** (blader/humanizer) clonato in `D:\PROGETTI AI\humanizer` e skill installata
+- 2026-12-15 — (PC Ricky) **make-the-film** (JamesDimachkie/make-the-film) clonato in `D:\PROGETTI AI\make-the-film` e skill installata
+- 2026-12-15 — (PC Ricky) **sculta 0.4.7, hullyeah 0.4.0, bonedry 0.2.0** (wrong-nebula) in `D:\PROGETTI AI\<nome>`, programmi Windows e skill installati; **jolteon** solo codice, non attivo
 - 2026-12-15 — (PC Ricky) **Elephant-Goldfish Model** (google/elephant-goldfish-model) clonato in `D:\PROGETTI AI\elephant-goldfish-model` e plugin `egm` 0.2.0 installato
 - 2026-12-15 — (PC Ricky) **unslop** (heydamir/unslop) clonato in `D:\PROGETTI AI\unslop` e skill installata
 - 2026-12-15 — (PC Ricky) **awesome-gamedev-agent-skills** clonato in `D:\PROGETTI AI\awesome-gamedev-agent-skills`; installate 8 skill (router compreso), le altre si leggono dal disco
