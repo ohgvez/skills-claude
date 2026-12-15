@@ -165,6 +165,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **FFmpeg 9.1** (Gyan full build, winget `Gyan.FFmpeg`) in `D:\Programmi\FFmpeg\ffmpeg-9.1-full_build\bin`; alias `ffmpeg`/`ffprobe`/`ffplay` in `~\AppData\Local\Microsoft\WinGet\Links` (nel PATH). Serve alla skill motionmaxxing per i render video. ✅ `ffmpeg -version` ok.
 - 2026-12-15 — (PC Ricky) Skill **motionmaxxing** (Tejashmakwana, Apache-2.0, commit 8c8ec0f) in `~\.claude\skills\motionmaxxing`, sorgente in `D:\PROGETTI AI\motionmaxxing`. Per renderizzare serve ffmpeg, non trovato nel PATH
 - 2026-12-14 — (PC Ricky) **Sniffnet 1.6.0** (`C:\Program Files\Sniffnet`) e driver **Npcap 1.90**; installer in `D:\Programmi\Sniffnet\_download`, firme valide. Segnalibri Edge: sniffnet, headroom
 - 2026-12-14 — (PC Ricky) **Headroom 0.46.0** (`headroom-ai`, headroomlabs-ai, Apache-2.0) in `D:\PROGETTI AI\headroom` (venv), solo libreria, **non collegato a Claude**. Prova `prova.py` offline: log 16260→181 token, tabella JSON 17569→5068, testo normale invariato. Telemetria attiva di default: usare `HEADROOM_OFFLINE=1`
