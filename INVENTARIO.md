@@ -94,6 +94,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-11-21 | Video (1) | github.com/bradautomates/claude-video (MIT), cartella `skills/watch` | watch ✅ (`/watch <URL o file>`: yt-dlp + ffmpeg → fotogrammi con timestamp + sottotitoli; configurata motore local, detail balanced, fallback trascrizione none; nota locale su PATH di yt-dlp/Deno e opzioni Gemini/WhisperX) |
 | 2026-12-15 (PC Ricky) | Ricerca lavoro (6) | github.com/paramchoudhary/resumeskills (MIT, solo SKILL.md, letti prima) via `npx skills add -g` | job-description-analyzer, resume-tailor, resume-ats-optimizer, cover-letter-generator, interview-prep-generator, linkedin-profile-optimizer ✅ — in inglese, uso: annuncio → analyzer → tailor → cover letter |
 | 2026-12-15 (PC Ricky) | Scelte da ECC (12) | github.com/affaan-m/ECC, ex Everything Claude Code (MIT, commit 98f77d1), copiate da `D:\PROGETTI AI\ECC\skills` | config-gc (pulizia di `.claude`, chiede conferma per ogni voce), data-scraper-agent (raccolta automatica di annunci, prezzi, notizie; vuole una chiave Gemini), blender-motion-state-inspection, taste (direzione artistica per video musicali), taste-distillation (look e ritmo da video di riferimento; dipendenze Python non installate, la parte fal.ai è a pagamento), manim-video (Manim non installato), generating-python-installer, windows-desktop-e2e, short-video-distribution (pubblicare su TikTok, Shorts e Reels, sempre con conferma), video-editing (gli effetti Fusion inclusi si installano solo su Mac), council (quattro pareri su una decisione), mcp-server-patterns |
+| 2026-12-15 (PC Ricky) | Video di lancio (1) | github.com/latent-spaces/brag (MIT, commit 0637943, 0.6.0), copiata da `D:\PROGETTI AI\brag\skills\brag` | brag ✅ (`/brag` in un progetto, o con l'indirizzo di un sito: video di circa 20 secondi con musica e testo da pubblicare; con Opus 5.5, Sonnet 5.5 e Fable 5.2 usa da sola la versione leggera `slim.md`) |
+| 2026-12-15 (PC Ricky) | Videogiochi (8 su 83) | github.com/gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, commit 5e8c07b), copiate da `D:\PROGETTI AI\awesome-gamedev-agent-skills` | router (sceglie la skill giusta; nota locale: le 75 non installate le legge dal disco D), game-loop (un gioco intero da un'idea), prototype-fast, web-game-playtest, create-game-assets, game-visuals, game-feel, level-design ✅ |
 
 ## 4. Repo clonati / progetti
 
@@ -133,6 +135,9 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\ECC` **(PC Ricky)** | ECC, ex Everything Claude Code: 328 skill, 72 agenti, 99 comandi, hook. Clonato il 2026-12-15 (commit 98f77d1, 92 MB) solo come magazzino: **non installato**, nessun hook, agente o comando attivo; in uso solo 12 skill (sezione 3) | affaan-m/ECC (MIT) |
 | `D:\PROGETTI AI\second-brain` **(PC Ricky)** | Second brain: mappa navigabile di questo inventario (skill, plugin, MCP, progetti, app, repo GitHub, registro) fatta con graphify da uno script scritto qui (`aggiorna.py`, niente AI né token). `apri.cmd` apre la mappa, `aggiorna.cmd` la rifà, `schede\` si apre anche con Obsidian. Solo in locale. Da rifare dopo ogni modifica dell'inventario | — |
 | `D:\PROGETTI AI\blender-biliardo` **(PC Ricky)** | Scena Blender animata: tavolo da biliardo e giocatore che spacca (`build_biliardo.py`, `biliardo.blend`, anteprima mp4), fatta qui il 2026-12-15 | — |
+| `D:\PROGETTI AI\unity-mcp` **(PC Ricky)** | MCP for Unity 10.3.0: fa comandare l'editor di Unity a Claude (scene, oggetti, script C#, test). Server Python pronto nel suo venv (Python 3.12). **Scaricato, non attivo**: Unity non è installato su questo PC. Per attivarlo: installare Unity (2021.3 o più nuovo), aggiungere il pacchetto `MCPForUnity` al progetto, poi registrare `.venv\Scripts\mcp-for-unity.exe --transport stdio` come MCP con `DISABLE_TELEMETRY=true` (di base manda dati d'uso) | CoplayDev/unity-mcp (MIT, commit aa5fc63) |
+| `D:\PROGETTI AI\brag` **(PC Ricky)** | Sorgente della skill brag (sezione 3), con musiche ed esempi (109 MB) | latent-spaces/brag (MIT) |
+| `D:\PROGETTI AI\awesome-gamedev-agent-skills` **(PC Ricky)** | 82 skill per 12 motori di gioco (Godot, Unity, Unreal, three.js, Roblox…) più il router. Magazzino: 8 installate (sezione 3), le altre lette da qui quando servono | gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0) |
 
 ## 5. App / software installati rilevanti
 
@@ -173,6 +178,9 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **awesome-gamedev-agent-skills** clonato in `D:\PROGETTI AI\awesome-gamedev-agent-skills`; installate 8 skill (router compreso), le altre si leggono dal disco
+- 2026-12-15 — (PC Ricky) **brag** (latent-spaces/brag 0.6.0) clonato in `D:\PROGETTI AI\brag` e skill installata
+- 2026-12-15 — (PC Ricky) **MCP for Unity 10.3.0** (CoplayDev/unity-mcp) scaricato in `D:\PROGETTI AI\unity-mcp` con il suo venv; non attivo perché Unity non è installato
 - 2026-12-15 — (PC Ricky) **second-brain** creato in `D:\PROGETTI AI\second-brain` con graphify: mappa di tutto l'inventario
 - 2026-12-15 — (PC Ricky) **ECC** (affaan-m/ECC, ex Everything Claude Code) clonato in `D:\PROGETTI AI\ECC`; installate 12 skill su 328 dopo averle controllate, niente hook
 - 2026-12-15 — (PC Ricky) **6 skill per cercare lavoro** (paramchoudhary/resumeskills, MIT) installate con `npx skills add -g -y` in `~\.claude\skills`: testo letto prima, nessun comando o script dentro
