@@ -93,6 +93,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-11-19 | Scraping (1) | github.com/D4Vinci/Scrapling (BSD-3-Clause), cartella `agent-skill\Scrapling-Skill` | scrapling-official ✅ (CLI `scrapling extract`, fetcher, spider, parsing adattivo; nota locale: percorso del venv, PYTHONUTF8, preferire l'MCP) |
 | 2026-11-21 | Video (1) | github.com/bradautomates/claude-video (MIT), cartella `skills/watch` | watch ✅ (`/watch <URL o file>`: yt-dlp + ffmpeg → fotogrammi con timestamp + sottotitoli; configurata motore local, detail balanced, fallback trascrizione none; nota locale su PATH di yt-dlp/Deno e opzioni Gemini/WhisperX) |
 | 2026-12-15 (PC Ricky) | Ricerca lavoro (6) | github.com/paramchoudhary/resumeskills (MIT, solo SKILL.md, letti prima) via `npx skills add -g` | job-description-analyzer, resume-tailor, resume-ats-optimizer, cover-letter-generator, interview-prep-generator, linkedin-profile-optimizer ✅ — in inglese, uso: annuncio → analyzer → tailor → cover letter |
+| 2026-12-15 (PC Ricky) | Scelte da ECC (8) | github.com/affaan-m/ECC, ex Everything Claude Code (MIT, commit 98f77d1), copiate da `D:\PROGETTI AI\ECC\skills` | config-gc (pulizia di `.claude`, chiede conferma per ogni voce), data-scraper-agent (raccolta automatica di annunci, prezzi, notizie; vuole una chiave Gemini), blender-motion-state-inspection, taste (direzione artistica per video musicali), taste-distillation (look e ritmo da video di riferimento; dipendenze Python non installate, la parte fal.ai è a pagamento), manim-video (Manim non installato), generating-python-installer, windows-desktop-e2e |
 
 ## 4. Repo clonati / progetti
 
@@ -129,6 +130,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\rea-video` **(PC Ricky)** | rea-video 0.1.0 (JuneYaooo, Apache-2.0): scompone un video inquadratura per inquadratura (ripreso / IA / codice / 3D), genera report.html e VIDEO.md e piani per rifarlo. Venv Py3.12 con extra `[ocr]` (opencv headless). CLI `.venv\Scripts\rea-video.exe`; modelli (~200 MB) scaricati al primo uso. Plugin/skill del repo non registrati | github.com/JuneYaooo/rea-video |
 | `D:\PROGETTI AI\graphify` **(PC Ricky)** | graphify 0.9.130 (pip `graphifyy`, Graphify-Labs): trasforma cartelle di codice/documenti/immagini/video in un knowledge graph interrogabile; skill `/graphify .` | pypi.org/project/graphifyy |
 | `D:\PROGETTI AI\craft-anything` **(PC Ricky)** | Craft Anything (ArtCraft): studia siti, app e giochi e fa costruire una versione propria a un agente (usa il tuo Claude Code). Motore in Rust, 320 strumenti anche da CLI e MCP, alpha. Codice clonato il 2026-12-15 (commit d7eb8884, 61 MB, non compilato: Rust non installato). L'**app 0.7.0** (ultima stabile) era già installata in `C:\Program Files\Craft Anything`, firma valida, con `craft-anything-cli.exe`; MCP non collegato a Claude | storytold/craft-anything (MIT/Apache-2.0) |
+| `D:\PROGETTI AI\ECC` **(PC Ricky)** | ECC, ex Everything Claude Code: 328 skill, 72 agenti, 99 comandi, hook. Clonato il 2026-12-15 (commit 98f77d1, 92 MB) solo come magazzino: **non installato**, nessun hook, agente o comando attivo; in uso solo 8 skill (sezione 3) | affaan-m/ECC (MIT) |
 
 ## 5. App / software installati rilevanti
 
@@ -169,6 +171,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **ECC** (affaan-m/ECC, ex Everything Claude Code) clonato in `D:\PROGETTI AI\ECC`; installate 8 skill su 328 dopo averle controllate, niente hook
 - 2026-12-15 — (PC Ricky) **6 skill per cercare lavoro** (paramchoudhary/resumeskills, MIT) installate con `npx skills add -g -y` in `~\.claude\skills`: testo letto prima, nessun comando o script dentro
 - 2026-12-15 — (PC Ricky) **craft-anything** (storytold/craft-anything) clonato in `D:\PROGETTI AI\craft-anything`; l'app 0.7.0 era già installata, ora segnata nell'inventario
 - 2026-12-15 — (PC Ricky) **rea-video + graphify**: rea-video clonato in `D:\PROGETTI AI\rea-video` (codice letto: niente di sospetto, scarica modelli ONNX da GitHub al primo uso), venv Py3.12 `pip install -e ".[ocr]"`, opencv-python tolto e rimesso headless, CLI provata. graphify 0.9.130 in `D:\PROGETTI AI\graphify\.venv` (pip, uv non c'è); `graphify install` ha copiato la skill in `~\.claude\skills\graphify` e aggiunto 3 righe a `~\.claude\CLAUDE.md`
