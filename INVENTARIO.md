@@ -92,6 +92,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-11-18 | Computer use (2) | github.com/vercel-labs/agent-desktop (Apache-2.0) | agent-desktop ✅ (loop snapshot → azione → verifica con nota locale sui test), agent-desktop-windows ✅ (differenze Windows: apici in PowerShell, `--headed`, UIPI, Electron) |
 | 2026-11-19 | Scraping (1) | github.com/D4Vinci/Scrapling (BSD-3-Clause), cartella `agent-skill\Scrapling-Skill` | scrapling-official ✅ (CLI `scrapling extract`, fetcher, spider, parsing adattivo; nota locale: percorso del venv, PYTHONUTF8, preferire l'MCP) |
 | 2026-11-21 | Video (1) | github.com/bradautomates/claude-video (MIT), cartella `skills/watch` | watch ✅ (`/watch <URL o file>`: yt-dlp + ffmpeg → fotogrammi con timestamp + sottotitoli; configurata motore local, detail balanced, fallback trascrizione none; nota locale su PATH di yt-dlp/Deno e opzioni Gemini/WhisperX) |
+| 2026-12-15 (PC Ricky) | Ricerca lavoro (6) | github.com/paramchoudhary/resumeskills (MIT, solo SKILL.md, letti prima) via `npx skills add -g` | job-description-analyzer, resume-tailor, resume-ats-optimizer, cover-letter-generator, interview-prep-generator, linkedin-profile-optimizer ✅ — in inglese, uso: annuncio → analyzer → tailor → cover letter |
 
 ## 4. Repo clonati / progetti
 
@@ -168,6 +169,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 Una riga per ogni cosa scaricata. Più recente in alto.
 
+- 2026-12-15 — (PC Ricky) **6 skill per cercare lavoro** (paramchoudhary/resumeskills, MIT) installate con `npx skills add -g -y` in `~\.claude\skills`: testo letto prima, nessun comando o script dentro
 - 2026-12-15 — (PC Ricky) **craft-anything** (storytold/craft-anything) clonato in `D:\PROGETTI AI\craft-anything`; l'app 0.7.0 era già installata, ora segnata nell'inventario
 - 2026-12-15 — (PC Ricky) **rea-video + graphify**: rea-video clonato in `D:\PROGETTI AI\rea-video` (codice letto: niente di sospetto, scarica modelli ONNX da GitHub al primo uso), venv Py3.12 `pip install -e ".[ocr]"`, opencv-python tolto e rimesso headless, CLI provata. graphify 0.9.130 in `D:\PROGETTI AI\graphify\.venv` (pip, uv non c'è); `graphify install` ha copiato la skill in `~\.claude\skills\graphify` e aggiunto 3 righe a `~\.claude\CLAUDE.md`
 - 2026-12-15 — (PC Ricky) **FFmpeg 9.1** (Gyan full build, winget `Gyan.FFmpeg`) in `D:\Programmi\FFmpeg\ffmpeg-9.1-full_build\bin`; alias `ffmpeg`/`ffprobe`/`ffplay` in `~\AppData\Local\Microsoft\WinGet\Links` (nel PATH). Serve alla skill motionmaxxing per i render video. ✅ `ffmpeg -version` ok.
