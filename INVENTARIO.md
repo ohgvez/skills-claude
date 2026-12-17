@@ -191,7 +191,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
-- 2026-12-18 — (PC Ricky) **FaceLift** (weijielyu/FaceLift, ICCV 2025: ricostruzione 3D di una testa da una foto, richiede GPU NVIDIA/CUDA) clonato in `D:\PROGETTI AI\facelift`; scaricato, non attivo: dipendenze e checkpoint non installati (PC con RTX 2060). **Skill storytelling** di Artem Novitski (`artemnovitckii/content-skills`, contiene anche anti-ai-writing, dumbify, viral-hooks) clonata in `D:\PROGETTI AI\content-skills-artem`; scaricata, non attiva: non copiata in `~/.claude/skills`
+- 2026-12-18 — (PC Ricky) **FaceLift** (weijielyu/FaceLift, ICCV 2025: ricostruzione 3D di una testa da una foto, richiede GPU NVIDIA/CUDA) clonato in `D:\PROGETTI AI\facelift`; scaricato, non attivo: dipendenze e checkpoint non installati (PC con RTX 2060). **Skill storytelling** di Artem Novitski (`artemnovitckii/content-skills`, contiene storytelling, anti-ai-writing, dumbify, viral-hooks e la guida voice-dna; "Viralux" non esiste come nome, probabilmente = viral-hooks) clonata in `D:\PROGETTI AI\content-skills-artem`; scaricata, non attiva: non copiata in `~/.claude/skills`
 - 2026-12-15 — (PC Ricky) **Bot Vinted** creato in `D:\PROGETTI AI\vinted-bot` (venv Py3.12, curl_cffi + requests): `search` per prezzo/parole, `watch` per nuovi annunci con sconto minimo vs mediana; l'endpoint `/api/v2/catalog/items` risponde 404, quindi legge l'HTML di `/catalog`. Telegram non configurato (token vuoto)
 Una riga per ogni cosa scaricata. Più recente in alto.
 
