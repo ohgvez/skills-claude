@@ -1,4 +1,4 @@
-# INVENTARIO — tutto quello che ho installato/scaricato per Claude
+﻿# INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
 Ultimo aggiornamento: 2026-12-22
@@ -192,12 +192,19 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo script stava in `%LOCALAPPDATA%\GestioneEnergia`, ma esisteva solo dentro il pacchetto MSIX dell'app Claude, quindi non è mai stato in esecuzione. Dal 2026-12-14 parte con Windows: collegamento `Gestione Energia.lnk` nella cartella Esecuzione automatica dell'utente (powershell nascosto).
 
-**(PC Ricky)** VoiceStudio 0.6.2 (debpalash/voicestudio, AGPL-3.0): Alternativa locale a ElevenLabs (voci clonate, doppiaggio, dettatura, trascrizione). App in `%LOCALAPPDATA%\Programs\VoiceStudio`, icona sul Desktop; installer verificato (SHA-256 come GitHub, Defender pulito, non firmato). Motore (~9 GB) impostato su `D:\PROGETTI AI\voicestudio\runtime` (l'app aveva scelto da sola il disco USB E:); segnalazioni errori e statistiche spente. **Motore non ancora scaricato**: va premuto Installa nell'app.
+**(PC Ricky)** VoiceStudio 0.6.2 (debpalash/voicestudio, AGPL-3.0): Alternativa locale a ElevenLabs (voci clonate, doppiaggio, dettatura, trascrizione). App in `%LOCALAPPDATA%\Programs\VoiceStudio`, icona sul Desktop; installer verificato (SHA-256 come GitHub, Defender pulito, non firmato). Motore (~9 GB) impostato su `D:\PROGETTI AI\voicestudio\runtime` (l'app aveva scelto da sola il disco USB E:); segnalazioni errori e statistiche spente. Motore installato il 2026-12-22 (13 GB, scheda video RTX 2060 riconosciuta); prima voce di prova non ancora fatta: il modello OmniVoice (k2-fsa, licenza CC-BY-NC, solo uso non commerciale) va accettato nel Model Catalogue dell'app.
+
+**(PC Ricky)** RustCord 0.4.53 (VRonGitHub/RustCord): client Discord non ufficiale, leggero, scritto in Rust. Installer ufficiale da GitHub in `D:\PROGETTI AI\rustcord\_download` (SHA-256 9d08923b…899c come il file .sha256 e GitHub, Defender pulito, non firmato), app in `%LOCALAPPDATA%\Programs\RustCord`. Rischio: Discord vieta i client non ufficiali e l'account può essere segnalato, meglio un account secondario. Il sito rustcord.net è falso e distribuisce virus.
+
+**(PC Ricky)** Obscura 0.2.9 (h4ckf0r0day/obscura, Apache-2.0): browser senza finestra per agenti e scraping, scritto in Rust, con server MCP. **Scaricato, non attivo**: in `D:\PROGETTI AI\obscura\bin` (versione standard, senza modalità anti-rilevamento; zip SHA-256 3F0B770E…54E9 come GitHub, Defender pulito, non firmato). Non collegato a Claude perché nel test del 2026-12-22 su questo PC era più lento di Chrome senza finestra (Wikipedia 6,8 s contro 3,0 s, GitHub 5,2 s contro 2,0 s) e non ha caricato ansa.it in 30 s; la lettura semplice via HTTP restava la più veloce.
 
 ---
 
 ## Registro cronologico
 
+- 2026-12-22 — (PC Ricky) **Obscura 0.2.9** scaricato dalla release ufficiale (hash verificato) e provato: più lento di Chrome senza finestra su questo PC, quindi lasciato scaricato ma non attivo e non collegato a Claude
+- 2026-12-22 — (PC Ricky) **RustCord 0.4.53** installato dall'installer ufficiale (hash verificato); client Discord non ufficiale, rischio per l'account segnalato
+- 2026-12-22 — (PC Ricky) **VoiceStudio**: motore installato (13 GB su D:), manca l'accettazione della licenza OmniVoice
 - 2026-12-22 — (PC Ricky) **Bot Vinted** passato dalla lettura dell'HTML all'API JSON `api.vinted.it/svc-catalogue/items` (senza login, con taglia). Trovata col browser integrato; la CLI della skill reverse-api-engineer non è installata e non l'ho installata
 - 2026-12-22 — (PC Ricky) **DeskDive 0.4.2** (lymvista/DeskDive) scaricato dalla release ufficiale (hash verificato), sorgente letto, collegato a Claude Code come server MCP `deskdive` (ambito utente); prova dal vivo da fare in una chat nuova perché una sola istanza può agire alla volta
 
