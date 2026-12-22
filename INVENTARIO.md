@@ -39,6 +39,7 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 | serum-mcp **(PC Ricky)** | Crea e modifica preset di Xfer Serum 2 a parole: Claude sceglie i parametri, il server scrive il file `.SerumPreset` (header XferJson + CBOR compresso zstd) nella cartella User di Serum. Non comanda Serum dal vivo e non produce audio: i preset vanno ascoltati. 7 tool: generate_preset, edit_preset, describe_preset, find_reference_presets, list_parameters, list_sample_files, analyze_sample_file | `D:\PROGETTI AI\serum-mcp\.venv\Scripts\serum-mcp.exe` (env SERUM_PRESETS_PATH=`D:\Serum 2 Presets\Presets\User`, PYTHONUTF8=1; fino al 2026-12-13 era la cartella su OneDrive) | github.com/Celian-mrc/serum-mcp 0.1.0 (commit eada85a, MIT) | ✅ registrato 2026-12-13 (user scope, backup `.claude.json.bak-serum-mcp`). Venv Python 3.12 (133 MB su D:); uv non c'è, installato con pip e dipendenze fissate alle versioni di `uv.lock` (pip prendeva mcp 2.3.0, il progetto usa 1.28.1). Codice letto: niente rete né processi esterni, scrive solo in Presets/Tables/Samples di Serum. 277 test ok; prova via stdio: preset generato e riletto. Skill `serum-sound-design` del repo (3,6 MB) non installata. Preset di Serum 2 spostati su `D:\Serum 2 Presets` (vedi Registro 2026-12-13) |
 | blender **(PC Ricky)** | Comanda Blender (scena, oggetti, materiali, script) tramite un'estensione caricata dentro Blender 5.2 | `D:\PROGETTI AI\rust-blender-mcp\app\rust-blender-mcp-x86_64-pc-windows-msvc\rust-blender-mcp.exe` | github.com/EL4CTEO/rust-blender-mcp 0.5.7 (Apache-2.0) | ✅ registrato 2026-12-14 (user scope) e connesso; release compilata da GitHub Actions, SHA-256 verificati, Defender ok; estensione "Blender MCP (Rust)" installata e abilitata |
 | Connettori claude.ai **(PC Ricky)** | Claude Docs, Gmail, Microsoft 365 (collegati all'account claude.ai, non installati in locale) | — | claude.ai | ✅ Claude Docs e Gmail connessi; ❌ Microsoft 365 da autenticare (`/mcp`) |
+| deskdive 0.4.2 **(PC Ricky)** (lymvista/DeskDive, Apache-2.0, exe in `D:\PROGETTI AI\deskdive\bin`, zip SHA-256 1F327CA4…1003 come GitHub, Defender pulito) | Server MCP per controllare il desktop: cattura lo schermo in pochi ms (`desktop_observe`), clic e tasti (`desktop_act`), disegni sopra lo schermo, stato/stop. Se muovi mouse o tastiera si ferma; le azioni rischiose aspettano un Conferma sullo schermo. Una sola istanza attiva alla volta. Registrato con `claude mcp add --scope user deskdive` (backup `~/.claude.json.bak-deskdive`). Nessun invio di dati: senza chiavi di modelli fa solo da strumento per Claude Code | lymvista/DeskDive |
 
 **REA — come è stato installato** (PowerShell blocca `npm`, usare `npm.cmd`):
 ```
@@ -156,6 +157,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\vfx-raccordo` **(PC Ricky)** | Script miei (non da GitHub) per allineare e raccordare due punti di una ripresa video con OpenCV. Venv Python 3.12 con opencv-python-headless, numpy, scipy. Attivo, uso locale | — (locale) |
 | `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, schermata iniziale vista a 60 fps, gara non ancora misurata; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
 | `D:\PROGETTI AI\claude-reflect` **(PC Ricky)** | Sorgente di claude-reflect (plugin Python e mod `reflect-mod`, sezione 2), commit b6c4232 | BayramAnnakov/claude-reflect (MIT) |
+| `D:\PROGETTI AI\deskdive\src` **(PC Ricky)** | Sorgente di DeskDive alla versione v0.4.2 (commit d05fa9a), letto prima dell'uso (sezione 1) | lymvista/DeskDive (Apache-2.0) |
 
 ## 5. App / software installati rilevanti
 
@@ -195,6 +197,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+
+- 2026-12-22 — (PC Ricky) **DeskDive 0.4.2** (lymvista/DeskDive) scaricato dalla release ufficiale (hash verificato), sorgente letto, collegato a Claude Code come server MCP `deskdive` (ambito utente); prova dal vivo da fare in una chat nuova perché una sola istanza può agire alla volta
 
 - 2026-12-22 — (PC Ricky) **reflect-mod 3.3.0** (BayramAnnakov/claude-reflect) installato come mod di Claude Code (ambito utente), sorgente clonato in `D:\PROGETTI AI\claude-reflect`; codice letto, nessun accesso a rete o comandi
 
