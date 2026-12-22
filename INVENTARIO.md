@@ -1,7 +1,7 @@
-﻿# INVENTARIO — tutto quello che ho installato/scaricato per Claude
+# INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-12-15
+Ultimo aggiornamento: 2026-12-22
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
@@ -191,6 +191,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-22 — (PC Ricky) **Controllo settimanale**: copiate nel repo come backup 63 skill che erano solo su questo PC (anthropic, anti-ai-writing, antialgorithm, blender-car-film/film/forest, brag, game-*, router, kurzgesagt, ps2, roblox, scrolltide-ai-studio, unslop, ecc.; nessun segreto trovato). NON copiate: visualize-aaryan (755 MB con node_modules, e' un clone in D:\PROGETTI AI\visualize-aaryan) e code-to-video-cpp (44 MB, sorgente cpp-3d-styles). Plugin e MCP gia' tutti in inventario, nessun plugin con versione piu' nuova (agent-skills 0.6.19, egm 0.2.0, watermarks-remover 0.7.0); flybrain sempre non raggiungibile (server non avviato). Stella GitHub nuova segnalata: ItsssssJack/SlopMonster (MIT, 6,6 MB, lint+riscrittura di testi AI); repo propri non in inventario: CENTROMEDEA, fffgbn, succcch, ofrancesco, VOLEEEEE, flighttrack
 - 2026-12-19 — (PC Ricky) **Skill scaricate e attivate**: antialgorithm (mankidev, MIT, evita le scelte creative 'medie'), visualize-aaryan (Aaryan1524/Visualize, MIT, lezioni visive interattive; npm install fatto, script post-install di sharp/protobufjs NON approvati), scrolltide-ai-studio (scrolltide/ai-studio-skill, siti con animazioni allo scroll; template non ridistribuibili). Cloni in `D:\PROGETTI AI\{antialgorithm,visualize-aaryan,scrolltide-ai-studio}`, giunzioni in `~/.claude/skills`.
 - 2026-12-18 — (PC Ricky) **vgpu** (`vercel-labs/vgpu`, MIT: libreria TypeScript WebGPU per shader, scene 3D e tensori su GPU; gira anche senza interfaccia in Node, con `npx vgpu docs/examples/check`) clonata in `D:\PROGETTI AI\vgpu` (341 MB); scaricata, non attiva: nessun npm install. Le sue skill sono in `.claude/skills` del repo (vgpu-agent-flow, visual-explainer), non copiate. **Modelli 3D con AI** (solo codice, senza pesi, in `D:\PROGETTI AI\3d-ai\`): trellis2 (microsoft/TRELLIS.2, MIT), hunyuan3d-2.1, sam-3d-objects (Meta), partpacker (NVlabs), unirig (VAST-AI, MIT), hy-motion-1.0, hunyuanworld-1.0 (Tencent: licenze che di norma escludono UE e Regno Unito), modly (lightningpixel, MIT); scaricati, non attivi: quasi tutti vogliono GPU NVIDIA con molta VRAM, qui RTX 2060 6 GB. Puppeteer e "Pixel 3D" non trovati con certezza. **Kit animazioni**: installato e provato, `/ps2` ha reso un video (3 min 9 s) copiato in Desktop\esempio-ps2-nonna.mp4; `/graph` non ancora verificato. Lucky Patcher: non scaricato di proposito
 - 2026-12-18 — (PC Ricky) **Skill attivate in più** (giunzioni in `~/.claude/skills`): code-to-video-cpp (da cpp-3d-styles), earshot, real-sound (da `D:\PROGETTI AI\earshot\skills`)
