@@ -1,4 +1,4 @@
-﻿# INVENTARIO — tutto quello che ho installato/scaricato per Claude
+# INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
 Ultimo aggiornamento: 2026-12-22
@@ -202,6 +202,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-23 — (PC Ricky) **FLiTo** (`apple/FLiTo` su Hugging Face: da una foto a un oggetto 3D, licenza solo ricerca): **non scaricato** (troppo pesante per questo PC), solo segnalibro Edge in "progetti hugging face" (Profilo 2): https://huggingface.co/apple/FLiTo
 - 2026-12-23 — (PC Ricky) **Obscura 0.2.9 tolto**: cancellati i file (216 MB), perché nel test era più lento degli strumenti già in uso e non veniva usato
 - 2026-12-22 — (PC Ricky) **Obscura 0.2.9** scaricato dalla release ufficiale (hash verificato) e provato: più lento di Chrome senza finestra su questo PC, quindi lasciato scaricato ma non attivo e non collegato a Claude
 - 2026-12-22 — (PC Ricky) **RustCord 0.4.53** installato dall'installer ufficiale (hash verificato); client Discord non ufficiale, rischio per l'account segnalato
