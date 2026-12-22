@@ -152,6 +152,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\jolteon` **(PC Ricky)** | Renderer 3D per agenti, commit 211fdc4. **Scaricato, non attivo**: c'è solo il codice, l'autore non pubblica un programma per Windows e qui Rust non è installato per compilarlo | wrong-nebula/jolteon (MIT) |
 | `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
 | `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
+| `D:\PROGETTI AI\vfx-raccordo` **(PC Ricky)** | Script miei (non da GitHub) per allineare e raccordare due punti di una ripresa video con OpenCV. Venv Python 3.12 con opencv-python-headless, numpy, scipy. Attivo, uso locale | — (locale) |
 | `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, schermata iniziale vista a 60 fps, gara non ancora misurata; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
 
 ## 5. App / software installati rilevanti
@@ -190,6 +191,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+
+- 2026-12-22 — (PC Ricky) **vfx-raccordo**: nuova cartella `D:\PROGETTI AI\vfx-raccordo` con venv Python 3.12 (opencv-python-headless, numpy, scipy) e due script per allineare e raccordare clip video; attivo, solo uso locale
 
 - 2026-12-22 — (PC Ricky) **Controllo settimanale**: copiate nel repo come backup 63 skill che erano solo su questo PC (anthropic, anti-ai-writing, antialgorithm, blender-car-film/film/forest, brag, game-*, router, kurzgesagt, ps2, roblox, scrolltide-ai-studio, unslop, ecc.; nessun segreto trovato). NON copiate: visualize-aaryan (755 MB con node_modules, e' un clone in D:\PROGETTI AI\visualize-aaryan) e code-to-video-cpp (44 MB, sorgente cpp-3d-styles). Plugin e MCP gia' tutti in inventario, nessun plugin con versione piu' nuova (agent-skills 0.6.19, egm 0.2.0, watermarks-remover 0.7.0); flybrain sempre non raggiungibile (server non avviato). Stella GitHub nuova segnalata: ItsssssJack/SlopMonster (MIT, 6,6 MB, lint+riscrittura di testi AI); repo propri non in inventario: CENTROMEDEA, fffgbn, succcch, ofrancesco, VOLEEEEE, flighttrack
 - 2026-12-19 — (PC Ricky) **Skill scaricate e attivate**: antialgorithm (mankidev, MIT, evita le scelte creative 'medie'), visualize-aaryan (Aaryan1524/Visualize, MIT, lezioni visive interattive; npm install fatto, script post-install di sharp/protobufjs NON approvati), scrolltide-ai-studio (scrolltide/ai-studio-skill, siti con animazioni allo scroll; template non ridistribuibili). Cloni in `D:\PROGETTI AI\{antialgorithm,visualize-aaryan,scrolltide-ai-studio}`, giunzioni in `~/.claude/skills`.
