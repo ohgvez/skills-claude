@@ -1,4 +1,4 @@
-# INVENTARIO — tutto quello che ho installato/scaricato per Claude
+﻿# INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
 Ultimo aggiornamento: 2026-12-22
