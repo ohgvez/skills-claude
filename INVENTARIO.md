@@ -58,6 +58,7 @@ Backup config: `.claude.json.rea.backup`. Ghidra in `C:\Users\Federico\ghidra\gh
 | agent-skills 0.6.15 (addyosmani/agent-skills, MIT) | 25 skill di ingegneria (spec → plan → build → test → review → ship: TDD, debugging, sicurezza, performance, API, ADR, git, CI/CD…) + 9 comandi `/spec` `/plan` `/build` `/test` `/review` `/ship` `/code-simplify` `/constraints` `/webperf` (se il nome è già preso: `/agent-skills:review`) + 4 agenti (code-reviewer, security-auditor, test-engineer, web-performance-auditor). Nessun hook attivo (quelli in `hooks/` sono opzionali, da collegare a mano) | ✅ (PC MSI). Installazione: `claude plugin marketplace add https://github.com/addyosmani/agent-skills.git` poi `claude plugin install agent-skills@addy-agent-skills`; senza chiavi SSH serve forzare HTTPS (`url.https://github.com/.insteadOf git@github.com:`). Skill non copiate nel repo: è un plugin, si aggiorna da sé |
 | agent-skills 0.6.19 + watermarks-remover 0.7.0 **(PC Ricky)** | Gli stessi plugin, installati sul PC Ricky il 2026-12-06 con `claude plugin marketplace add` + `claude plugin install` (marketplace addy-agent-skills e watermarks-remover, scope user) | ✅ attivi; watermarks-remover ha una opzione ancora da impostare (`/plugin configure`) |
 | egm 0.2.0, Elephant-Goldfish Model **(PC Ricky)** (google/elephant-goldfish-model, Apache-2.0) | Progettare software con due ruoli: l'elefante conosce il progetto e scrive la specifica, i pesci rossi (agenti senza memoria della chat) la controllano a occhi freschi. 9 skill, si parte da `/egm:egm` | ✅ installato 2026-12-15 (scope user), nessun hook; le revisioni usano più agenti, quindi più token |
+| reflect-mod 3.3.0 **(PC Ricky)** (BayramAnnakov/claude-reflect, MIT, commit b6c4232) | Mod di Claude Code: quando correggi Claude con una frase breve, un controllo con Haiku capisce se è una regola da ricordare e la mostra in una striscia sopra la casella di testo con Save / Skip; scrive in `CLAUDE.md` solo premendo Save. Comandi `/reflect-queue`, `/reflect-pause`; `remember: <regola>` salta il controllo. Ogni frase breve controllata = una piccola chiamata a Haiku sul proprio account. Codice letto prima dell'installazione: nessun accesso a rete o comandi. Marketplace `claude-reflect-marketplace`, ambito utente | BayramAnnakov/claude-reflect |
 
 ## 3. Skill (`C:\Users\Federico\.claude\skills`, (PC MSI) `C:\Users\Trevor Ohhvez\.claude\skills`, backup in questo repo)
 
@@ -154,6 +155,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
 | `D:\PROGETTI AI\vfx-raccordo` **(PC Ricky)** | Script miei (non da GitHub) per allineare e raccordare due punti di una ripresa video con OpenCV. Venv Python 3.12 con opencv-python-headless, numpy, scipy. Attivo, uso locale | — (locale) |
 | `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, schermata iniziale vista a 60 fps, gara non ancora misurata; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
+| `D:\PROGETTI AI\claude-reflect` **(PC Ricky)** | Sorgente di claude-reflect (plugin Python e mod `reflect-mod`, sezione 2), commit b6c4232 | BayramAnnakov/claude-reflect (MIT) |
 
 ## 5. App / software installati rilevanti
 
@@ -188,9 +190,15 @@ PS4 Slim (GoldHEN, 192.168.1.192): emulatori Switch Eden4 1.0.0 (xatyy/Eden4, da
 
 Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo script stava in `%LOCALAPPDATA%\GestioneEnergia`, ma esisteva solo dentro il pacchetto MSIX dell'app Claude, quindi non è mai stato in esecuzione. Dal 2026-12-14 parte con Windows: collegamento `Gestione Energia.lnk` nella cartella Esecuzione automatica dell'utente (powershell nascosto).
 
+**(PC Ricky)** VoiceStudio 0.6.2 (debpalash/voicestudio, AGPL-3.0): Alternativa locale a ElevenLabs (voci clonate, doppiaggio, dettatura, trascrizione). App in `%LOCALAPPDATA%\Programs\VoiceStudio`, icona sul Desktop; installer verificato (SHA-256 come GitHub, Defender pulito, non firmato). Motore (~9 GB) impostato su `D:\PROGETTI AI\voicestudio\runtime` (l'app aveva scelto da sola il disco USB E:); segnalazioni errori e statistiche spente. **Motore non ancora scaricato**: va premuto Installa nell'app.
+
 ---
 
 ## Registro cronologico
+
+- 2026-12-22 — (PC Ricky) **reflect-mod 3.3.0** (BayramAnnakov/claude-reflect) installato come mod di Claude Code (ambito utente), sorgente clonato in `D:\PROGETTI AI\claude-reflect`; codice letto, nessun accesso a rete o comandi
+
+- 2026-12-22 — (PC Ricky) **VoiceStudio 0.6.2** installato (installer GitHub verificato), motore indirizzato su `D:\PROGETTI AI\voicestudio\runtime`; download del motore (~9 GB) ancora da avviare
 
 - 2026-12-22 — (PC Ricky) **vfx-raccordo**: nuova cartella `D:\PROGETTI AI\vfx-raccordo` con venv Python 3.12 (opencv-python-headless, numpy, scipy) e due script per allineare e raccordare clip video; attivo, solo uso locale
 
