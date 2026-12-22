@@ -196,12 +196,13 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** RustCord 0.4.53 (VRonGitHub/RustCord): client Discord non ufficiale, leggero, scritto in Rust. Installer ufficiale da GitHub in `D:\PROGETTI AI\rustcord\_download` (SHA-256 9d08923b…899c come il file .sha256 e GitHub, Defender pulito, non firmato), app in `%LOCALAPPDATA%\Programs\RustCord`. Rischio: Discord vieta i client non ufficiali e l'account può essere segnalato, meglio un account secondario. Il sito rustcord.net è falso e distribuisce virus.
 
-**(PC Ricky)** Obscura 0.2.9 (h4ckf0r0day/obscura, Apache-2.0): browser senza finestra per agenti e scraping, scritto in Rust, con server MCP. **Scaricato, non attivo**: in `D:\PROGETTI AI\obscura\bin` (versione standard, senza modalità anti-rilevamento; zip SHA-256 3F0B770E…54E9 come GitHub, Defender pulito, non firmato). Non collegato a Claude perché nel test del 2026-12-22 su questo PC era più lento di Chrome senza finestra (Wikipedia 6,8 s contro 3,0 s, GitHub 5,2 s contro 2,0 s) e non ha caricato ansa.it in 30 s; la lettura semplice via HTTP restava la più veloce.
+**(PC Ricky)** Obscura 0.2.9 (h4ckf0r0day/obscura, Apache-2.0): browser senza finestra per agenti e scraping, scritto in Rust, con server MCP. **Tolto il 2026-12-23**: cancellata la cartella `D:\PROGETTI AI\obscura` (216 MB; era la versione standard, senza modalità anti-rilevamento; zip SHA-256 3F0B770E…54E9 come GitHub, Defender pulito, non firmato). Mai collegato a Claude perché nel test del 2026-12-22 su questo PC era più lento di Chrome senza finestra (Wikipedia 6,8 s contro 3,0 s, GitHub 5,2 s contro 2,0 s) e non ha caricato ansa.it in 30 s; la lettura semplice via HTTP restava la più veloce.
 
 ---
 
 ## Registro cronologico
 
+- 2026-12-23 — (PC Ricky) **Obscura 0.2.9 tolto**: cancellati i file (216 MB), perché nel test era più lento degli strumenti già in uso e non veniva usato
 - 2026-12-22 — (PC Ricky) **Obscura 0.2.9** scaricato dalla release ufficiale (hash verificato) e provato: più lento di Chrome senza finestra su questo PC, quindi lasciato scaricato ma non attivo e non collegato a Claude
 - 2026-12-22 — (PC Ricky) **RustCord 0.4.53** installato dall'installer ufficiale (hash verificato); client Discord non ufficiale, rischio per l'account segnalato
 - 2026-12-22 — (PC Ricky) **VoiceStudio**: motore installato (13 GB su D:), manca l'accettazione della licenza OmniVoice
