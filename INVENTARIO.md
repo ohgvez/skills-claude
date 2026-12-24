@@ -109,6 +109,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | Cartella | Cosa | Remote |
 |---|---|---|
 | `D:\PROGETTI AI\museo-3d` | (PC Ricky) Sito 3D personale in three.js, scaricato da Netlify per continuarlo | solo locale |
+| `D:\Roba per iOS\xtool-filtro` | (PC Ricky) Filtro per il login Apple di xtool in WSL (`filtro.py` + `accedi.sh`) | solo locale |
 | `D:\PROGETTI AI\batteria-auto` | (PC Ricky) Generatore di stem MIDI di batteria da una canzone (script proprio) | solo locale |
 | `Desktop\PROGETTI AI\skills-claude` | **Questo repo**: backup skill + inventario (spostato in PROGETTI AI) | github.com/ohgvez/skills-claude |
 | `Desktop\PROGETTI AI\FireStick-backup` | Backup pacchetti Fire TV Stick + registro modifiche + APK (Projectivy, SmartTube) | — |
@@ -212,6 +213,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **xtool-filtro** (`D:\Roba per iOS\xtool-filtro`, script proprio): filtro locale per aggirare il blocco del login Apple di xtool (issue #538), usa il server anisette mac-ani.jkcoxson.com; provato senza account, login vero ancora da fare
 - 2026-12-24 — (PC Ricky) **latencymon** 7.40 scaricato da resplendence.com in `D:\PROGETTI AI\latencymon`; scaricato, non attivo
 - 2026-12-24 — (PC Ricky) **stuttometer** 0.16.2 (`xdr0p/stuttometer`) scaricato in `D:\PROGETTI AI\stuttometer`; scaricato, non attivo
 - 2026-12-24 — (PC Ricky) **hook skill automatiche**: hook UserPromptSubmit in `~/.claude/settings.json` che a ogni messaggio ricorda a Claude di scegliere e attivare da solo le skill adatte, senza slash
