@@ -232,6 +232,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **serum-mcp, rea, earshot** (MCP): scaricati, non attivi per risparmiare RAM; si ricollegano su richiesta con `modalita-gioco\mcp.py`
 - 2026-12-24 — (PC Ricky) **modalita-gioco**: script per liberare RAM prima di Studio One o dei giochi
 - 2026-12-24 — (PC Ricky) **founder-skill**: installate 11 skill founder-*
 - 2026-12-24 — (PC Ricky) **awesome-design-md** scaricato, con skill di richiamo
