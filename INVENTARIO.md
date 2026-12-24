@@ -161,6 +161,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\EMULAZIONE SW2\mkw-recomp` **(PC Ricky)** | Mario Kart World in versione PC nativa (mkw-recomp 0.1.26), costruita dalla copia del gioco che sta su D:. Preparazione completata il 2026-12-15, schermata iniziale vista a 60 fps, gara non ancora misurata; si apre con l'icona `Mario Kart World` sul Desktop. Non cancellare né spostare `D:\EMULAZIONE SW2\MARIO KART WORLD`: il gioco legge i dati da lì. La vecchia prova 0.1.11 in `C:\Giochi\MKW` è incompleta | release ufficiale GitHub, SHA-256 verificato |
 | `D:\PROGETTI AI\claude-reflect` **(PC Ricky)** | Sorgente di claude-reflect (plugin Python e mod `reflect-mod`, sezione 2), commit b6c4232 | BayramAnnakov/claude-reflect (MIT) |
 | `D:\PROGETTI AI\deskdive\src` **(PC Ricky)** | Sorgente di DeskDive alla versione v0.4.2 (commit d05fa9a), letto prima dell'uso (sezione 1) | lymvista/DeskDive (Apache-2.0) |
+| `D:\PROGETTI AI\google-fisso-edge` **(PC Ricky)** | Mini estensione mia per Edge (profilo Federico): tiene Google come motore di ricerca e apre le nuove schede su google.com, perché Edge rimetteva Bing da solo. Nessun permesso, nessun dato raccolto. Si carica da `edge://extensions` (modalità sviluppatore) | fatta in casa |
+| WSL `/root/9drive` **(PC Ricky)** | 9drive: unisce più account Google Drive in un unico spazio (pagina `http://localhost:5173`, server su porta 4000). Dentro Ubuntu WSL: MySQL 8.0, Node 22.24 (`/opt/node`), avvio con `D:\WSL\9drive-start.sh`. Progetto Google Cloud dedicato con client OAuth in modalità Test. Si spegne al riavvio del PC | zenhosta/9drive (Apache-2.0) |
 
 ## 5. App / software installati rilevanti
 
@@ -207,6 +209,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **google-fisso-edge**: mini estensione per Edge che blocca Google come motore di ricerca (Edge rimetteva Bing con una sua campagna di ripristino)
+- 2026-12-24 — (PC Ricky) **9drive** installato in Ubuntu WSL (MySQL 8.0 + Node 22.24), commit 55f5899; credenziali Google create in un progetto Cloud dedicato; preferito "9drive" nella barra di Edge del profilo Federico
 - 2026-12-24 — (PC Ricky) **museo-3d** (`D:\PROGETTI AI\museo-3d`): sito 3D personale in three.js, copia locale dal deploy Netlify con server di prova (`serve.py`) e git locale
 - 2026-12-24 — (PC Ricky) **batteria-auto** (`D:\PROGETTI AI\batteria-auto`, script Python fatto in casa, solo libreria standard): dai MIDI di una canzone genera stem MIDI di batteria separati che ne seguono il ritmo; avvio trascinando la cartella su `Genera batteria.bat` (Desktop)
 - 2026-12-23 — (PC Ricky) **Strumenti iOS in WSL**: Ubuntu 24.04 su D:\WSL, Swift 6.4.4, xtool 1.26.0, usbmuxd, usbipd-win 5.3.0, Darwin SDK da Xcode 27.3; **DepthCam** compilata in .ipa non firmato (`Documenti\DepthCam-app`), non ancora installata: login Apple di xtool rotto (-29004)
