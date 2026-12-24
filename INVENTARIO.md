@@ -20,6 +20,7 @@ Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MC
 
 | Nome | Cosa fa | Dove sta | Fonte | Stato |
 |---|---|---|---|---|
+| @netlify/mcp | (PC Ricky) Carica un sito su Netlify dal terminale | cache di npx | pacchetto npm ufficiale di Netlify | scaricato, non attivo: si usa con npx solo per i deploy |
 | blender-mcp | Comanda Blender | `uvx blender-mcp` + addon in `Desktop\blender-mcp-addon` | ahujasid/blender-mcp | ⚠️ si connette solo con Blender aperto |
 | AfterEffectsMCP | Comanda After Effects | `C:\Users\Federico\after-effects-mcp` | github.com/Dakkshin/after-effects-mcp | ⚠️ serve AE aperto |
 | fl-studio-mcp | Comanda FL Studio | `C:\Users\Federico\fl-studio-mcp` | github.com/calvinw/fl-studio-mcp | ⚠️ serve FL aperto |
@@ -242,6 +243,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **@netlify/mcp**: scaricato con npx per caricare un sito su Netlify; non registrato come MCP
 - 2026-12-24 — (PC Ricky) Installati **Rough.js, Huashu Art Motion, Papercraft, PixelFX, Manim, Vivus, WebGL Fluid Simulation** in `D:\PROGETTI AI` (provati tutti; le tre skill collegate in `~/.claude/skills`)
 - 2026-12-24 — (PC Ricky) **davinci-resolve** e **suno** (MCP): server ufficiali collegati a Claude Code (Suno da autenticare, DaVinci richiede lo scripting esterno su Locale)
 - 2026-12-24 — (PC Ricky) **serum-mcp, rea, earshot** (MCP): scaricati, non attivi per risparmiare RAM; si ricollegano su richiesta con `modalita-gioco\mcp.py`
