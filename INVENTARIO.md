@@ -226,10 +226,13 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** **Intel Killer Performance Suite (driver) 40.26.220.2124** (installato il 2026-12-24 da intel.com, SHA-256 e firma Intel verificati): driver Wi-Fi AX1650x 24.20.2.1 (prima 21.90.2.1) e LAN E2600 10.79.50.1003. È l'ultima versione per questa scheda (fine supporto Intel). Installer in `D:\PROGETTI AI\driver-wifi-killer`.
 
+**(PC Ricky)** Modalità Studio/Gioco (script scritto qui, nessun download) in `D:\PROGETTI AI\modalita-gioco`: icona sul Desktop che, dopo conferma, chiude Claude e i suoi server MCP, i browser e le altre app pesanti per liberare RAM; "Torna normale" riapre Claude.
+
 ---
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **modalita-gioco**: script per liberare RAM prima di Studio One o dei giochi
 - 2026-12-24 — (PC Ricky) **founder-skill**: installate 11 skill founder-*
 - 2026-12-24 — (PC Ricky) **awesome-design-md** scaricato, con skill di richiamo
 - 2026-12-24 — (PC Ricky) **napkin** installata come skill
