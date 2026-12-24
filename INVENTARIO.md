@@ -210,6 +210,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **hook skill automatiche**: hook UserPromptSubmit in `~/.claude/settings.json` che a ogni messaggio ricorda a Claude di scegliere e attivare da solo le skill adatte, senza slash
 - 2026-12-24 — (PC Ricky) **claude-mem** 17.20.1 (`thedotmack/claude-mem`) clonato in `D:\PROGETTI AI\claude-mem`; scaricato, non attivo
 - 2026-12-24 — (PC Ricky) **google-fisso-edge**: mini estensione per Edge che blocca Google come motore di ricerca (Edge rimetteva Bing con una sua campagna di ripristino)
 - 2026-12-24 — (PC Ricky) **9drive** installato in Ubuntu WSL (MySQL 8.0 + Node 22.24), commit 55f5899; credenziali Google create in un progetto Cloud dedicato; preferito "9drive" nella barra di Edge del profilo Federico
