@@ -1,6 +1,6 @@
 ---
 name: canvas-vst-reference
-description: Specifica di riferimento per Art DSP Canvas 1.0 (il plugin VST3/AU/AAX di mixing visuale a blob 3D) e checklist di fedeltà per il suo clone JUCE/C++ "Canvas3D" in C:\Users\Trevor Ohhvez\Desktop\canvas3d\vst\Source\. Usa SEMPRE questa skill prima di modificare BlobShader.h, PluginProcessor.cpp/h o PluginEditor.cpp/h, o quando l'utente parla di "Canvas", "blob", "il VST del mixing 3D", "Art DSP", tool dock, Make Space, EXTREME, EQ editor, Mix Template, o chiede "così faceva l'originale?" / "manca qualcosa rispetto a Canvas?". Innesca anche su richieste generiche di modificare la forma dei blob, il raymarching, le mappature degli assi o il comportamento dei tool: verifica sempre qui prima di inventare un comportamento, perché il codice del clone diverge dall'originale in punti noti, documentati sotto.
+description: Specifica di riferimento per Art DSP Canvas 1.0 (il plugin VST3/AU/AAX di mixing visuale a blob 3D) e checklist di fedeltà per il suo clone JUCE/C++ "Canvas3D" in D:\Trevor Ohhvez - salvataggio 2026-12-24\Desktop\canvas3d\vst\Source\. Usa SEMPRE questa skill prima di modificare BlobShader.h, PluginProcessor.cpp/h o PluginEditor.cpp/h, o quando l'utente parla di "Canvas", "blob", "il VST del mixing 3D", "Art DSP", tool dock, Make Space, EXTREME, EQ editor, Mix Template, o chiede "così faceva l'originale?" / "manca qualcosa rispetto a Canvas?". Innesca anche su richieste generiche di modificare la forma dei blob, il raymarching, le mappature degli assi o il comportamento dei tool: verifica sempre qui prima di inventare un comportamento, perché il codice del clone diverge dall'originale in punti noti, documentati sotto.
 ---
 
 # Canvas (Art DSP) — riferimento e checklist per il clone Canvas3D
@@ -14,7 +14,7 @@ va indovinata.
 Il testo completo estratto dal PDF ufficiale (scaricato da artdsp.net) sta in
 `references/manual-fulltext.txt`, per citazioni puntuali o dettagli non riassunti qui sotto.
 **Le schermate dell'originale** sono estratte in
-`C:\Users\Trevor Ohhvez\Desktop\canvas3d\reference\pages\` (i file `img-obj*-1440x900.png`
+`D:\Trevor Ohhvez - salvataggio 2026-12-24\Desktop\canvas3d\reference\pages\` (i file `img-obj*-1440x900.png`
 sono le 13 viste dell'interfaccia): guardale prima di toccare l'estetica, perché il manuale
 a parole non basta a giudicare come sono fatti i corpi e la stanza.
 **Non riprodurlo verbatim in output rivolti all'utente oltre una breve citazione** — è materiale
