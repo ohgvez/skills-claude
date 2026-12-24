@@ -227,6 +227,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **diffusion-studio** collegato a Claude Code come server MCP `diffusion-studio` (locale, con l'app aperta)
 - 2026-12-24 — (PC Ricky) **Driver Intel Killer 40.26.220.2124** (Wi-Fi e LAN) installati
 - 2026-12-24 — (PC Ricky) **RAMMap 1.64** scaricato da Sysinternals in `D:\PROGETTI AI\rammap`
 - 2026-12-24 — (PC Ricky) **Rust 1.100.1** (rustup, cargo) installato in `D:\PROGETTI AI\rust`
