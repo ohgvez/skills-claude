@@ -163,6 +163,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\blender-skills-arjun` **(PC Ricky)** | 95 skill per Blender (modellazione, materiali, rig, render, stili, export per motori di gioco), commit 7b6c2b1, solo testo. **Installate** in `~/.claude/skills` (piu la cartella condivisa `references`). La skill meshy-3d richiede una chiave Meshy | arjun988/blender-skills (MIT) |
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
+| `D:\PROGETTI AI\argus` **(PC Ricky)** | Argus 0.9.2: task manager per Windows in Rust. **Installato** in `C:\Program Files\Argus` (SHA-256 uguale a GitHub, firma valida JadeNet Technology, scansione Defender senza avvisi) | Ray-lea/Argus (AGPL-3.0) |
+| `D:\PROGETTI AI\codev` **(PC Ricky)** | CodeV, commit 92f982c: bozze video 3D scritte da un'AI (harness in Python + Three.js, ambiente in `harness\.venv`). Il modello video non e incluso | robingg1/CodeV (licenza non indicata) |
 | `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
 | `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
 | `D:\PROGETTI AI\vfx-raccordo` **(PC Ricky)** | Script miei (non da GitHub) per allineare e raccordare due punti di una ripresa video con OpenCV. Venv Python 3.12 con opencv-python-headless, numpy, scipy. Attivo, uso locale | — (locale) |
@@ -217,6 +219,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **argus** 0.9.2 installato
+- 2026-12-24 — (PC Ricky) **codev** clonato, installate le parti per le bozze 3D
 - 2026-12-24 — (PC Ricky) **diffusion-studio** 0.216.0 installato
 - 2026-12-24 — (PC Ricky) **webgpu-virtual-mesh** clonato, non attivo
 - 2026-12-24 — (PC Ricky) **95 skill Blender** (`arjun988/blender-skills`) clonate in `D:\PROGETTI AI\blender-skills-arjun` e installate in `~/.claude/skills`
