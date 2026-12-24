@@ -164,6 +164,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\founder-skill` **(PC Ricky)** | 11 skill `founder-*` (in `~/.claude/skills`): board, marca, CFO, concorrenti, consumatori, lancio, marketing, offerta, operazioni, piano, prezzi | Jakeschincariol/founder-skill (MIT) |
+| `D:\PROGETTI AI\awesome-design-md` **(PC Ricky)** | File DESIGN.md con lo stile di siti noti; richiamati dalla skill `awesome-design-md` | VoltAgent/awesome-design-md (MIT) |
 | `D:\PROGETTI AI\argus` **(PC Ricky)** | Argus 0.9.2: task manager per Windows in Rust. **Installato** in `C:\Program Files\Argus` (SHA-256 uguale a GitHub, firma valida JadeNet Technology, scansione Defender senza avvisi) | Ray-lea/Argus (AGPL-3.0) |
 | `D:\PROGETTI AI\codev` **(PC Ricky)** | CodeV, commit 92f982c: bozze video 3D scritte da un'AI (harness in Python + Three.js, ambiente in `harness\.venv`). Il modello video non e incluso | robingg1/CodeV (licenza non indicata) |
 | `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
@@ -228,6 +230,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **founder-skill**: installate 11 skill founder-*
+- 2026-12-24 — (PC Ricky) **awesome-design-md** scaricato, con skill di richiamo
 - 2026-12-24 — (PC Ricky) **napkin** installata come skill
 - 2026-12-24 — (PC Ricky) **diffusion-studio** collegato a Claude Code come server MCP `diffusion-studio` (locale, con l'app aperta)
 - 2026-12-24 — (PC Ricky) **Driver Intel Killer 40.26.220.2124** (Wi-Fi e LAN) installati
