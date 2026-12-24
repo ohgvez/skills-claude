@@ -1,4 +1,4 @@
-﻿# INVENTARIO — tutto quello che ho installato/scaricato per Claude
+# INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
 Ultimo aggiornamento: 2026-12-24
@@ -215,10 +215,13 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** Strumenti iOS in WSL (2026-12-23): **Ubuntu 24.04** in WSL2 installato su `D:\WSL\Ubuntu-24.04` (utente root, nessuna password creata); dentro: **Swift 6.4.4** con swiftly (`/root/.local/share/swiftly`), **xtool 1.26.0** in `/usr/local/bin/xtool` (AppImage della release, SHA-256 1db531d3…f26d verificato; più nuovo della 1.24.0 in `D:\Roba per iOS\xtool`), usbmuxd 1.1.1, libimobiledevice-utils, zip; **Darwin SDK** generato con `xtool sdk install` da `Downloads\Xcode_27.3.xip` (1,9 GB, scaricato da Federico con il suo Apple ID). Su Windows: **usbipd-win 5.3.0** (winget `dorssel.usbipd-win`) per passare l'iPhone USB a WSL. Login Apple di xtool non fatto: modalità password rotta (-29004); la modalità API key richiede l'Apple Developer Program a pagamento.
 
+**(PC Ricky)** **Docker Desktop 4.103.0** (installato il 2026-12-24, installer ufficiale verificato, installazione per utente): programma in `D:\PROGETTI AI\docker\app`, dati WSL in `D:\PROGETTI AI\docker\dati`, collegamento sul Desktop. Gratis per uso personale. Esempio didattico (3 container nginx, porte 8081-8083) in `D:\PROGETTI AI\docker\demo`: `docker compose up -d` / `docker compose down`.
+
 ---
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **Docker Desktop** 4.103.0 installato su D
 - 2026-12-24 — (PC Ricky) **argus** 0.9.2 installato
 - 2026-12-24 — (PC Ricky) **codev** clonato, installate le parti per le bozze 3D
 - 2026-12-24 — (PC Ricky) **diffusion-studio** 0.216.0 installato
