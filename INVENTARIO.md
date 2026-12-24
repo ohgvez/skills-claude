@@ -217,10 +217,13 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** **Docker Desktop 4.103.0** (installato il 2026-12-24, installer ufficiale verificato, installazione per utente): programma in `D:\PROGETTI AI\docker\app`, dati WSL in `D:\PROGETTI AI\docker\dati`, collegamento sul Desktop. Gratis per uso personale. Esempio didattico (3 container nginx, porte 8081-8083) in `D:\PROGETTI AI\docker\demo`: `docker compose up -d` / `docker compose down`.
 
+**(PC Ricky)** **Rust 1.100.1** con cargo (installato il 2026-12-24 con rustup ufficiale, SHA-256 verificato, profilo minimal, toolchain `stable-x86_64-pc-windows-msvc`): tutto in `D:\PROGETTI AI\rust` (circa 1,4 GB), usa i Visual Studio Build Tools già presenti. Comandi `cargo` e `rustc` nel PATH utente.
+
 ---
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **Rust 1.100.1** (rustup, cargo) installato in `D:\PROGETTI AI\rust`
 - 2026-12-24 — (PC Ricky) **Docker Desktop** 4.103.0 installato su D
 - 2026-12-24 — (PC Ricky) **argus** 0.9.2 installato
 - 2026-12-24 — (PC Ricky) **codev** clonato, installate le parti per le bozze 3D
