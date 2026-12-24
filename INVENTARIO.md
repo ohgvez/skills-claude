@@ -109,6 +109,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | Cartella | Cosa | Remote |
 |---|---|---|
 | `D:\PROGETTI AI\museo-3d` | (PC Ricky) Sito 3D personale in three.js, scaricato da Netlify per continuarlo | solo locale |
+| `D:\PROGETTI AI\batteria-auto` | (PC Ricky) Generatore di stem MIDI di batteria da una canzone (script proprio) | solo locale |
 | `Desktop\PROGETTI AI\skills-claude` | **Questo repo**: backup skill + inventario (spostato in PROGETTI AI) | github.com/ohgvez/skills-claude |
 | `Desktop\PROGETTI AI\FireStick-backup` | Backup pacchetti Fire TV Stick + registro modifiche + APK (Projectivy, SmartTube) | — |
 | `Desktop\PROGETTI AI\FireStick-launcher` | Launcher stile Apple TV per Fire Stick: `cleanyourtv` + `firetv-tvos` (in costruzione) | Gathin23/cleanyourtv, NikhilSiddhu/firetv-tvos |
@@ -207,6 +208,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ## Registro cronologico
 
 - 2026-12-24 — (PC Ricky) **museo-3d** (`D:\PROGETTI AI\museo-3d`): sito 3D personale in three.js, copia locale dal deploy Netlify con server di prova (`serve.py`) e git locale
+- 2026-12-24 — (PC Ricky) **batteria-auto** (`D:\PROGETTI AI\batteria-auto`, script Python fatto in casa, solo libreria standard): dai MIDI di una canzone genera stem MIDI di batteria separati che ne seguono il ritmo; avvio trascinando la cartella su `Genera batteria.bat` (Desktop)
 - 2026-12-23 — (PC Ricky) **Strumenti iOS in WSL**: Ubuntu 24.04 su D:\WSL, Swift 6.4.4, xtool 1.26.0, usbmuxd, usbipd-win 5.3.0, Darwin SDK da Xcode 27.3; **DepthCam** compilata in .ipa non firmato (`Documenti\DepthCam-app`), non ancora installata: login Apple di xtool rotto (-29004)
 - 2026-12-23 — (PC Ricky) **FLiTo** (`apple/FLiTo` su Hugging Face: da una foto a un oggetto 3D, licenza solo ricerca): **non scaricato** (troppo pesante per questo PC), solo segnalibro Edge in "progetti hugging face" (Profilo 2): https://huggingface.co/apple/FLiTo
 - 2026-12-23 — (PC Ricky) **Obscura 0.2.9 tolto**: cancellati i file (216 MB), perché nel test era più lento degli strumenti già in uso e non veniva usato
