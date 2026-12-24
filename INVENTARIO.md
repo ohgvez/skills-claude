@@ -160,6 +160,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\stuttometer` **(PC Ricky)** | Stuttometer 0.16.2 (release ufficiale, hash verificato): registra gli eventi di Windows e dice cosa ha causato uno scatto in giochi e app multimediali. **Scaricato, non attivo**: non ancora avviato, chiede i permessi di amministratore; si apre con `app\stuttometer_gui.exe` | xdr0p/stuttometer (GPL-3.0) |
 | `D:\PROGETTI AI\latencymon` **(PC Ricky)** | LatencyMon 7.40 (installer ufficiale da resplendence.com, firma valida): trova i driver che causano gracchii e scatti audio. **Installato** in `D:\PROGETTI AI\latencymon\app` (c'è una seconda copia in `C:\Program Files\LatencyMon`) | Resplendence (gratis per uso personale) |
 | `D:\PROGETTI AI\blender-cinematic-loops` **(PC Ricky)** | Blender Cinematic Loops, commit 917a4d7: skill per corti e loop 3D cinematografici in Blender (regia camera, render, controlli). **Installata** in `~/.claude/skills/blender-cinematic-loops` | amirmushichge/blender-cinematic-loops (nessuna licenza indicata) |
+| `D:\PROGETTI AI\blender-skills-arjun` **(PC Ricky)** | 95 skill per Blender (modellazione, materiali, rig, render, stili, export per motori di gioco), commit 7b6c2b1, solo testo. **Installate** in `~/.claude/skills` (piu la cartella condivisa `references`). La skill meshy-3d richiede una chiave Meshy | arjun988/blender-skills (MIT) |
 | `D:\PROGETTI AI\make-the-film` **(PC Ricky)** | Sorgente della skill make-the-film (sezione 3) | JamesDimachkie/make-the-film (Apache-2.0) |
 | `D:\PROGETTI AI\humanizer` **(PC Ricky)** | Sorgente della skill humanizer (sezione 3) | blader/humanizer (MIT) |
 | `D:\PROGETTI AI\vfx-raccordo` **(PC Ricky)** | Script miei (non da GitHub) per allineare e raccordare due punti di una ripresa video con OpenCV. Venv Python 3.12 con opencv-python-headless, numpy, scipy. Attivo, uso locale | — (locale) |
@@ -214,6 +215,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **95 skill Blender** (`arjun988/blender-skills`) clonate in `D:\PROGETTI AI\blender-skills-arjun` e installate in `~/.claude/skills`
 - 2026-12-24 — (PC Ricky) skill **blender-cinematic-loops** (`amirmushichge/blender-cinematic-loops`) clonata e installata in `~/.claude/skills`
 - 2026-12-24 — (PC Ricky) **latencymon** 7.40 installato
 - 2026-12-24 — (PC Ricky) **xtool-filtro** (`D:\Roba per iOS\xtool-filtro`, script proprio): filtro locale per aggirare il blocco del login Apple di xtool (issue #538), usa il server anisette mac-ani.jkcoxson.com; provato senza account, login vero ancora da fare
