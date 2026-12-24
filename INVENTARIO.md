@@ -219,10 +219,16 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** **Rust 1.100.1** con cargo (installato il 2026-12-24 con rustup ufficiale, SHA-256 verificato, profilo minimal, toolchain `stable-x86_64-pc-windows-msvc`): tutto in `D:\PROGETTI AI\rust` (circa 1,4 GB), usa i Visual Studio Build Tools già presenti. Comandi `cargo` e `rustc` nel PATH utente.
 
+**(PC Ricky)** RAMMap 1.64 (Microsoft Sysinternals, installato il 2026-12-24, firma Microsoft valida, Defender senza avvisi): mostra dove finisce la RAM. Portatile in `D:\PROGETTI AI\rammap\app`, si avvia `RAMMap64.exe` come amministratore.
+
+**(PC Ricky)** **Intel Killer Performance Suite (driver) 40.26.220.2124** (installato il 2026-12-24 da intel.com, SHA-256 e firma Intel verificati): driver Wi-Fi AX1650x 24.20.2.1 (prima 21.90.2.1) e LAN E2600 10.79.50.1003. È l'ultima versione per questa scheda (fine supporto Intel). Installer in `D:\PROGETTI AI\driver-wifi-killer`.
+
 ---
 
 ## Registro cronologico
 
+- 2026-12-24 — (PC Ricky) **Driver Intel Killer 40.26.220.2124** (Wi-Fi e LAN) installati
+- 2026-12-24 — (PC Ricky) **RAMMap 1.64** scaricato da Sysinternals in `D:\PROGETTI AI\rammap`
 - 2026-12-24 — (PC Ricky) **Rust 1.100.1** (rustup, cargo) installato in `D:\PROGETTI AI\rust`
 - 2026-12-24 — (PC Ricky) **Docker Desktop** 4.103.0 installato su D
 - 2026-12-24 — (PC Ricky) **argus** 0.9.2 installato
