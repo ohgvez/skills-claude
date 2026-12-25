@@ -1,7 +1,7 @@
 # INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-12-24
+Ultimo aggiornamento: 2026-12-25
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
@@ -107,6 +107,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | 2026-12-15 (PC Ricky) | Cortometraggi (1) | github.com/JamesDimachkie/make-the-film (Apache-2.0, commit 04f6df4) | make-the-film ✅ (metodo per fare un corto con immagini e suono partendo da una frase) |
 | 2026-12-15 (PC Ricky) | Scrittura (1) | github.com/blader/humanizer (MIT, commit a7d8ee0) | humanizer ✅ (riscrive i testi che suonano fatti dall'AI senza cambiarne il senso; regole pensate per l'inglese) |
 | 2026-12-24 (PC Ricky) | Animazione (3) | github.com/alchaincyf/huashu-art-motion (MIT, c781d1a), github.com/xikhar/papercraft (MIT, d47993e), github.com/patch-gg/pixelfx (MIT, 5294518); collegate con giunzioni da `D:\PROGETTI AI` | huashu-art-motion ✅ (video animati in tanti stili artistici; testi in cinese; Python in `huashu-art-motion\.venv` al posto di `uv`), papercraft ✅ (scene e video in stile libro pop-up di carta), pixelfx ✅ (244 effetti in pixel art, con Node) |
+| 2026-12-25 (Claude app) | Effetti sonori (1) | creata con Claude | effetti-sonori ✅ (cerca e scarica effetti sonori gratuiti da 5 archivi su GitHub, circa 12.600 file; quasi tutti CC0, FilmCow ha qualche limite d'uso; si completa con real-sound) — salvata sull'account Claude, non copiata in `.claude\skills` sui PC |
 
 ## 4. Repo clonati / progetti
 
@@ -243,6 +244,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-25 — (Claude app) **effetti-sonori**: nuova skill per cercare e scaricare effetti sonori gratuiti
 - 2026-12-24 — (PC Ricky) **@netlify/mcp**: scaricato con npx per caricare un sito su Netlify; non registrato come MCP
 - 2026-12-24 — (PC Ricky) Installati **Rough.js, Huashu Art Motion, Papercraft, PixelFX, Manim, Vivus, WebGL Fluid Simulation** in `D:\PROGETTI AI` (provati tutti; le tre skill collegate in `~/.claude/skills`)
 - 2026-12-24 — (PC Ricky) **davinci-resolve** e **suno** (MCP): server ufficiali collegati a Claude Code (Suno da autenticare, DaVinci richiede lo scripting esterno su Locale)
