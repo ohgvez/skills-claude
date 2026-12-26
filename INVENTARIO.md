@@ -120,6 +120,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\museo-3d` | (PC Ricky) Sito 3D personale in three.js, scaricato da Netlify per continuarlo | solo locale |
 | `D:\Roba per iOS\xtool-filtro` | (PC Ricky) Filtro per il login Apple di xtool in WSL (`filtro.py` + `accedi.sh`) | solo locale |
 | `D:\PROGETTI AI\batteria-auto` | (PC Ricky) Generatore di stem MIDI di batteria da una canzone (script proprio) | solo locale |
+| `D:\PROGETTI AI\smorfia` | (PC Ricky) **Smorfia** 0.1.0, mocap del viso dal telefono dal vivo in Blender (fatto in casa, stile Mimic): estensione Blender 5.2 installata e abilitata (QR code, 52 espressioni ARKit, rotazione testa, registrazione, FBX, testa di prova), pagina web per il telefono con MediaPipe 1.5.0 di Google (Apache-2.0) e app iPhone nativa ARKit, `Smorfia.ipa` non firmata compilata con xtool in WSL (`ios\compila.sh`). Provata con telefono simulato; iPhone vero ancora da provare. Funziona solo sul PC con Blender | solo locale |
 | `Desktop\PROGETTI AI\skills-claude` | **Questo repo**: backup skill + inventario (spostato in PROGETTI AI) | github.com/ohgvez/skills-claude |
 | `Desktop\PROGETTI AI\FireStick-backup` | Backup pacchetti Fire TV Stick + registro modifiche + APK (Projectivy, SmartTube) | — |
 | `Desktop\PROGETTI AI\FireStick-launcher` | Launcher stile Apple TV per Fire Stick: `cleanyourtv` + `firetv-tvos` (in costruzione) | Gathin23/cleanyourtv, NikhilSiddhu/firetv-tvos |
@@ -251,6 +252,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **Smorfia** 0.1.0 creata in `D:\PROGETTI AI\smorfia`: mocap del viso dal telefono a Blender, estensione installata, app iPhone `.ipa` non firmata; scaricato MediaPipe tasks-vision 1.5.0 con il modello face_landmarker
 - 2026-12-26 — (PC Ricky) **remotion** 4.0.551 installato
 - 2026-12-26 — (PC Ricky) **buildify**: tolto dal Desktop, aggiunta la skill di richiamo
 - 2026-12-26 — (PC Ricky) **flight-tracker** clonato in `D:\PROGETTI AI\flight-tracker` (venv Py3.12): da GitHub Actions Google Flights risponde vuoto, da casa funziona; aggiunti nuovi tentativi e avviso di blocco
