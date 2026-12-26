@@ -244,6 +244,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **Bot Vinted nel cloud**: repo GitHub privato `ohgvez/vinted-bot` con GitHub Actions ogni 30 minuti; prova riuscita (Vinted risponde dal server di GitHub). Secrets Telegram da impostare a cura di Federico
 - 2026-12-25 — (Claude app) **effetti-sonori**: nuova skill per cercare e scaricare effetti sonori gratuiti
 - 2026-12-24 — (PC Ricky) **@netlify/mcp**: scaricato con npx per caricare un sito su Netlify; non registrato come MCP
 - 2026-12-24 — (PC Ricky) Installati **Rough.js, Huashu Art Motion, Papercraft, PixelFX, Manim, Vivus, WebGL Fluid Simulation** in `D:\PROGETTI AI` (provati tutti; le tre skill collegate in `~/.claude/skills`)
