@@ -1,0 +1,12 @@
+{
+  "UserPromptSubmit": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo 'Se e una richiesta di lavoro, usa da solo le skill adatte (regola in CLAUDE.md) e di quale in una riga.'"
+        }
+      ]
+    }
+  ]
+}
