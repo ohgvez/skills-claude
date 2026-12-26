@@ -8,5 +8,33 @@
         }
       ]
     }
+  ],
+  "PreToolUse": [
+    {
+      "matcher": "Bash|PowerShell",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "CLAUDE_PLUGIN_ROOT=\"D:/PROGETTI AI/ecc\" GATEGUARD_BASH_ROUTINE_DISABLED=1 \"C:/Program Files/nodejs/node.exe\" \"D:/PROGETTI AI/ecc/scripts/hooks/run-with-flags.js\" pre:bash:gateguard-fact-force scripts/hooks/gateguard-fact-force.js standard,strict",
+          "timeout": 15
+        },
+        {
+          "type": "command",
+          "command": "\"C:/Program Files/nodejs/node.exe\" \"D:/PROGETTI AI/ecc/scripts/hooks/block-no-verify.js\"",
+          "timeout": 15
+        }
+      ]
+    }
+  ],
+  "Stop": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "\"C:/Program Files/nodejs/node.exe\" \"D:/PROGETTI AI/ecc/scripts/hooks/cost-tracker.js\"",
+          "timeout": 30
+        }
+      ]
+    }
   ]
 }
