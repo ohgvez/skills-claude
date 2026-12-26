@@ -174,7 +174,9 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
-| `D:\PROGETTI AI\claude-mods` **(PC Ricky)** | Mod per Claude Code (brain-dump, cache-clock, chat-inventory, screen-share, switchboard, where-am-i, effort optimizer). Scaricate e lette, **non attive**: non ancora installate | FCisco95/claude-code-mods f7fa177, Luminous13/claude-mods f3826ec, armanayvazyan/model-effort-optimizer 5b3c20c (MIT) |
+| `D:\PROGETTI AI\anatomy` **(PC Ricky)** | Skill `anatomy`: illustrazioni isometriche interattive di macchine e sistemi (SVG/WebGL) | wheresryan22/anatomy (MIT, 1482e84) |
+| `gnhf` (npm globale) **(PC Ricky)** | "good night, have fun": fa lavorare un agente di notte in un repo. Installato, mai avviato | kunchenguid/gnhf (MIT) |
+| `D:\PROGETTI AI\claude-mods` **(PC Ricky)** | Mod per Claude Code (brain-dump, cache-clock, chat-inventory, screen-share, switchboard, where-am-i, effort optimizer). Installate (scope utente); attive nelle sessioni nuove, mai provate | FCisco95/claude-code-mods f7fa177, Luminous13/claude-mods f3826ec, armanayvazyan/model-effort-optimizer 5b3c20c (MIT) |
 | `D:\PROGETTI AI\cinetic` **(PC Ricky)** | Skill `cinetic` e `cinetic-studio` (in `~/.claude/skills`): video di lancio e motion design in Remotion diretti dall'agente; zip in `Desktop\skills-zip` | Leonxlnx/cinetic (MIT, commit 3f7836b) |
 | `D:\PROGETTI AI\remotion` **(PC Ricky)** | Remotion 4.0.551: progetto vuoto pronto per creare video in React (`npm run dev` per lo studio). Usato con le skill `remotion-*` | npx create-video (licenza Remotion, gratis fino a 3 persone) |
 | `D:\PROGETTI AI\buildify` **(PC Ricky)** | Buildify 1.0: libreria Geometry Nodes per generare edifici in Blender (.blend + PDF), richiamata dalla skill `buildify`. Provata con Blender 5.2: genera istanze | paveloliva.gumroad.com/l/buildify (gratis, non rivendibile) |
@@ -254,6 +256,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **anatomy**: skill installata
+- 2026-12-26 — (PC Ricky) **claude-mods** installate (7 mod) e **gnhf**
 - 2026-12-26 — (PC Ricky) **claude-mods** scaricate, non attive
 - 2026-12-26 — (PC Ricky) **cinetic**: installate le skill cinetic e cinetic-studio
 - 2026-12-26 — (PC Ricky) **Smorfia** 0.1.0 creata in `D:\PROGETTI AI\smorfia`: mocap del viso dal telefono a Blender, estensione installata, app iPhone `.ipa` non firmata; scaricato MediaPipe tasks-vision 1.5.0 con il modello face_landmarker

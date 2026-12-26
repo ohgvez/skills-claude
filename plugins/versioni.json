@@ -2,5 +2,12 @@
   "agent-skills": "0.6.19",
   "watermarks-remover": "0.7.0",
   "egm": "0.2.0",
-  "reflect-mod": "3.3.0"
+  "reflect-mod": "3.3.0",
+  "brain-dump": "0.1.0",
+  "cache-clock": "0.1.0",
+  "chat-inventory": "0.1.0",
+  "screen-share": "0.1.0",
+  "switchboard": "0.1.0",
+  "where-am-i": "0.3.0",
+  "model-effort-optimizer": "1.0.0"
 }
