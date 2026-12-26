@@ -174,6 +174,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\cinetic` **(PC Ricky)** | Skill `cinetic` e `cinetic-studio` (in `~/.claude/skills`): video di lancio e motion design in Remotion diretti dall'agente; zip in `Desktop\skills-zip` | Leonxlnx/cinetic (MIT, commit 3f7836b) |
 | `D:\PROGETTI AI\remotion` **(PC Ricky)** | Remotion 4.0.551: progetto vuoto pronto per creare video in React (`npm run dev` per lo studio). Usato con le skill `remotion-*` | npx create-video (licenza Remotion, gratis fino a 3 persone) |
 | `D:\PROGETTI AI\buildify` **(PC Ricky)** | Buildify 1.0: libreria Geometry Nodes per generare edifici in Blender (.blend + PDF), richiamata dalla skill `buildify`. Provata con Blender 5.2: genera istanze | paveloliva.gumroad.com/l/buildify (gratis, non rivendibile) |
 | `D:\PROGETTI AI\boxcraft` **(PC Ricky)** | BoxCraft: gestore di macchine virtuali, nightly 2026-12-25, portatile in `app`. Scaricato, mai avviato (su Windows Home manca Hyper-V) | storytold/boxcraft (MIT/Apache-2.0) |
@@ -252,6 +253,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **cinetic**: installate le skill cinetic e cinetic-studio
 - 2026-12-26 — (PC Ricky) **Smorfia** 0.1.0 creata in `D:\PROGETTI AI\smorfia`: mocap del viso dal telefono a Blender, estensione installata, app iPhone `.ipa` non firmata; scaricato MediaPipe tasks-vision 1.5.0 con il modello face_landmarker
 - 2026-12-26 — (PC Ricky) **remotion** 4.0.551 installato
 - 2026-12-26 — (PC Ricky) **buildify**: tolto dal Desktop, aggiunta la skill di richiamo
