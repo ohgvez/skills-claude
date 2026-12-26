@@ -1,7 +1,7 @@
 # INVENTARIO — tutto quello che ho installato/scaricato per Claude
 
 Second brain unico. Ogni volta che si scarica qualcosa (skill, plugin, MCP, repo, tool, app) si aggiunge una riga qui **e** nel [Registro](#registro-cronologico) in fondo.
-Ultimo aggiornamento: 2026-12-25
+Ultimo aggiornamento: 2026-12-26
 
 Legenda stato: ✅ funziona · ⚠️ installato ma da completare · ❌ rotto/non connesso
 
@@ -52,6 +52,8 @@ rea.cmd setup --client claude_code --yes
 Backup config: `.claude.json.rea.backup`. Ghidra in `C:\Users\Federico\ghidra\ghidra_12.1.4_PUBLIC`, Java `C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot`: per ricollegarli rilanciare `rea.cmd setup --client claude_code --yes` con `$env:GHIDRA_INSTALL_DIR` e `$env:JAVA_HOME` impostati.
 
 ## 2. Plugin di Claude Code
+
+**(PC Ricky)** Dal 2026-12-26 una copia dei plugin e delle mod installati (agent-skills, egm, watermarks-remover, reflect-mod) e degli hook sta in `plugins/` di questo repo: skill e agenti si possono leggere e usare anche dal telefono con `libreria-skill`; hook e mod girano solo in Claude Code sul PC.
 
 | Nome | Cosa fa | Stato |
 |---|---|---|
@@ -169,6 +171,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\buildify` **(PC Ricky)** | Buildify 1.0: libreria Geometry Nodes per generare edifici in Blender (.blend + PDF, copia anche sul Desktop). Provata con Blender 5.2: genera istanze | paveloliva.gumroad.com/l/buildify (gratis, non rivendibile) |
+| `D:\PROGETTI AI\boxcraft` **(PC Ricky)** | BoxCraft: gestore di macchine virtuali, nightly 2026-12-25, portatile in `app`. Scaricato, mai avviato (su Windows Home manca Hyper-V) | storytold/boxcraft (MIT/Apache-2.0) |
 | `D:\PROGETTI AI\founder-skill` **(PC Ricky)** | 11 skill `founder-*` (in `~/.claude/skills`): board, marca, CFO, concorrenti, consumatori, lancio, marketing, offerta, operazioni, piano, prezzi | Jakeschincariol/founder-skill (MIT) |
 | `D:\PROGETTI AI\awesome-design-md` **(PC Ricky)** | File DESIGN.md con lo stile di siti noti; richiamati dalla skill `awesome-design-md` | VoltAgent/awesome-design-md (MIT) |
 | `D:\PROGETTI AI\argus` **(PC Ricky)** | Argus 0.9.2: task manager per Windows in Rust. **Installato** in `C:\Program Files\Argus` (SHA-256 uguale a GitHub, firma valida JadeNet Technology, scansione Defender senza avvisi) | Ray-lea/Argus (AGPL-3.0) |
@@ -244,6 +248,9 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **buildify** 1.0 scaricato e provato
+- 2026-12-26 — (PC Ricky) **boxcraft** scaricato (SHA-256 ok), non avviato
+- 2026-12-26 — (PC Ricky) **Condivisione automatica**: `D:\PROGETTI AI\second-brain\condividi.py` (fatto in casa) copia in questo repo le skill, i plugin e gli hook che erano solo sul PC, con controllo di licenze e segreti, cosi `libreria-skill` li trova dal telefono. Aggiunte le skill Blender di arjun988 (con la cartella `references`), 11 founder-*, huashu-art-motion, papercraft, pixelfx, napkin, visualize-aaryan, code-to-video-cpp, awesome-design-md; blender-cinematic-loops solo come rimando (senza licenza)
 - 2026-12-26 — (PC Ricky) **Bot Vinted**: repo `ohgvez/vinted-bot` reso **pubblico** su richiesta di Federico, GitHub Actions ogni 5 minuti; token Telegram solo nei secrets
 - 2026-12-26 — (PC Ricky) **Bot Vinted nel cloud**: repo GitHub privato `ohgvez/vinted-bot` con GitHub Actions ogni 30 minuti; prova riuscita (Vinted risponde dal server di GitHub). Secrets Telegram da impostare a cura di Federico
 - 2026-12-25 — (Claude app) **effetti-sonori**: nuova skill per cercare e scaricare effetti sonori gratuiti
