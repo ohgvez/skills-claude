@@ -121,7 +121,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `Desktop\PROGETTI AI\skills-claude` | **Questo repo**: backup skill + inventario (spostato in PROGETTI AI) | github.com/ohgvez/skills-claude |
 | `Desktop\PROGETTI AI\FireStick-backup` | Backup pacchetti Fire TV Stick + registro modifiche + APK (Projectivy, SmartTube) | — |
 | `Desktop\PROGETTI AI\FireStick-launcher` | Launcher stile Apple TV per Fire Stick: `cleanyourtv` + `firetv-tvos` (in costruzione) | Gathin23/cleanyourtv, NikhilSiddhu/firetv-tvos |
-| `Desktop\flight-tracker` | Tracker voli Google Flights + ntfy (privato) | github.com/ohgvez/flight-tracker |
+| `D:\PROGETTI AI\flight-tracker` **(PC Ricky)** | Tracker voli Google Flights + ntfy (privato) | github.com/ohgvez/flight-tracker |
 | `Desktop\vst\*` | Plugin VST miei: BlendForge, ChoirForge, ChopForge, FourCount, GeekForge, ilgranello, Lumitone, Machicut, MorseGate, RigForge, VocoForge, VoxForge | — |
 | `Desktop\JUCE` | Framework per i VST | juce-framework/JUCE |
 | `Desktop\depth-relief` | Video → rilievo 3D per ohhvez.it | — |
@@ -248,6 +248,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **flight-tracker** clonato in `D:\PROGETTI AI\flight-tracker` (venv Py3.12): da GitHub Actions Google Flights risponde vuoto, da casa funziona; aggiunti nuovi tentativi e avviso di blocco
 - 2026-12-26 — (PC Ricky) **buildify** 1.0 scaricato e provato
 - 2026-12-26 — (PC Ricky) **boxcraft** scaricato (SHA-256 ok), non avviato
 - 2026-12-26 — (PC Ricky) **Condivisione automatica**: `D:\PROGETTI AI\second-brain\condividi.py` (fatto in casa) copia in questo repo le skill, i plugin e gli hook che erano solo sul PC, con controllo di licenze e segreti, cosi `libreria-skill` li trova dal telefono. Aggiunte le skill Blender di arjun988 (con la cartella `references`), 11 founder-*, huashu-art-motion, papercraft, pixelfx, napkin, visualize-aaryan, code-to-video-cpp, awesome-design-md; blender-cinematic-loops solo come rimando (senza licenza)
