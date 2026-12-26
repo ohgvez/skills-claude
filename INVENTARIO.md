@@ -173,6 +173,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\remotion` **(PC Ricky)** | Remotion 4.0.551: progetto vuoto pronto per creare video in React (`npm run dev` per lo studio). Usato con le skill `remotion-*` | npx create-video (licenza Remotion, gratis fino a 3 persone) |
 | `D:\PROGETTI AI\buildify` **(PC Ricky)** | Buildify 1.0: libreria Geometry Nodes per generare edifici in Blender (.blend + PDF), richiamata dalla skill `buildify`. Provata con Blender 5.2: genera istanze | paveloliva.gumroad.com/l/buildify (gratis, non rivendibile) |
 | `D:\PROGETTI AI\boxcraft` **(PC Ricky)** | BoxCraft: gestore di macchine virtuali, nightly 2026-12-25, portatile in `app`. Scaricato, mai avviato (su Windows Home manca Hyper-V) | storytold/boxcraft (MIT/Apache-2.0) |
 | `D:\PROGETTI AI\founder-skill` **(PC Ricky)** | 11 skill `founder-*` (in `~/.claude/skills`): board, marca, CFO, concorrenti, consumatori, lancio, marketing, offerta, operazioni, piano, prezzi | Jakeschincariol/founder-skill (MIT) |
@@ -250,6 +251,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **remotion** 4.0.551 installato
 - 2026-12-26 — (PC Ricky) **buildify**: tolto dal Desktop, aggiunta la skill di richiamo
 - 2026-12-26 — (PC Ricky) **flight-tracker** clonato in `D:\PROGETTI AI\flight-tracker` (venv Py3.12): da GitHub Actions Google Flights risponde vuoto, da casa funziona; aggiunti nuovi tentativi e avviso di blocco
 - 2026-12-26 — (PC Ricky) **buildify** 1.0 scaricato e provato
