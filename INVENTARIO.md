@@ -175,6 +175,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\ecc` **(PC Ricky)** | ECC: 328 skill copiate in `~/.claude/skills/ecc-*` e comandi in `~/.claude/commands/ecc`. **Hook non attivi** | affaan-m/ECC (MIT, 98f77d1) |
 | `D:\PROGETTI AI\anatomy` **(PC Ricky)** | Skill `anatomy`: illustrazioni isometriche interattive di macchine e sistemi (SVG/WebGL) | wheresryan22/anatomy (MIT, 1482e84) |
 | `gnhf` (npm globale) **(PC Ricky)** | "good night, have fun": fa lavorare un agente di notte in un repo. Installato, mai avviato | kunchenguid/gnhf (MIT) |
 | `D:\PROGETTI AI\claude-mods` **(PC Ricky)** | Mod per Claude Code (brain-dump, cache-clock, chat-inventory, screen-share, switchboard, where-am-i, effort optimizer). Installate (scope utente); attive nelle sessioni nuove, mai provate | FCisco95/claude-code-mods f7fa177, Luminous13/claude-mods f3826ec, armanayvazyan/model-effort-optimizer 5b3c20c (MIT) |
@@ -257,6 +258,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-26 — (PC Ricky) **ECC** installato senza hook (328 skill)
 - 2026-12-26 — (PC Ricky) **GNM** di Google e **gnm-live-mocap** scaricati in `D:\PROGETTI AI\gnm` con modelli e PyTorch CUDA: motore della nuova Smorfia, testa realistica al posto di quella cartoon
 - 2026-12-26 — (PC Ricky) **anatomy**: skill installata
 - 2026-12-26 — (PC Ricky) **claude-mods** installate (7 mod) e **gnhf**
