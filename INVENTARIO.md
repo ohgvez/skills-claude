@@ -120,7 +120,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\museo-3d` | (PC Ricky) Sito 3D personale in three.js, scaricato da Netlify per continuarlo | solo locale |
 | `D:\Roba per iOS\xtool-filtro` | (PC Ricky) Filtro per il login Apple di xtool in WSL (`filtro.py` + `accedi.sh`) | solo locale |
 | `D:\PROGETTI AI\batteria-auto` | (PC Ricky) Generatore di stem MIDI di batteria da una canzone (script proprio) | solo locale |
-| `D:\PROGETTI AI\smorfia` | (PC Ricky) **Smorfia** 0.2.0, mocap del viso dal telefono dal vivo in Blender (fatto in casa, stile Mimic): testa umana GNM di Google con la forma del proprio viso, estensione Blender 5.2 installata e abilitata (QR code, registrazione con ossa ed espressioni, FBX), motore a parte sulla scheda NVIDIA (`motore`, usa `D:\PROGETTI AI\gnm`), pagina web per il telefono e app iPhone `Smorfia.ipa` non firmata compilata con xtool in WSL (`ios\compila.sh`). Provata con telefono simulato; iPhone vero ancora da provare. Funziona solo sul PC | solo locale |
+| `D:\PROGETTI AI\smorfia` | (PC Ricky) **Smorfia** 0.2.0, mocap del viso dal telefono dal vivo in Blender (fatto in casa, stile Mimic): testa umana GNM di Google con la forma del proprio viso, estensione Blender 5.2 installata e abilitata (QR code, registrazione con ossa ed espressioni, FBX), motore a parte sulla scheda NVIDIA (`motore`, usa `D:\PROGETTI AI\gnm`), pagina web per il telefono. App iPhone: codice nuovo in `ios`, **ancora da compilare** (xtool in WSL, `ios\compila.sh`); `Smorfia-0.1.0-vecchia.ipa` non funziona con questa versione. Provata a lungo con telefono simulato; con un iPhone vero si collega, fluidita da riprovare. Funziona solo sul PC | solo locale |
 | `D:\PROGETTI AI\gnm` | (PC Ricky) **GNM** di Google (testa umana 3D parametrica, https://github.com/google/GNM, Apache-2.0): codice in `repo`, modelli ufficiali da Hugging Face in `models` (gmr-v4 video->testa 1,9 GB, glr-v4 piccolo per i punti del viso, gnm-v4 testa), ambiente Python 3.12 in `.venv` con PyTorch 2.14.1 CUDA 12.6. In `live` il progetto **gnm-live-mocap** (https://github.com/xuyingjie-sdust/gnm-live-mocap, Apache-2.0), scaricato solo come riferimento, non attivo: da li deriva `smorfia\motore\gmr_cuda.py`, adattato alle RTX serie 20. E il motore della nuova Smorfia. Funziona solo sul PC (scheda NVIDIA) | solo locale |
 | `Desktop\PROGETTI AI\skills-claude` | **Questo repo**: backup skill + inventario (spostato in PROGETTI AI) | github.com/ohgvez/skills-claude |
 | `Desktop\PROGETTI AI\FireStick-backup` | Backup pacchetti Fire TV Stick + registro modifiche + APK (Projectivy, SmartTube) | — |
@@ -259,7 +259,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ## Registro cronologico
 
 - 2026-12-26 — (PC Ricky) **ECC** installato senza hook (328 skill)
-- 2026-12-26 — (PC Ricky) **Smorfia** 0.2.0: testa realistica GNM dal vivo al posto di quella cartoon, tolto MediaPipe, app iPhone rifatta per mandare le immagini al PC
+- 2026-12-26 — (PC Ricky) **Smorfia** 0.2.0: testa realistica GNM dal vivo al posto di quella cartoon, tolto MediaPipe; codice dell'app iPhone riscritto per mandare le immagini al PC, non ancora compilato
 - 2026-12-26 — (PC Ricky) **GNM** di Google e **gnm-live-mocap** scaricati in `D:\PROGETTI AI\gnm` con modelli e PyTorch CUDA: motore della nuova Smorfia, testa realistica al posto di quella cartoon
 - 2026-12-26 — (PC Ricky) **anatomy**: skill installata
 - 2026-12-26 — (PC Ricky) **claude-mods** installate (7 mod) e **gnhf**
