@@ -265,6 +265,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — (PC Ricky) installata **Vercel CLI** 69.10.0 (`npm install -g vercel`, login non ancora fatto) e attivato il plugin **Vercel** (catalogo Anthropic; i suoi strumenti MCP non si sono ancora caricati nella sessione)
 - 2026-12-27 — (PC Ricky) mod **session-colors** installata
 - 2026-12-27 — (PC Ricky) portate sul PC le cose caricate da iPhone: **anyone3d**, **skill-inspector**, 10 plugin Blender, **astra-3d-studio**
 - 2026-12-27 — **skill-inspector** (NVIDIA SkillSpector, Apache-2.0, commit c41a67a): skill + `INSTALLA.bat` per controllare le skill prima di installarle; sul ramo `blender-addons`. Prima scansione: anyone3d 51/100, chiamate `subprocess` attese
