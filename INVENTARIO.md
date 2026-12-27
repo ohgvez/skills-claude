@@ -117,7 +117,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 
 | Cartella | Cosa | Remote |
 |---|---|---|
-| `skills-claude\blender-addons` | Raccolta di plugin Blender con installatore: doppio clic su `AGGIORNA-BLENDER.bat` per scaricarli da GitHub e installarli. ⚠️ ancora senza plugin; `.bat` non ancora provato su Windows | questo repo |
+| `skills-claude\blender-addons` | Raccolta di plugin Blender con installatore: doppio clic su `AGGIORNA-BLENDER.bat` per scaricarli da GitHub e installarli. 9 zip (AutoCam Free, Commotion, Light Painter, Gaffer, BagaPie, Ucupaint, ND, Anim Reviewer, LoopTools) + Node Wrangler incluso in Blender; ⚠️ sul ramo `blender-addons`, `.bat` non ancora provato su Windows | questo repo |
 | `D:\PROGETTI AI\museo-3d` | (PC Ricky) Sito 3D personale in three.js, scaricato da Netlify per continuarlo | solo locale |
 | `D:\Roba per iOS\xtool-filtro` | (PC Ricky) Filtro per il login Apple di xtool in WSL (`filtro.py` + `accedi.sh`) | solo locale |
 | `D:\PROGETTI AI\batteria-auto` | (PC Ricky) Generatore di stem MIDI di batteria da una canzone (script proprio) | solo locale |
@@ -259,6 +259,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — **blender-addons**: aggiunti i 10 plugin del post di @arham.animations (9 zip con licenza GPL + Node Wrangler attivato da `installa.py`), provati con Blender 5.2.6 su Linux; sul ramo `blender-addons`, non ancora in `main`
 - 2026-12-27 — **blender-addons**: creata la cartella con l'installatore per Blender (`installa.py` provato con Blender 5.2.0 su Linux), plugin ancora da aggiungere
 - 2026-12-26 — (PC Ricky) **ECC** installato senza hook (328 skill)
 - 2026-12-26 — (PC Ricky) **Smorfia** 0.2.0: testa realistica GNM dal vivo al posto di quella cartoon, tolto MediaPipe; codice dell'app iPhone riscritto per mandare le immagini al PC, non ancora compilato

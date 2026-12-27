@@ -14,6 +14,8 @@ import addon_utils  # dopo bpy: esiste solo dentro Blender
 
 QUI = Path(__file__).resolve().parent
 STATO = Path(bpy.utils.user_resource("CONFIG", create=True)) / "blender-addons-installati.json"
+# Add-on gia' inclusi in Blender: non hanno zip, vanno solo attivati.
+INCLUSI = ["node_wrangler"]
 
 
 def id_estensione(percorso):
@@ -70,6 +72,14 @@ def main():
         else:
             stato[z.name] = impronta
             print(f"  OK {z.name} ({modulo})")
+    for modulo in INCLUSI:
+        if not addon_utils.check(modulo)[1]:
+            addon_utils.enable(modulo, default_set=True)
+        if addon_utils.check(modulo)[1]:
+            print(f"  OK {modulo} (incluso in Blender)")
+        else:
+            errori += 1
+            print(f"  X  {modulo}: incluso in Blender ma non si attiva")
     bpy.ops.wm.save_userpref()
     STATO.write_text(json.dumps(stato, indent=1), encoding="utf-8")
     print(f"Fine. Errori: {errori}")
