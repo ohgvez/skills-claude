@@ -260,6 +260,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — **anyone3d**: skill aggiunta al repo (github.com/CharlieDreemur/Anyone3D, MIT, commit d018c7d): da una foto a una testa 3D con espressioni in Blender. Serve GPT Image per il foglio delle espressioni; non ancora provata; sul ramo `blender-addons`
 - 2026-12-27 — **Astra 3D Studio** (dal reel di @peter_griffin_ai): aggiunti link e `SCARICA.bat` in `astra-3d-studio/`, sul ramo `blender-addons`
 - 2026-12-27 — **blender-addons**: aggiunti i 10 plugin del post di @arham.animations (9 zip con licenza GPL + Node Wrangler attivato da `installa.py`), provati con Blender 5.2.6 su Linux; sul ramo `blender-addons`, non ancora in `main`
 - 2026-12-27 — **blender-addons**: creata la cartella con l'installatore per Blender (`installa.py` provato con Blender 5.2.0 su Linux), plugin ancora da aggiungere
