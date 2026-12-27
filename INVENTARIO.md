@@ -177,6 +177,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `ecc-*` **(PC Ricky)** | 328 skill (video, design, marketing, programmazione, rete, lavoro, crypto) + 3 hook: gateguard, block-no-verify, cost-tracker | affaan-m/ECC (MIT, 98f77d1), clone in `D:\PROGETTI AI\ecc` |
 | `session-colors` **(PC Ricky)** | Mod per Claude Code: `/tint <colore>` tinge la vista della sessione aperta (non i nomi nell'elenco). Codice letto, solo colori; mai provata | Abtrifunyun/claude-session-colors (MIT, d9649a5) |
 | `anyone3d` **(PC Ricky)** | Skill: da una foto di un viso a una testa 3D modificabile in Blender | CharlieDreemur/Anyone3D (MIT), caricata da iPhone |
 | `skill-inspector` **(PC Ricky)** | Skill + `skillspector` 2.14.0 (venv in `D:\PROGETTI AI\skillspector`): controlla se una skill e' pericolosa | NVIDIA/SkillSpector (Apache-2.0) |
@@ -265,6 +266,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — (PC Ricky) **ECC**: 328 skill `ecc-*` installate e caricate nel repo
 - 2026-12-27 — (PC Ricky) **splat-tools** in `D:\PROGETTI AI\splat-tools`: @playcanvas/splat-transform 3.13.1 (converte .ply di Gaussian splat in .sog), @sparkjsdev/spark 2.5.0 + three 0.180 (le mostrano nel browser); MIT
 - 2026-12-27 — (PC Ricky) installata **Vercel CLI** 69.10.0 (`npm install -g vercel`, login non ancora fatto) e attivato il plugin **Vercel** (catalogo Anthropic; i suoi strumenti MCP non si sono ancora caricati nella sessione)
 - 2026-12-27 — (PC Ricky) mod **session-colors** installata
