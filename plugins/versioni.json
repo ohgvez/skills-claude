@@ -9,5 +9,6 @@
   "screen-share": "0.1.0",
   "switchboard": "0.1.0",
   "where-am-i": "0.3.0",
-  "model-effort-optimizer": "1.0.0"
+  "model-effort-optimizer": "1.0.0",
+  "session-colors": "0.2.0"
 }

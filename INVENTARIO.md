@@ -177,6 +177,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `session-colors` **(PC Ricky)** | Mod per Claude Code: `/tint <colore>` tinge la vista della sessione aperta (non i nomi nell'elenco). Codice letto, solo colori; mai provata | Abtrifunyun/claude-session-colors (MIT, d9649a5) |
 | `anyone3d` **(PC Ricky)** | Skill: da una foto di un viso a una testa 3D modificabile in Blender | CharlieDreemur/Anyone3D (MIT), caricata da iPhone |
 | `skill-inspector` **(PC Ricky)** | Skill + `skillspector` 2.14.0 (venv in `D:\PROGETTI AI\skillspector`): controlla se una skill e' pericolosa | NVIDIA/SkillSpector (Apache-2.0) |
 | Plugin Blender 5.2 **(PC Ricky)** | AutoCam, Commotion, Light Painter, Gaffer, BagaPie, Ucupaint, ND, Anim Reviewer, LoopTools, Node Wrangler | cartella `blender-addons` del repo (GPL) |
@@ -264,6 +265,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — (PC Ricky) mod **session-colors** installata
 - 2026-12-27 — (PC Ricky) portate sul PC le cose caricate da iPhone: **anyone3d**, **skill-inspector**, 10 plugin Blender, **astra-3d-studio**
 - 2026-12-27 — **skill-inspector** (NVIDIA SkillSpector, Apache-2.0, commit c41a67a): skill + `INSTALLA.bat` per controllare le skill prima di installarle; sul ramo `blender-addons`. Prima scansione: anyone3d 51/100, chiamate `subprocess` attese
 - 2026-12-27 — **anyone3d**: skill aggiunta al repo (github.com/CharlieDreemur/Anyone3D, MIT, commit d018c7d): da una foto a una testa 3D con espressioni in Blender. Serve GPT Image per il foglio delle espressioni; non ancora provata; sul ramo `blender-addons`
