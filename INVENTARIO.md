@@ -177,6 +177,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\webgpu-virtual-mesh` **(PC Ricky)** | Motore WebGPU per scene 3D enormi nel browser (stile Nanite), commit 563e2b0. **Scaricato, non attivo**: è codice per sviluppatori, dipendenze e scene non compilate | ericflo/webgpu-virtual-mesh (Apache-2.0) |
 | `D:\PROGETTI AI\diffusion-studio` **(PC Ricky)** | Diffusion Studio 0.216.0: editor video per agenti AI. **Installato** (installer ufficiale firmato, SHA-256 verificato). Alcune funzioni AI userebbero crediti a pagamento | diffusionstudio/editor (MPL-2.0) |
 | `D:\PROGETTI AI\napkin` **(PC Ricky)** | Skill `napkin` (in `~/.claude/skills`): quaderno per progetto in `.claude/napkin.md` con errori da non ripetere e preferenze | blader/napkin (commit 27fa60a) |
+| `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
+| Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
 | `ecc-*` **(PC Ricky)** | 328 skill (video, design, marketing, programmazione, rete, lavoro, crypto) + 3 hook: gateguard, block-no-verify, cost-tracker | affaan-m/ECC (MIT, 98f77d1), clone in `D:\PROGETTI AI\ecc` |
 | `session-colors` **(PC Ricky)** | Mod per Claude Code: `/tint <colore>` tinge la vista della sessione aperta (non i nomi nell'elenco). Codice letto, solo colori; mai provata | Abtrifunyun/claude-session-colors (MIT, d9649a5) |
@@ -267,6 +269,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-27 — (PC Ricky) installato **Bambu Studio**; scaricata, non attiva, **3d-printing-skill**
 - 2026-12-27 — (PC Ricky) **Smorfia** 0.3.0: motore nuovo (modello piccolo a ogni foto, modello grande a fette), quasi il doppio piu veloce a scheda calda; collegamento sul desktop
 - 2026-12-27 — (PC Ricky) installato **rqbit**, rimosso **uTorrent**
 - 2026-12-27 — (PC Ricky) **ECC**: 328 skill `ecc-*` installate e caricate nel repo
