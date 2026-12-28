@@ -271,6 +271,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-28 — (PC Ricky) **Blender 5.2.0 LTS portable** scaricato da blender.org (zip ufficiale, 405 MB, dimensione verificata) ed estratto in `D:\PROGETTI AI\blender\blender-5.2.0-windows-x64`; il vecchio Blender in `E:\Da C` non c'era piu. Annulla: cancellare `D:\PROGETTI AI\blender`.
 
 - 2026-12-28 — (PC Ricky) **yt-dlp 2026.12.12** installato con winget (`yt-dlp.yt-dlp`), con le dipendenze **Deno 2.9.10** e **FFmpeg for yt-dlp**: scarica i video per la skill `watch`
 - 2026-12-28 — (PC Ricky) **DaVinci Resolve 21.2.2** disinstallato (installazione del 24/12), da reinstallare; il MCP davinci-resolve non funziona finché non c'è di nuovo Resolve Studio
