@@ -272,6 +272,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 ## Registro cronologico
 
+- 2026-12-28 — (PC Ricky) **yt-dlp 2026.12.12** installato con winget (`yt-dlp.yt-dlp`), con le dipendenze **Deno 2.9.10** e **FFmpeg for yt-dlp**: scarica i video per la skill `watch`
 - 2026-12-28 — (PC Ricky) **DaVinci Resolve 21.2.2** disinstallato (installazione del 24/12), da reinstallare; il MCP davinci-resolve non funziona finché non c'è di nuovo Resolve Studio
 - 2026-12-28 — (PC Ricky) **Controllo settimanale**: plugin **agent-skills** aggiornato da 0.6.19 a 0.6.21
 - 2026-12-28 — (PC Ricky) **Controllo settimanale**: skill **effetti-sonori** copiata dal repo in `.claude\skills`
