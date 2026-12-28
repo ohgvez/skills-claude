@@ -272,6 +272,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-28 — (PC Ricky) **GNM Body** di Google (`gnm_body.npz`, 79 MB, Apache-2.0, da huggingface.co/google/gnm-v4, firma SHA-256 verificata) in `D:\PROGETTI AI\gnm\models\shape`: corpo con mani articolate, usato per le mani del rig del viso
 - 2026-12-28 — (PC Ricky) **LivePortrait** installato in `D:\PROGETTI AI\liveportrait` con modelli e **FFmpeg 9.1** (gyan.dev, solo per questo programma): da foto + video guida a volto realistico animato, gratis e in locale. Provato fino al video finale
 - 2026-12-28 — (PC Ricky) **Blender 5.2.0 LTS portable** scaricato da blender.org (zip ufficiale, 405 MB, dimensione verificata) ed estratto in `D:\PROGETTI AI\blender\blender-5.2.0-windows-x64`; il vecchio Blender in `E:\Da C` non c'era piu. Annulla: cancellare `D:\PROGETTI AI\blender`.
 
