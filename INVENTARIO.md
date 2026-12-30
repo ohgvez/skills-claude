@@ -279,6 +279,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-30 — (PC Ricky) installati in Blender 5.2 **MPFB 2.0.18** (personaggi umani, GPL-3.0, con pacchetti CC0 e capelli CC-BY di Elvaerwyn) e **v2bm** (corpo, dita e viso da un video, Apache-2.0, github.com/s0ck3t/VideoIntoBlenderModel); prima erano solo scaricati. Funzionano solo sul PC. Annulla: togliere le due estensioni da Preferenze di Blender. Verificati: si attivano e un personaggio si crea; v2bm su MPFB ancora da provare. CLO: simulazione di prova riuscita ed esportata in Blender.
 - 2026-12-30 — (PC Ricky) scaricato, non attivo, **NekoDrop**
 - 2026-12-30 — (PC Ricky) installato **FreeLLMAPI** dal sorgente (l'installer .exe non firmato scaricato in `freellmapi-app` non e' stato eseguito)
 - 2026-12-30 — (PC Ricky) **CLO Standalone** (versione 6.0.374, programma commerciale a licenza, nessuna chiave nel repo) installato da Federico in `D:\Clo\CLO Standalone`; in `AppData\Local\CLO` ci sono solo dati del programma. Si avvia (provato il 30/12), simulazione non ancora provata. Annulla: disinstallare dal Pannello di controllo e cancellare `D:\Clo`.
