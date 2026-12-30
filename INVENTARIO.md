@@ -277,6 +277,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-30 — (PC Ricky) **CLO Standalone** (versione 6.0.374, programma commerciale a licenza, nessuna chiave nel repo) installato da Federico in `D:\Clo\CLO Standalone`, con un'installazione duplicata in `AppData\Local\CLO`. Non ancora provato. Annulla: disinstallare dal Pannello di controllo e cancellare `D:\Clo`.
 - 2026-12-30 — (PC Ricky) installato il browser **Sanderling** (anteprima)
 - 2026-12-30 — (PC Ricky) installate le skill **factory**, **teardown** (con dipendenze) e **fast-anything** (CLI + 4 skill `fast-*`); scaricato, non attivo, **Anything**
 - 2026-12-28 — (PC Ricky) **GNM Body** di Google (`gnm_body.npz`, 79 MB, Apache-2.0, da huggingface.co/google/gnm-v4, firma SHA-256 verificata) in `D:\PROGETTI AI\gnm\models\shape`: corpo con mani articolate, usato per le mani del rig del viso
