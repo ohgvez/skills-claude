@@ -184,6 +184,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| `D:\PROGETTI AI\ruflo` **(PC Ricky)** | Harness di agenti per Claude Code. Scaricato, non attivo: l'installazione completa aggiunge hook e file al progetto | ruvnet/ruflo (MIT, aefafa7) |
 | NekoDrop 3.8.6 **(PC Ricky)** | AirDrop su Windows, per scambiare file con l'iPhone. Installato: usa la scheda Wi-Fi al posto del driver Intel | zheznanohana/nekodrop (GPL-2.0), installer in `D:\PROGETTI AI\nekodrop` |
 | FreeLLMAPI 0.16.92 **(PC Ricky)** | Server locale che unisce i provider AI gratuiti dietro un solo `/v1`. Solo su 127.0.0.1:3001, avvio con `avvia.cmd` | tashfeenahmed/freellmapi (MIT, 0673731), in `D:\PROGETTI AI\freellmapi` |
 | Sanderling 0.1.0-preview.23 **(PC Ricky)** | Browser in Rust (motore Servo), blocca la pubblicita'. Anteprima: non per banca o password | sanderlingbrowser/sanderling (MIT), installer in `D:\PROGETTI AI\sanderling` |
@@ -279,6 +280,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-30 — (PC Ricky) scaricato, non attivo, **ruflo**
 - 2026-12-30 — (PC Ricky) installato **NekoDrop**
 - 2026-12-30 — (PC Ricky) installati in Blender 5.2 **MPFB 2.0.18** (personaggi umani, GPL-3.0, con pacchetti CC0 e capelli CC-BY di Elvaerwyn) e **v2bm** (corpo, dita e viso da un video, Apache-2.0, github.com/s0ck3t/VideoIntoBlenderModel); prima erano solo scaricati. Funzionano solo sul PC. Annulla: togliere le due estensioni da Preferenze di Blender. Verificati: si attivano e un personaggio si crea; v2bm su MPFB ancora da provare. CLO: simulazione di prova riuscita ed esportata in Blender.
 - 2026-12-30 — (PC Ricky) scaricato, non attivo, **NekoDrop**
