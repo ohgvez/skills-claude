@@ -184,6 +184,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| FreeLLMAPI 0.16.92 **(PC Ricky)** | Server locale che unisce i provider AI gratuiti dietro un solo `/v1`. Solo su 127.0.0.1:3001, avvio con `avvia.cmd` | tashfeenahmed/freellmapi (MIT, 0673731), in `D:\PROGETTI AI\freellmapi` |
 | Sanderling 0.1.0-preview.23 **(PC Ricky)** | Browser in Rust (motore Servo), blocca la pubblicita'. Anteprima: non per banca o password | sanderlingbrowser/sanderling (MIT), installer in `D:\PROGETTI AI\sanderling` |
 | `factory` **(PC Ricky)** | Skill: da una frase a una fabbrica 3D con simulazione vera e collo di bottiglia | airsuphq/factory-skill (MIT, 9fde755), clone in `D:\PROGETTI AI\factory-skill` |
 | `teardown` **(PC Ricky)** | Skill: simulatore 3D smontabile di macchine, con video 60 fps; dipendenze npm e Chromium installate | elvarofficial/teardown (MIT, a91262a), clone in `D:\PROGETTI AI\teardown-skill` |
@@ -277,6 +278,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-30 — (PC Ricky) installato **FreeLLMAPI** dal sorgente (l'installer .exe non firmato scaricato in `freellmapi-app` non e' stato eseguito)
 - 2026-12-30 — (PC Ricky) **CLO Standalone** (versione 6.0.374, programma commerciale a licenza, nessuna chiave nel repo) installato da Federico in `D:\Clo\CLO Standalone`; in `AppData\Local\CLO` ci sono solo dati del programma. Si avvia (provato il 30/12), simulazione non ancora provata. Annulla: disinstallare dal Pannello di controllo e cancellare `D:\Clo`.
 - 2026-12-30 — (PC Ricky) installato il browser **Sanderling** (anteprima)
 - 2026-12-30 — (PC Ricky) installate le skill **factory**, **teardown** (con dipendenze) e **fast-anything** (CLI + 4 skill `fast-*`); scaricato, non attivo, **Anything**
