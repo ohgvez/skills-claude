@@ -184,6 +184,10 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| `factory` **(PC Ricky)** | Skill: da una frase a una fabbrica 3D con simulazione vera e collo di bottiglia | airsuphq/factory-skill (MIT, 9fde755), clone in `D:\PROGETTI AI\factory-skill` |
+| `teardown` **(PC Ricky)** | Skill: simulatore 3D smontabile di macchine, con video 60 fps; dipendenze npm e Chromium installate | elvarofficial/teardown (MIT, a91262a), clone in `D:\PROGETTI AI\teardown-skill` |
+| fast-anything 4.0.1 **(PC Ricky)** | Trova cosa rallenta un programma e misura la correzione. CLI npm globale + 4 skill `fast-*`; server MCP non collegato | EL4CTEO/fast-anything (MIT/Apache, 3663054), clone in `D:\PROGETTI AI\fast-anything` |
+| `D:\PROGETTI AI\anything` **(PC Ricky)** | Ricerca file tipo Everything. Scaricato, non attivo: installer non firmato e non era il programma cercato | PierrunoYT/Anything (GPL-3.0, v0.2.0) |
 | `ecc-*` **(PC Ricky)** | 328 skill (video, design, marketing, programmazione, rete, lavoro, crypto) + 3 hook: gateguard, block-no-verify, cost-tracker | affaan-m/ECC (MIT, 98f77d1), clone in `D:\PROGETTI AI\ecc` |
 | `session-colors` **(PC Ricky)** | Mod per Claude Code: `/tint <colore>` tinge la vista della sessione aperta (non i nomi nell'elenco). Codice letto, solo colori; mai provata | Abtrifunyun/claude-session-colors (MIT, d9649a5) |
 | `anyone3d` **(PC Ricky)** | Skill: da una foto di un viso a una testa 3D modificabile in Blender | CharlieDreemur/Anyone3D (MIT), caricata da iPhone |
@@ -272,6 +276,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-30 — (PC Ricky) installate le skill **factory**, **teardown** (con dipendenze) e **fast-anything** (CLI + 4 skill `fast-*`); scaricato, non attivo, **Anything**
 - 2026-12-28 — (PC Ricky) **GNM Body** di Google (`gnm_body.npz`, 79 MB, Apache-2.0, da huggingface.co/google/gnm-v4, firma SHA-256 verificata) in `D:\PROGETTI AI\gnm\models\shape`: corpo con mani articolate, usato per le mani del rig del viso
 - 2026-12-28 — (PC Ricky) **LivePortrait** installato in `D:\PROGETTI AI\liveportrait` con modelli e **FFmpeg 9.1** (gyan.dev, solo per questo programma): da foto + video guida a volto realistico animato, gratis e in locale. Provato fino al video finale
 - 2026-12-28 — (PC Ricky) **Blender 5.2.0 LTS portable** scaricato da blender.org (zip ufficiale, 405 MB, dimensione verificata) ed estratto in `D:\PROGETTI AI\blender\blender-5.2.0-windows-x64`; il vecchio Blender in `E:\Da C` non c'era piu. Annulla: cancellare `D:\PROGETTI AI\blender`.
