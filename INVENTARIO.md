@@ -190,6 +190,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | StarDive per Windows 0.0.33 **(PC Ricky)** | Agente vocale per il desktop. Scaricato, non attivo: capisce solo inglese e cinese | starixs/StarDive (PolyForm Noncommercial) |
 | `D:\PROGETTI AI\stardive-iphone` **(PC Ricky)** | Agente vocale per iPhone. Scaricato, non attivo: l'app va firmata con un Apple ID | DanielOu1208/stardive (Apache-2.0) |
 | `D:\PROGETTI AI\opendive\src` **(PC Ricky)** | Alternativa open source a Skydive, solo sorgente da leggere. Non attivo: DeskDive fa già lo stesso | BOT-HARI-01/opendive (MIT) |
+| `last30days` **(PC Ricky)** | Ricerca cosa si è detto negli ultimi 30 giorni su un tema (Reddit, Hacker News, YouTube, Polymarket senza chiavi; altre fonti con chiavi). Installata solo la skill, senza l'hook del plugin | mvanhorn/last30days-skill (MIT) |
+| `diagram-design` **(PC Ricky)** | Diagrammi curati in HTML + SVG (flussi, architetture, timeline, grafici...) | cathrynlavery/diagram-design (MIT) |
 | `agent-orchestrator` **(PC Ricky)** | Cerca tra le skill installate quelle adatte a un lavoro e propone in che ordine usarle; non avvia agenti da sola. Serve la variabile `AGENT_ORCHESTRATOR_DATA_DIR` (cartella per il suo elenco) e PyYAML. Modifica locale: una skill con intestazione scritta male non blocca le altre | sickn33/agentic-awesome-skills (MIT) |
 | `hairline-create`, `hairline-adopt` **(PC Ricky)** | Figure isometriche a linee che reagiscono al puntatore: crea una figura da un'idea, o ne rifa una da un SVG | lucasmarkes/hairline (MIT, 034f4bf) |
 | `D:\PROGETTI AI\iphone-control-bin` **(PC Ricky)** | Claude comanda l'iPhone (legge lo schermo, tocca). Installato e collegato come MCP `iphone` | Derrors/iphone-control 0.6.2 (MIT) |
@@ -297,6 +299,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) installate le skill **last30days** (senza hook) e **diagram-design**
 - 2026-12-31 — (PC Ricky) installato **Obsidian 1.16.2** (winget, in `D:\PROGETTI AI\Obsidian`) con il second brain come vault
 - 2026-12-31 — (PC Ricky) scaricato **SavageWindRecomp-Android** (deivid22srk, MIT, commit 3038023) in `D:\PROGETTI AI\savagewind-android`: port Android della ricompilazione di Zelda BOTW; richiede la propria copia del gioco, non compilato né installato
 - 2026-12-31 — (PC Ricky) installata la skill **agent-orchestrator** (sickn33/agentic-awesome-skills), provata su 790 skill
