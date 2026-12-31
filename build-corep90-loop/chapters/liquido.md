@@ -24,3 +24,4 @@ https://www.corsair.com/us/en/explorer/diy-builder/custom-cooling/icue-link-XG3-
 
 ## PETG 14 mm
 - Presumibilmente 14/10 mm: raccordi hardline 14 mm (10/13 morbido NON va bene). Piegare con inserto in silicone e poco calore.
+- Posseduti: 6 raccordi dritti Bykski (misura da verificare: hardline 14 mm, G1/4). Ne servono almeno 12.
