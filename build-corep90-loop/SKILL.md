@@ -16,6 +16,7 @@ Rispondi in italiano. Un dato segnato "da verificare" non va presentato come cer
 
 ## Regola fissa
 Il case Core P90 NON si cambia (deciso il 2026-12-31): non proporre altri case, trovare soluzioni su questo.
+I vetri temperati si possono togliere, se serve spazio per radiatori o GPU.
 
 ## Punti aperti
 0. SECONDO RADIATORE: il manuale mostra una sola posizione. Non tagliare PETG né comprare raccordi finché non è risolto.
