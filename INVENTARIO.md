@@ -185,6 +185,9 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| StarDive per Windows 0.0.33 **(PC Ricky)** | Agente vocale per il desktop. Scaricato, non attivo: capisce solo inglese e cinese | starixs/StarDive (PolyForm Noncommercial) |
+| `D:\PROGETTI AI\stardive-iphone` **(PC Ricky)** | Agente vocale per iPhone. Scaricato, non attivo: l'app va firmata con un Apple ID | DanielOu1208/stardive (Apache-2.0) |
+| `D:\PROGETTI AI\opendive\src` **(PC Ricky)** | Alternativa open source a Skydive, solo sorgente da leggere. Non attivo: DeskDive fa già lo stesso | BOT-HARI-01/opendive (MIT) |
 | `hairline-create`, `hairline-adopt` **(PC Ricky)** | Figure isometriche a linee che reagiscono al puntatore: crea una figura da un'idea, o ne rifa una da un SVG | lucasmarkes/hairline (MIT, 034f4bf) |
 | `D:\PROGETTI AI\iphone-control-bin` **(PC Ricky)** | Claude comanda l'iPhone (legge lo schermo, tocca). Installato e collegato come MCP `iphone` | Derrors/iphone-control 0.6.2 (MIT) |
 | `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato e configurato (dati personali solo sul PC). Si usa aprendo Claude nella sua cartella con /career-ops | career-ops-hq/career-ops (MIT) |
@@ -291,6 +294,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) **DeskDive a voce**: icona per comandare il PC parlando, con Gemini Live (piano gratuito); scaricati, non attivi, **StarDive** (Windows e iPhone) e il sorgente di **Opendive**
 - 2026-12-31 — (PC Ricky) scaricate e installate le skill **hairline-create** e **hairline-adopt** (lucasmarkes/hairline)
 - 2026-12-31 — (PC Ricky) rimossi **TailRemote** e **Tailscale** (serviva un'alternativa a TeamViewer senza app sul telefono)
 - 2026-12-31 — (PC Ricky) installato **Tailscale** (rete privata per TailRemote)
