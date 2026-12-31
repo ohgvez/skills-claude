@@ -16,3 +16,4 @@ Fonte: https://rog.asus.com/motherboards/rog-strix/rog-strix-b760-f-gaming-wifi-
 
 ## Samsung 980 PRO
 - PCIe 4.0. Controllare il firmware con Samsung Magician (3B2QGXA7 difettoso, corretto da 5B2QGXA7; da conoscenza generale, non riverificato).
+- USB 2.0: la scheda ha 2 header. Usare un solo Lighting Node CORE per le 6 ventole; Lighting Node + System Hub li occupano entrambi e l'USB 2.0 frontale resta scollegato, salvo hub USB interno.

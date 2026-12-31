@@ -15,6 +15,7 @@ Rispondi in italiano. Un dato segnato "da verificare" non va presentato come cer
 | Liquido e ventole | XC7, XG3, 2x XD5, 2x radiatore 360, 6x QL120, PETG 14 mm | chapters/liquido.md |
 
 ## Punti aperti
+0. SECONDO RADIATORE: il manuale mostra una sola posizione. Non tagliare PETG né comprare raccordi finché non è risolto.
 1. Lunghezza GPU: ad aria circa 342 mm (dato del modello non OC) contro 320 mm del case. Misurare.
 2. XD5 e XC7: versione iCUE LINK o classica? Cambia alimentazione e controllo.
 3. iCUE LINK System Hub: manca.
