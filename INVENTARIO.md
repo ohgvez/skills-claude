@@ -188,6 +188,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\iphone-control-bin` **(PC Ricky)** | Claude comanda l'iPhone (legge lo schermo, tocca). Installato e collegato come MCP `iphone` | Derrors/iphone-control 0.6.2 (MIT) |
 | `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato e configurato (dati personali solo sul PC). Si usa aprendo Claude nella sua cartella con /career-ops | career-ops-hq/career-ops (MIT) |
 | TwinDesk 3.6.5 **(PC Ricky)** | Più computer e telefono come una sola scrivania. Installato (installer non firmato) | InukaAsith/TwinDesk (GPL-3.0) |
+| Tailscale 1.106.6 **(PC Ricky)** | Rete privata tra i propri dispositivi, serve a TailRemote fuori dalla rete di casa. Installato, accesso non ancora fatto | tailscale/tailscale, via winget |
 | TailRemote 2.6.0 **(PC Ricky)** | Desktop remoto. Installato, servizio automatico | LewisOrton/tailremote |
 | `D:\PROGETTI AI\ruflo` **(PC Ricky)** | Harness di agenti per Claude Code. Plugin `ruflo-core` installato ma spento: i suoi hook possono approvare o riscrivere i comandi prima della conferma | ruvnet/ruflo (MIT, aefafa7) |
 | NekoDrop 3.8.6 **(PC Ricky)** | AirDrop su Windows, per scambiare file con l'iPhone. Installato: usa la scheda Wi-Fi al posto del driver Intel | zheznanohana/nekodrop (GPL-2.0), installer in `D:\PROGETTI AI\nekodrop` |
@@ -291,6 +292,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) installato **Tailscale** (rete privata per TailRemote)
 - 2026-12-31 — (PC Ricky) creata la skill **build-corep90-loop** (riassunti dei manuali di una build a liquido su Core P90)
 - 2026-12-31 — (PC Ricky) installato **iphone-control** e collegato come MCP `iphone`
 - 2026-12-31 — (PC Ricky) installati **TwinDesk** e **TailRemote**
