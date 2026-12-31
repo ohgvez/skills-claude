@@ -276,6 +276,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** **Odoo 18 Community** (ERP open source, LGPL; immagini `odoo:18` e `postgres:16`, installato il 2026-12-31): in `D:\PROGETTI AI\odoo-studio`, `docker compose up -d` / `stop`. Solo su http://localhost:8069, azienda finta per studio.
 
+**(PC Ricky)** **GLPI 11** (help desk e inventario, GPL; immagini `glpi/glpi:11.0` e `mariadb:11`) + Debian di prova: `D:\PROGETTI AI\studio-helpdesk`, `docker compose up -d` / `stop`, solo http://localhost:8070. **GnuCash 5.18** (contabilità in partita doppia, GPL, via winget) in `D:\PROGETTI AI\gnucash`. Per studio, installati il 2026-12-31.
+
 **(PC Ricky)** **Docker Desktop 4.103.0** (installato il 2026-12-24, installer ufficiale verificato, installazione per utente): programma in `D:\PROGETTI AI\docker\app`, dati WSL in `D:\PROGETTI AI\docker\dati`, collegamento sul Desktop. Gratis per uso personale. Esempio didattico (3 container nginx, porte 8081-8083) in `D:\PROGETTI AI\docker\demo`: `docker compose up -d` / `docker compose down`.
 
 **(PC Ricky)** **Rust 1.100.1** con cargo (installato il 2026-12-24 con rustup ufficiale, SHA-256 verificato, profilo minimal, toolchain `stable-x86_64-pc-windows-msvc`): tutto in `D:\PROGETTI AI\rust` (circa 1,4 GB), usa i Visual Studio Build Tools già presenti. Comandi `cargo` e `rustc` nel PATH utente.
@@ -293,6 +295,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 - 2026-12-31 — (PC Ricky) installati **TwinDesk** e **TailRemote**
 - 2026-12-31 — (PC Ricky) **career-ops** configurato (solo sul PC)
 - 2026-12-31 — (PC Ricky) **Headroom** collegato a Claude Code come MCP (telemetria spenta); installato **career-ops**; scaricati, non attivi, **TwinDesk** e **TailRemote**
+- 2026-12-31 — (PC Ricky) **GLPI 11**, Debian di prova (Docker, `D:\PROGETTI AI\studio-helpdesk`, solo localhost:8070) e **GnuCash 5.18** (`D:\PROGETTI AI\gnucash`) per studiare help desk e contabilità
 - 2026-12-31 — (PC Ricky) **Odoo 18 Community** (Docker, `D:\PROGETTI AI\odoo-studio`, solo localhost:8069) per esercitarsi con un ERP
 - 2026-12-31 — (PC Ricky) scaricati **Steinberg ASIO SDK 2.3.5** e **LLVM 23.1.7** per compilare Kelis One con ASIO
 - 2026-12-31 — (PC Ricky) MCP **clo3d** (github.com/Lilbonner/clo3d-mcp) in `D:\PROGETTI AI\clo3d-mcp`, registrato in Claude come `clo3d`: Claude comanda CLO. Provati import, simulazione, registrazione dell'animazione ed export. Solo sul PC. Mentre è collegato la finestra di CLO resta bloccata. Scartato Ubani-Studio/clo3d-mcp (l'autore ha disattivato l'ascolto perché mandava in crash CLO 2024.1). Annulla: `claude mcp remove clo3d -s user` e cancellare la cartella.
