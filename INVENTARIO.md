@@ -185,6 +185,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| `hairline-create`, `hairline-adopt` **(PC Ricky)** | Figure isometriche a linee che reagiscono al puntatore: crea una figura da un'idea, o ne rifa una da un SVG | lucasmarkes/hairline (MIT, 034f4bf) |
 | `D:\PROGETTI AI\iphone-control-bin` **(PC Ricky)** | Claude comanda l'iPhone (legge lo schermo, tocca). Installato e collegato come MCP `iphone` | Derrors/iphone-control 0.6.2 (MIT) |
 | `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato e configurato (dati personali solo sul PC). Si usa aprendo Claude nella sua cartella con /career-ops | career-ops-hq/career-ops (MIT) |
 | TwinDesk 3.6.5 **(PC Ricky)** | Più computer e telefono come una sola scrivania. Installato (installer non firmato) | InukaAsith/TwinDesk (GPL-3.0) |
@@ -290,6 +291,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) scaricate e installate le skill **hairline-create** e **hairline-adopt** (lucasmarkes/hairline)
 - 2026-12-31 — (PC Ricky) rimossi **TailRemote** e **Tailscale** (serviva un'alternativa a TeamViewer senza app sul telefono)
 - 2026-12-31 — (PC Ricky) installato **Tailscale** (rete privata per TailRemote)
 - 2026-12-31 — (PC Ricky) creata la skill **build-corep90-loop** (riassunti dei manuali di una build a liquido su Core P90)
