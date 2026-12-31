@@ -229,6 +229,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 
 ## 5. App / software installati rilevanti
 
+(PC Ricky) **Steinberg ASIO SDK 2.3.5** (download.steinberg.net, 8,3 MB; licenza Steinberg ASIO oppure GPL-3.0) in `D:\PROGETTI AI\asio-sdk`, e **LLVM 23.1.7** (github.com/llvm/llvm-project, archivio di 262 MB; scompattati solo libclang, clang e i suoi file di base) in `D:\PROGETTI AI\llvm-23`: servono a compilare la DAW Kelis One con ASIO. Solo sul PC, niente installato nel sistema. Annulla: cancellare le due cartelle.
+
 Ghidra 12.1.4 (`C:\Users\Federico\ghidra`, decompilatore NSA, usato da REA), JDK 21 + 25 (Temurin), uv/uvx.
 
 Android: platform-tools/adb 37.0.1 (winget `Google.PlatformTools`), cmdline-tools in `%LOCALAPPDATA%\Android\Sdk` (per compilare APK).
@@ -281,6 +283,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) scaricati **Steinberg ASIO SDK 2.3.5** e **LLVM 23.1.7** per compilare Kelis One con ASIO
 - 2026-12-31 — (PC Ricky) MCP **clo3d** (github.com/Lilbonner/clo3d-mcp) in `D:\PROGETTI AI\clo3d-mcp`, registrato in Claude come `clo3d`: Claude comanda CLO. Provati import, simulazione, registrazione dell'animazione ed export. Solo sul PC. Mentre è collegato la finestra di CLO resta bloccata. Scartato Ubani-Studio/clo3d-mcp (l'autore ha disattivato l'ascolto perché mandava in crash CLO 2024.1). Annulla: `claude mcp remove clo3d -s user` e cancellare la cartella.
 - 2026-12-31 — (PC Ricky) **CLO Standalone OnlineAuth 7.3.240** (programma commerciale a licenza) trovato in `D:\CLO Standalone OnlineAuth`, al posto della 6.0.374. Annulla: disinstallare dal Pannello di controllo.
 - 2026-12-30 — (PC Ricky) installata la skill **rea-video** (programma già presente dal 2026-12-15)
