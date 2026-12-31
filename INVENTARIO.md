@@ -185,6 +185,8 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| Vernice 1.0 **(PC Ricky)** | Plugin VST3 fatto in casa (JUCE 9): dipinge 16 effetti sulle singole parole di una voce (stutter, reverse, tape, delay, demon, harmony...), a tempo con la DAW, con trascinamento del risultato su una traccia. Sorgente in `D:\PROGETTI AI\vernice`, installato in `Common Files\VST3\Ohhvez`. Usa signalsmith-stretch (MIT), icone Phosphor (MIT), Bricolage Grotesque (OFL) | Solo PC |
+| pluginval 1.0.4 **(PC Ricky)** | Validatore dei plugin VST3 (github.com/Tracktion/pluginval), riscaricato in `D:\PROGETTI AI\pluginval`, hash uguale alla copia di ottobre | Solo PC |
 | StarDive per Windows 0.0.33 **(PC Ricky)** | Agente vocale per il desktop. Scaricato, non attivo: capisce solo inglese e cinese | starixs/StarDive (PolyForm Noncommercial) |
 | `D:\PROGETTI AI\stardive-iphone` **(PC Ricky)** | Agente vocale per iPhone. Scaricato, non attivo: l'app va firmata con un Apple ID | DanielOu1208/stardive (Apache-2.0) |
 | `D:\PROGETTI AI\opendive\src` **(PC Ricky)** | Alternativa open source a Skydive, solo sorgente da leggere. Non attivo: DeskDive fa già lo stesso | BOT-HARI-01/opendive (MIT) |
@@ -294,6 +296,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — **Vernice 1.0** (PC Ricky): plugin VST3 fatto in casa per dipingere effetti sulle parole; convalidato con **pluginval 1.0.4** al livello 10
 - 2026-12-31 — (PC Ricky) **DeskDive a voce**: icona per comandare il PC parlando, con Gemini Live (piano gratuito); scaricati, non attivi, **StarDive** (Windows e iPhone) e il sorgente di **Opendive**
 - 2026-12-31 — (PC Ricky) scaricate e installate le skill **hairline-create** e **hairline-adopt** (lucasmarkes/hairline)
 - 2026-12-31 — (PC Ricky) rimossi **TailRemote** e **Tailscale** (serviva un'alternativa a TeamViewer senza app sul telefono)
