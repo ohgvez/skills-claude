@@ -270,6 +270,8 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 
 **(PC Ricky)** Strumenti iOS in WSL (2026-12-23): **Ubuntu 24.04** in WSL2 installato su `D:\WSL\Ubuntu-24.04` (utente root, nessuna password creata); dentro: **Swift 6.4.4** con swiftly (`/root/.local/share/swiftly`), **xtool 1.26.0** in `/usr/local/bin/xtool` (AppImage della release, SHA-256 1db531d3…f26d verificato; più nuovo della 1.24.0 in `D:\Roba per iOS\xtool`), usbmuxd 1.1.1, libimobiledevice-utils, zip; **Darwin SDK** generato con `xtool sdk install` da `Downloads\Xcode_27.3.xip` (1,9 GB, scaricato da Federico con il suo Apple ID). Su Windows: **usbipd-win 5.3.0** (winget `dorssel.usbipd-win`) per passare l'iPhone USB a WSL. Login Apple di xtool non fatto: modalità password rotta (-29004); la modalità API key richiede l'Apple Developer Program a pagamento.
 
+**(PC Ricky)** **Odoo 18 Community** (ERP open source, LGPL; immagini `odoo:18` e `postgres:16`, installato il 2026-12-31): in `D:\PROGETTI AI\odoo-studio`, `docker compose up -d` / `stop`. Solo su http://localhost:8069, azienda finta per studio.
+
 **(PC Ricky)** **Docker Desktop 4.103.0** (installato il 2026-12-24, installer ufficiale verificato, installazione per utente): programma in `D:\PROGETTI AI\docker\app`, dati WSL in `D:\PROGETTI AI\docker\dati`, collegamento sul Desktop. Gratis per uso personale. Esempio didattico (3 container nginx, porte 8081-8083) in `D:\PROGETTI AI\docker\demo`: `docker compose up -d` / `docker compose down`.
 
 **(PC Ricky)** **Rust 1.100.1** con cargo (installato il 2026-12-24 con rustup ufficiale, SHA-256 verificato, profilo minimal, toolchain `stable-x86_64-pc-windows-msvc`): tutto in `D:\PROGETTI AI\rust` (circa 1,4 GB), usa i Visual Studio Build Tools già presenti. Comandi `cargo` e `rustc` nel PATH utente.
@@ -283,6 +285,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) **Odoo 18 Community** (Docker, `D:\PROGETTI AI\odoo-studio`, solo localhost:8069) per esercitarsi con un ERP
 - 2026-12-31 — (PC Ricky) scaricati **Steinberg ASIO SDK 2.3.5** e **LLVM 23.1.7** per compilare Kelis One con ASIO
 - 2026-12-31 — (PC Ricky) MCP **clo3d** (github.com/Lilbonner/clo3d-mcp) in `D:\PROGETTI AI\clo3d-mcp`, registrato in Claude come `clo3d`: Claude comanda CLO. Provati import, simulazione, registrazione dell'animazione ed export. Solo sul PC. Mentre è collegato la finestra di CLO resta bloccata. Scartato Ubani-Studio/clo3d-mcp (l'autore ha disattivato l'ascolto perché mandava in crash CLO 2024.1). Annulla: `claude mcp remove clo3d -s user` e cancellare la cartella.
 - 2026-12-31 — (PC Ricky) **CLO Standalone OnlineAuth 7.3.240** (programma commerciale a licenza) trovato in `D:\CLO Standalone OnlineAuth`, al posto della 6.0.374. Annulla: disinstallare dal Pannello di controllo.
