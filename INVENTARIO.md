@@ -297,6 +297,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) installato **Obsidian 1.16.2** (winget, in `D:\PROGETTI AI\Obsidian`) con il second brain come vault
 - 2026-12-31 — (PC Ricky) scaricato **SavageWindRecomp-Android** (deivid22srk, MIT, commit 3038023) in `D:\PROGETTI AI\savagewind-android`: port Android della ricompilazione di Zelda BOTW; richiede la propria copia del gioco, non compilato né installato
 - 2026-12-31 — (PC Ricky) installata la skill **agent-orchestrator** (sickn33/agentic-awesome-skills), provata su 790 skill
 - 2026-12-31 — **Vernice 1.0.1** (PC Ricky): corretto play/stop, si apre sulla prima frase; da copiare nei VST3 con `installa.cmd`
