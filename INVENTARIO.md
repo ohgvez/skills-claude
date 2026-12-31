@@ -185,6 +185,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
+| `D:\PROGETTI AI\iphone-control-bin` **(PC Ricky)** | Claude comanda l'iPhone (legge lo schermo, tocca). Installato e collegato come MCP `iphone` | Derrors/iphone-control 0.6.2 (MIT) |
 | `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato e configurato (dati personali solo sul PC). Si usa aprendo Claude nella sua cartella con /career-ops | career-ops-hq/career-ops (MIT) |
 | TwinDesk 3.6.5 **(PC Ricky)** | Più computer e telefono come una sola scrivania. Installato (installer non firmato) | InukaAsith/TwinDesk (GPL-3.0) |
 | TailRemote 2.6.0 **(PC Ricky)** | Desktop remoto. Installato, servizio automatico | LewisOrton/tailremote |
@@ -288,6 +289,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) installato **iphone-control** e collegato come MCP `iphone`
 - 2026-12-31 — (PC Ricky) installati **TwinDesk** e **TailRemote**
 - 2026-12-31 — (PC Ricky) **career-ops** configurato (solo sul PC)
 - 2026-12-31 — (PC Ricky) **Headroom** collegato a Claude Code come MCP (telemetria spenta); installato **career-ops**; scaricati, non attivi, **TwinDesk** e **TailRemote**
