@@ -185,7 +185,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 | `D:\PROGETTI AI\3d-printing-skill` **(PC Ricky)** | Skill per stampa 3D Bambu. Scaricata, non attiva: il suo server esegue codice, da valutare | TrillyD13/3d-printing-skill (MIT, 54e837a) |
 | Bambu Studio 2.9.2.65 **(PC Ricky)** | Prepara i modelli 3D (STL, 3MF) per le stampanti Bambu Lab | bambulab/BambuStudio, installer in `D:\PROGETTI AI\bambu-studio` |
 | rqbit 9.1.0 **(PC Ricky)** | Client torrent in Rust, senza pubblicita' (app Windows) | ikatson/rqbit, msi in `D:\PROGETTI AI\rqbit` |
-| `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato, da configurare con il CV | career-ops-hq/career-ops (MIT) |
+| `D:\PROGETTI AI\career-ops` **(PC Ricky)** | Ricerca lavoro: valuta annunci rispetto al CV e prepara curriculum. Installato e configurato (dati personali solo sul PC). Si usa aprendo Claude nella sua cartella con /career-ops | career-ops-hq/career-ops (MIT) |
 | TwinDesk 3.6.5 **(PC Ricky)** | Più computer e telefono come una sola scrivania. Scaricato, non attivo: installer non firmato, in attesa di ok | InukaAsith/TwinDesk (GPL-3.0) |
 | TailRemote 2.6.1 **(PC Ricky)** | Desktop remoto. Scaricato, non attivo: firmato da una società non spiegata nel progetto, in attesa di ok | LewisOrton/tailremote |
 | `D:\PROGETTI AI\ruflo` **(PC Ricky)** | Harness di agenti per Claude Code. Plugin `ruflo-core` installato ma spento: i suoi hook possono approvare o riscrivere i comandi prima della conferma | ruvnet/ruflo (MIT, aefafa7) |
@@ -288,6 +288,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) **career-ops** configurato (solo sul PC)
 - 2026-12-31 — (PC Ricky) **Headroom** collegato a Claude Code come MCP (telemetria spenta); installato **career-ops**; scaricati, non attivi, **TwinDesk** e **TailRemote**
 - 2026-12-31 — (PC Ricky) **Odoo 18 Community** (Docker, `D:\PROGETTI AI\odoo-studio`, solo localhost:8069) per esercitarsi con un ERP
 - 2026-12-31 — (PC Ricky) scaricati **Steinberg ASIO SDK 2.3.5** e **LLVM 23.1.7** per compilare Kelis One con ASIO
