@@ -15,4 +15,4 @@ Attenzione: i PDF usermanual di es./br.thermaltake.com trovati dalla ricerca NON
 ## Radiatori: disegni di pag. 10 (viewer), letti il 2026-12-31
 - "Liquid Cooling Installation" mostra UNA sola posizione, a destra: 120/240/360/480 oppure 140/280/420, in alternativa tra loro
 - Il disegno 2 mostra pompa/serbatoio su staffa lungo la struttura
-- Nessun secondo attacco per radiatore nel manuale: con due 360 serve una staffa su misura, un radiatore esterno o un altro case
+- Nessun secondo attacco per radiatore nel manuale: con due 360 serve una staffa su misura o un radiatore esterno (il case non si cambia)

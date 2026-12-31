@@ -14,6 +14,9 @@ Rispondi in italiano. Un dato segnato "da verificare" non va presentato come cer
 | GPU e alimentatore | 4080 Gaming OC, Germanium Pro RGB 1000W | chapters/gpu-psu.md |
 | Liquido e ventole | XC7, XG3, 2x XD5, 2x radiatore 360, 6x QL120, PETG 14 mm | chapters/liquido.md |
 
+## Regola fissa
+Il case Core P90 NON si cambia (deciso il 2026-12-31): non proporre altri case, trovare soluzioni su questo.
+
 ## Punti aperti
 0. SECONDO RADIATORE: il manuale mostra una sola posizione. Non tagliare PETG né comprare raccordi finché non è risolto.
 1. Lunghezza GPU: ad aria circa 342 mm (dato del modello non OC) contro 320 mm del case. Misurare.
