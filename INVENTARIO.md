@@ -291,6 +291,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2026-12-31 — (PC Ricky) creata la skill **build-corep90-loop** (riassunti dei manuali di una build a liquido su Core P90)
 - 2026-12-31 — (PC Ricky) installato **iphone-control** e collegato come MCP `iphone`
 - 2026-12-31 — (PC Ricky) installati **TwinDesk** e **TailRemote**
 - 2026-12-31 — (PC Ricky) **career-ops** configurato (solo sul PC)
