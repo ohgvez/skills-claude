@@ -14,6 +14,8 @@ pm i -g --prefix "D:\PROGETTI AI\rea-tools\npm" <pacchetto>, non con il prefisso
 
 ## 1. Server MCP (strumenti che Claude usa per comandare app)
 
+- **(PC Ricky) kelis-one** (dal 2027-01-01): comanda la DAW Kelis One; ambito utente, eseguibile in `D:\PROGETTI AI\kelis-one-mcp`, solo su questo PC.
+
 Config in `C:\Users\Federico\.claude.json` → `mcpServers`. (PC MSI): nessun MCP registrato in Claude Code (al 2026-11-01).
 
 **Avvio intelligente (dal 2026-10-11):** gli MCP delle app (Blender, After Effects, FL, Premiere, Photoshop, Houdini) passano da `C:\Users\Federico\.claude\mcp-gate\gate.js`: partono **solo se il programma è già aperto**, altrimenti escono in ~1s. Quindi: prima apri il programma, poi avvia/riavvia Claude. Backup config prima della modifica: `.claude.json.before-gate.bak`. REA invece parte sempre.
@@ -300,6 +302,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2027-01-01 — (PC Ricky) collegato l'MCP **kelis-one** (la DAW fatta in casa, `soundcraft-cli mcp`, copia in `D:\PROGETTI AI\kelis-one-mcp`): Claude agisce nella finestra aperta se in Preferences › AI Agents è acceso «Let AI agents use this window». Funziona solo su questo PC
 - 2027-01-01 — (PC Ricky) installato **Extalia 0.4.456** (ufficio 3D per agenti, codice MIT, installer non firmato, hash verificato): segue le conversazioni di Claude Code in sola lettura, senza hook e senza modelli a pagamento. Sorgente clonato in `D:\PROGETTI AI\extalia-virtual-agent` (commit 9838798; alcune risorse grafiche solo uso non commerciale)
 - 2026-12-31 — (PC Ricky) installate le skill **last30days** (senza hook) e **diagram-design**
 - 2026-12-31 — (PC Ricky) installato **Obsidian 1.16.2** (winget, in `D:\PROGETTI AI\Obsidian`) con il second brain come vault
