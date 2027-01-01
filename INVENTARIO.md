@@ -241,6 +241,7 @@ Le cartelle del repo senza `SKILL.md` in cima (Amagine3D, Ear, NodeGraphQt, blen
 
 ## 5. App / software installati rilevanti
 
+- **Extalia** 0.4.456 **(PC Ricky)**: ufficio 3D che mostra gli agenti di Claude Code al lavoro (sola lettura, gratis).
 (PC Ricky) **Steinberg ASIO SDK 2.3.5** (download.steinberg.net, 8,3 MB; licenza Steinberg ASIO oppure GPL-3.0) in `D:\PROGETTI AI\asio-sdk`, e **LLVM 23.1.7** (github.com/llvm/llvm-project, archivio di 262 MB; scompattati solo libclang, clang e i suoi file di base) in `D:\PROGETTI AI\llvm-23`: servono a compilare la DAW Kelis One con ASIO. Solo sul PC, niente installato nel sistema. Annulla: cancellare le due cartelle.
 
 Ghidra 12.1.4 (`C:\Users\Federico\ghidra`, decompilatore NSA, usato da REA), JDK 21 + 25 (Temurin), uv/uvx.
@@ -299,6 +300,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2027-01-01 — (PC Ricky) installato **Extalia 0.4.456** (ufficio 3D per agenti, codice MIT, installer non firmato, hash verificato): segue le conversazioni di Claude Code in sola lettura, senza hook e senza modelli a pagamento. Sorgente clonato in `D:\PROGETTI AI\extalia-virtual-agent` (commit 9838798; alcune risorse grafiche solo uso non commerciale)
 - 2026-12-31 — (PC Ricky) installate le skill **last30days** (senza hook) e **diagram-design**
 - 2026-12-31 — (PC Ricky) installato **Obsidian 1.16.2** (winget, in `D:\PROGETTI AI\Obsidian`) con il second brain come vault
 - 2026-12-31 — (PC Ricky) scaricato **SavageWindRecomp-Android** (deivid22srk, MIT, commit 3038023) in `D:\PROGETTI AI\savagewind-android`: port Android della ricompilazione di Zelda BOTW; richiede la propria copia del gioco, non compilato né installato
