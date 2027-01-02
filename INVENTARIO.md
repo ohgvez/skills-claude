@@ -303,6 +303,7 @@ Si avvia con `avvia-gestione-energia.cmd`. Dal 2026-11-28 al 2026-12-13 lo scrip
 ---
 
 ## Registro cronologico
+- 2027-01-02 — (PC Ricky) scaricato **claude-for-alexa** (netobasilio, MIT, commit 60c9038) in `D:\PROGETTI AI\claude-for-alexa`, aggiunta la lingua italiana (26 test passati in WSL), installato Claude Code 2.1.358 in Ubuntu-24.04. Non ancora attivo: mancano gli accessi Claude, Cloudflare e Amazon
 - 2027-01-02 — (PC Ricky) reinstallato **Cisco Packet Tracer 8.2.1** su D: (installer firmato Cisco): laboratorio di reti per lo studio help desk. Solo sul PC.
 - 2027-01-02 — (PC Ricky) installato **Oracle VirtualBox 7.2.24** (winget, hash verificato): macchine virtuali per il laboratorio help desk (Windows Server, Active Directory). Solo sul PC.
 - 2027-01-01 — (PC Ricky) collegato l'MCP **kelis-one** (la DAW fatta in casa, `soundcraft-cli mcp`, copia in `D:\PROGETTI AI\kelis-one-mcp`): Claude agisce nella finestra aperta se in Preferences › AI Agents è acceso «Let AI agents use this window». Funziona solo su questo PC
